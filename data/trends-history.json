@@ -7942,6 +7942,191 @@
           "sensitive": false
         }
       ]
+    },
+    {
+      "generatedAt": "2026-11-29T17:32:19.148Z",
+      "keywords": [
+        {
+          "keyword": "카리나",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "이강인",
+          "rank": 2,
+          "score": 66,
+          "sensitive": false
+        },
+        {
+          "keyword": "손흥민",
+          "rank": 3,
+          "score": 57,
+          "sensitive": false
+        },
+        {
+          "keyword": "토트넘",
+          "rank": 4,
+          "score": 56,
+          "sensitive": false
+        },
+        {
+          "keyword": "김민재",
+          "rank": 5,
+          "score": 45,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 6,
+          "score": 43,
+          "sensitive": false
+        },
+        {
+          "keyword": "맨유",
+          "rank": 7,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "레알마드리드",
+          "rank": 8,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "감스트",
+          "rank": 9,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "문무",
+          "rank": 10,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "인기가요",
+          "rank": 11,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 12,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "종교",
+          "rank": 13,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "주거 문화",
+          "rank": 14,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "맨시티",
+          "rank": 15,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "필리핀인",
+          "rank": 16,
+          "score": 16,
+          "sensitive": true
+        },
+        {
+          "keyword": "클로드",
+          "rank": 17,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "횟집",
+          "rank": 18,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "키보드",
+          "rank": 19,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "선덜랜드",
+          "rank": 20,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "흡연",
+          "rank": 21,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "트위터",
+          "rank": 22,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "바르셀로나",
+          "rank": 23,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "장원영",
+          "rank": 24,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "의사",
+          "rank": 25,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "갤럭시",
+          "rank": 26,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 27,
+          "score": 6,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 28,
+          "score": 6,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 29,
+          "score": 3,
+          "sensitive": false
+        },
+        {
+          "keyword": "프랑스",
+          "rank": 30,
+          "score": 2,
+          "sensitive": false
+        }
+      ]
     }
   ]
 }
