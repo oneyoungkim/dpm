@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T23:32:18.651Z",
+  "generatedAt": "2026-11-29T01:31:50.321Z",
   "sources": [
     {
       "id": "fmkorea",
       "name": "에펨코리아",
       "url": "https://www.fmkorea.com/best",
-      "posts": 22,
-      "ok": true
+      "posts": 0,
+      "ok": false
     },
     {
       "id": "dcinside",
@@ -19,14 +19,14 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 0,
-      "ok": false
+      "posts": 62,
+      "ok": true
     },
     {
       "id": "bobaedream",
       "name": "보배드림",
       "url": "https://www.bobaedream.co.kr/list?code=best",
-      "posts": 60,
+      "posts": 59,
       "ok": true
     },
     {
@@ -47,291 +47,25 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 18,
+      "posts": 24,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "카리나",
-      "category": "연예",
-      "score": 100,
-      "mentions": 9,
-      "sources": [
-        "fmkorea",
-        "inven"
-      ],
-      "delta": 0,
-      "streak": 6,
-      "spark": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "에스파 닝닝이 카리나 이름으로 한 이행시 ㅋㅋㅋㅋㅋ",
-          "url": "https://www.fmkorea.com/10605476374",
-          "source": "fmkorea"
-        },
-        {
-          "title": "미친것같은카리나근황.mp4",
-          "url": "https://www.inven.co.kr/board/maple/5974/7469934",
-          "source": "inven"
-        },
-        {
-          "title": "산타복 카리나 신작캠.mp4",
-          "url": "https://www.fmkorea.com/10605167073",
-          "source": "fmkorea"
-        }
-      ],
-      "fmSearch": {
-        "rank": 1,
-        "keyword": "카리나",
-        "change": 0
-      }
-    },
-    {
-      "rank": 2,
-      "keyword": "이강인",
-      "category": "축구",
-      "score": 93,
-      "mentions": 4,
-      "sources": [
-        "clien",
-        "fmkorea"
-      ],
-      "delta": -1,
-      "streak": 3,
-      "spark": [
-        75,
-        76,
-        93
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[엘체 v ATM] 이강인 추가골 0-2 ㄷㄷㄷㄷㄷ",
-          "url": "https://www.fmkorea.com/10605926719",
-          "source": "fmkorea"
-        },
-        {
-          "title": "이강인 엘체전 리그 3호골",
-          "url": "https://www.clien.net/service/board/park/19299832",
-          "source": "clien"
-        },
-        {
-          "title": "[엘체 v ATM] 70분 이강인 오늘은 여기까지 ㄷㄷㄷㄷㄷ",
-          "url": "https://www.fmkorea.com/10606021640",
-          "source": "fmkorea"
-        }
-      ],
-      "fmSearch": {
-        "rank": 2,
-        "keyword": "이강인",
-        "change": 2
-      }
-    },
-    {
-      "rank": 3,
-      "keyword": "맨유",
-      "category": "축구",
-      "score": 60,
-      "mentions": 2,
-      "sources": [
-        "fmkorea"
-      ],
-      "delta": -1,
-      "streak": 5,
-      "spark": [
-        41,
-        50,
-        42,
-        43,
-        0,
-        52,
-        75,
-        80,
-        72,
-        60
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[맨유 v 브렌트포드] 사데용 만드는 샤데 쐐기골 ㄷㄷㄷㄷㄷ",
-          "url": "https://www.fmkorea.com/10605811977",
-          "source": "fmkorea"
-        },
-        {
-          "title": "[맨유 vs 브렌트포드] 와 ㅈ럼ㅈ슨 멀티골 ㄷㄷㄷㄷㄷ",
-          "url": "https://www.fmkorea.com/10605573381",
-          "source": "fmkorea"
-        }
-      ],
-      "fmSearch": {
-        "rank": 3,
-        "keyword": "맨유",
-        "change": 0
-      }
-    },
-    {
-      "rank": 4,
-      "keyword": "첼시",
-      "category": "축구",
-      "score": 47,
-      "mentions": 1,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": -1,
-      "streak": 10,
-      "spark": [
-        74,
-        80,
-        70,
-        85,
-        65,
-        90,
-        65,
-        52,
-        67,
-        47
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "노팅엄vs첼시 골장면.gif",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482240",
-          "source": "dcinside"
-        }
-      ],
-      "fmSearch": {
-        "rank": 4,
-        "keyword": "첼시",
-        "change": -2
-      }
-    },
-    {
-      "rank": 5,
-      "keyword": "김민재",
-      "category": "축구",
-      "score": 32,
-      "mentions": 0,
-      "sources": [],
-      "delta": -1,
-      "streak": 4,
-      "spark": [
-        43,
-        59,
-        53,
-        32
-      ],
-      "sensitive": false,
-      "samples": [],
-      "fmSearch": {
-        "rank": 5,
-        "keyword": "김민재",
-        "change": 0
-      }
-    },
-    {
-      "rank": 6,
-      "keyword": "감스트",
-      "category": "기타",
-      "score": 32,
-      "mentions": 0,
-      "sources": [],
-      "delta": 1,
-      "streak": 4,
-      "spark": [
-        7,
-        44,
-        41,
-        32
-      ],
-      "sensitive": false,
-      "samples": [],
-      "fmSearch": {
-        "rank": 6,
-        "keyword": "감스트",
-        "change": 2
-      }
-    },
-    {
-      "rank": 7,
-      "keyword": "듀오",
-      "category": "테크",
-      "score": 32,
-      "mentions": 1,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": 2,
-      "streak": 2,
-      "spark": [
-        56,
-        0,
-        51,
-        47,
-        0,
-        34,
-        32
-      ],
-      "sensitive": true,
-      "samples": [],
-      "fmSearch": {
-        "rank": 9,
-        "keyword": "듀오",
-        "change": 0
-      }
-    },
-    {
-      "rank": 8,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 29,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 4,
-      "streak": 5,
-      "spark": [
-        100,
-        100,
-        65,
-        26,
-        0,
-        0,
-        0,
-        22,
-        25,
-        43,
-        26,
-        29
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 9,
       "keyword": "AI",
       "category": "테크",
-      "score": 27,
-      "mentions": 4,
+      "score": 100,
+      "mentions": 10,
       "sources": [
+        "clien",
         "dcinside",
         "dogdrip",
-        "inven"
+        "ruliweb"
       ],
-      "delta": -2,
-      "streak": 10,
+      "delta": 6,
+      "streak": 11,
       "spark": [
         39,
         50,
@@ -342,7 +76,8 @@
         46,
         49,
         47,
-        27
+        27,
+        100
       ],
       "sensitive": false,
       "samples": [
@@ -352,29 +87,29 @@
           "source": "dogdrip"
         },
         {
-          "title": "팡이 유튜버 편집자는 편집자막도움도 ai받나",
-          "url": "https://www.inven.co.kr/board/maple/5974/7468212",
-          "source": "inven"
+          "title": "AI 기본소득하면 자주 언급되는게 로마의 빵과 서커스 라더라",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77552950",
+          "source": "ruliweb"
         },
         {
-          "title": "싱글벙글 듄 세계관에서 컴퓨터,로봇.ai가 없는 이유",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482305",
-          "source": "dcinside"
+          "title": "AI 기반 미소녀 일대일 과외 선생님 언제 나올까요",
+          "url": "https://www.clien.net/service/board/park/19299875",
+          "source": "clien"
         }
       ]
     },
     {
-      "rank": 10,
+      "rank": 2,
       "keyword": "집회",
       "category": "시사",
-      "score": 25,
-      "mentions": 3,
+      "score": 37,
+      "mentions": 5,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 8,
+      "streak": 2,
       "spark": [
         53,
         9,
@@ -382,111 +117,74 @@
         0,
         0,
         0,
-        25
+        25,
+        37
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "11월 28일 여의도 집회에 등장한 깃발",
-          "url": "https://www.clien.net/service/board/park/19299822",
-          "source": "clien"
-        },
-        {
-          "title": "지금 집회 현장",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1050724",
-          "source": "bobaedream"
-        },
-        {
-          "title": "광화문에서 집회한다고",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1050763",
-          "source": "bobaedream"
-        }
-      ]
+      "sensitive": true,
+      "samples": []
     },
     {
-      "rank": 11,
-      "keyword": "와사비",
-      "category": "기타",
-      "score": 25,
-      "mentions": 0,
-      "sources": [],
-      "delta": -3,
-      "streak": 5,
-      "spark": [
-        57,
-        39,
-        44,
-        42,
-        25
-      ],
-      "sensitive": false,
-      "samples": [],
-      "fmSearch": {
-        "rank": 7,
-        "keyword": "와사비",
-        "change": -1
-      }
-    },
-    {
-      "rank": 12,
-      "keyword": "퀸와사비",
-      "category": "기타",
-      "score": 22,
-      "mentions": 0,
-      "sources": [],
-      "delta": -2,
-      "streak": 9,
-      "spark": [
-        47,
-        84,
-        84,
-        61,
-        53,
-        36,
-        30,
-        29,
-        22
-      ],
-      "sensitive": false,
-      "samples": [],
-      "fmSearch": {
-        "rank": 8,
-        "keyword": "퀸와사비",
-        "change": -1
-      }
-    },
-    {
-      "rank": 13,
-      "keyword": "바이에른뮌헨",
-      "category": "축구",
-      "score": 19,
-      "mentions": 0,
-      "sources": [],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        19
-      ],
-      "sensitive": false,
-      "samples": [],
-      "fmSearch": {
-        "rank": 10,
-        "keyword": "뮌헨",
-        "change": "new"
-      }
-    },
-    {
-      "rank": 14,
-      "keyword": "김민석",
+      "rank": 3,
+      "keyword": "이재명",
       "category": "시사",
-      "score": 17,
-      "mentions": 2,
+      "score": 32,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": 2,
-      "streak": 8,
+      "delta": 27,
+      "streak": 5,
+      "spark": [
+        5,
+        9,
+        3,
+        4,
+        32
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 4,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 31,
+      "mentions": 4,
+      "sources": [
+        "clien",
+        "ruliweb"
+      ],
+      "delta": 4,
+      "streak": 6,
+      "spark": [
+        100,
+        65,
+        26,
+        0,
+        0,
+        0,
+        22,
+        25,
+        43,
+        26,
+        29,
+        31
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 5,
+      "keyword": "김민석",
+      "category": "시사",
+      "score": 23,
+      "mentions": 5,
+      "sources": [
+        "clien"
+      ],
+      "delta": 9,
+      "streak": 9,
       "spark": [
         51,
         55,
@@ -495,109 +193,103 @@
         23,
         36,
         12,
-        17
+        17,
+        23
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 15,
-      "keyword": "강남",
+      "rank": 6,
+      "keyword": "수능",
       "category": "시사",
-      "score": 16,
+      "score": 21,
       "mentions": 2,
       "sources": [
-        "bobaedream",
+        "clien",
         "dogdrip"
       ],
-      "delta": 4,
-      "streak": 2,
+      "delta": 15,
+      "streak": 3,
       "spark": [
-        10,
+        7,
         0,
-        11,
-        16
+        0,
+        8,
+        12,
+        21
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "수능 전문가 : 옛날 수능보다 요즘 수능이 더 어렵다.jpg",
+          "url": "https://www.dogdrip.net/737087160",
+          "source": "dogdrip"
+        },
+        {
+          "title": "수능 1억 포상금은 누구 돈으로 주는건가요?",
+          "url": "https://www.clien.net/service/board/park/19299869",
+          "source": "clien"
+        }
+      ]
     },
     {
-      "rank": 16,
-      "keyword": "레알마드리드",
-      "category": "축구",
-      "score": 15,
-      "mentions": 5,
+      "rank": 7,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 20,
+      "mentions": 3,
       "sources": [
-        "fmkorea"
+        "clien",
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        15
+        58,
+        86,
+        100,
+        86,
+        65,
+        55,
+        61,
+        49,
+        19,
+        27,
+        0,
+        20
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "[레알 마드리드 vs 알라베스] 레알 마드리드가 알라베스 상대로 패배하면서 리그 3위로 내려옵니다",
-          "url": "https://www.fmkorea.com/10606107885",
-          "source": "fmkorea"
+          "title": "GTA6 논란의 핵심은 결국 이게 아닐까 싶은데요.",
+          "url": "https://www.clien.net/service/board/park/19299852",
+          "source": "clien"
         },
         {
-          "title": "[레알 마드리드 vs 알라베스] 벨링엄 VAR 결과 헐리웃 경고누적 퇴장 ㅎㄷㄷ",
-          "url": "https://www.fmkorea.com/10606104379",
-          "source": "fmkorea"
+          "title": "GTA 6 : 죽음을 부르는 조롱...",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77554022",
+          "source": "ruliweb"
         },
         {
-          "title": "[레알 마드리드 vs 알라베스] 알라베스 토니 마르티네스 선제골 ㅎㄷㄷ",
-          "url": "https://www.fmkorea.com/10606066507",
-          "source": "fmkorea"
+          "title": "GTA6)팔콘 킥! 팔콘 킥!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77554056",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 17,
-      "keyword": "클로드",
-      "category": "테크",
-      "score": 15,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip",
-        "inven"
-      ],
-      "delta": 5,
-      "streak": 3,
-      "spark": [
-        10,
-        6,
-        15
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "시간 많아서 클로드랑 노는데 솔라레의 문제 점으로 이야기 했다",
-          "url": "https://www.inven.co.kr/board/black/3583/2027510",
-          "source": "inven"
-        },
-        {
-          "title": "념글 만화 : 제미니, 클로드, 지피티 원시 CoT 비교...jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482321",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 18,
+      "rank": 8,
       "keyword": "국민연금",
       "category": "돈",
-      "score": 15,
+      "score": 18,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": -1,
-      "streak": 2,
+      "delta": 10,
+      "streak": 3,
       "spark": [
         25,
         0,
@@ -605,7 +297,8 @@
         10,
         0,
         10,
-        15
+        15,
+        18
       ],
       "sensitive": false,
       "samples": [
@@ -617,20 +310,18 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 9,
       "keyword": "로스트아크",
       "category": "게임",
-      "score": 15,
+      "score": 18,
       "mentions": 2,
       "sources": [
         "dogdrip",
         "inven"
       ],
-      "delta": -3,
-      "streak": 7,
+      "delta": 10,
+      "streak": 8,
       "spark": [
-        17,
-        0,
         8,
         0,
         0,
@@ -640,7 +331,8 @@
         12,
         20,
         10,
-        15
+        15,
+        18
       ],
       "sensitive": false,
       "samples": [
@@ -650,143 +342,105 @@
           "source": "dogdrip"
         },
         {
-          "title": "로아에서 만나서 사귀는거 그래 축하해",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4345332",
+          "title": "청묘는 로아땡도안해 직업추천안해",
+          "url": "https://www.inven.co.kr/board/maple/5974/7470071",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 20,
-      "keyword": "유치원 민원",
-      "category": "기타",
-      "score": 13,
-      "mentions": 2,
+      "rank": 10,
+      "keyword": "카리나",
+      "category": "연예",
+      "score": 17,
+      "mentions": 3,
       "sources": [
-        "bobaedream",
-        "dcinside"
+        "dogdrip",
+        "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -5,
+      "streak": 7,
       "spark": [
-        13
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        17
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "요즘 유치원 민원 레전드",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1050813",
-          "source": "bobaedream"
+          "title": "미친것같은카리나근황.mp4",
+          "url": "https://www.inven.co.kr/board/maple/5974/7469934",
+          "source": "inven"
         },
         {
-          "title": "요즘 유치원 민원 레전드",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482201",
-          "source": "dcinside"
+          "title": "카리나 산타복 모음",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4346361",
+          "source": "inven"
         }
       ]
     },
     {
-      "rank": 21,
-      "keyword": "수능",
+      "rank": 11,
+      "keyword": "일본",
       "category": "시사",
-      "score": 12,
-      "mentions": 2,
+      "score": 15,
+      "mentions": 7,
       "sources": [
         "dcinside",
-        "dogdrip"
+        "dogdrip",
+        "ruliweb"
       ],
-      "delta": -2,
-      "streak": 2,
+      "delta": 14,
+      "streak": 5,
       "spark": [
-        7,
-        0,
-        0,
+        22,
+        22,
         8,
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "수능 전문가 : 옛날 수능보다 요즘 수능이 더 어렵다.jpg",
-          "url": "https://www.dogdrip.net/737087160",
-          "source": "dogdrip"
-        },
-        {
-          "title": "JTBC) 포상금 영향? 수능후 부정신고 3백여건 폭증",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482282",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 22,
-      "keyword": "홈플러스",
-      "category": "테크",
-      "score": 12,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -4,
-      "streak": 2,
-      "spark": [
-        13,
-        7,
-        8,
-        0,
-        9,
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "싱글벙글 진짜 심각해보이는 홈플러스 최신근황",
-          "url": "https://www.dogdrip.net/737045527",
-          "source": "dogdrip"
-        },
-        {
-          "title": "싱글벙글 진짜 심각해보이는 홈플러스 최신근황",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482161",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 23,
-      "keyword": "자녀",
-      "category": "시사",
-      "score": 12,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
         14,
-        7,
+        9,
+        8,
         0,
-        0,
-        0,
-        12
+        2,
+        4,
+        6,
+        10,
+        15
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "일본 최대의 농민봉기가 일어나게 된 계기",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77553986",
+          "source": "ruliweb"
+        },
+        {
+          "title": "日소니 최첨단 제품 출시에 韓깜짝... 따라갈 수 없는 일본의 기술력",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482268",
+          "source": "dcinside"
+        },
+        {
+          "title": "일본 수족관에 여행간 디시인.jpg",
+          "url": "https://www.dogdrip.net/737080508",
+          "source": "dogdrip"
+        }
+      ]
     },
     {
-      "rank": 24,
+      "rank": 12,
       "keyword": "쿠팡",
       "category": "테크",
-      "score": 12,
+      "score": 14,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": -2,
-      "streak": 2,
+      "delta": 11,
+      "streak": 3,
       "spark": [
         22,
         0,
@@ -796,7 +450,8 @@
         8,
         0,
         8,
-        12
+        12,
+        14
       ],
       "sensitive": false,
       "samples": [
@@ -813,130 +468,211 @@
       ]
     },
     {
-      "rank": 25,
-      "keyword": "코스프레",
+      "rank": 13,
+      "keyword": "블루아카이브",
       "category": "게임",
-      "score": 10,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        16,
-        0,
-        0,
-        13,
-        0,
-        0,
-        11,
-        0,
-        10
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "허접허접한 코스프레로 성공한 코스어",
-          "url": "https://www.dogdrip.net/737088904",
-          "source": "dogdrip"
-        },
-        {
-          "title": "73년생 이모의 코스프레.mp4",
-          "url": "https://www.inven.co.kr/board/overwatch/4538/5941920",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 26,
-      "keyword": "일본",
-      "category": "시사",
       "score": 10,
       "mentions": 5,
       "sources": [
-        "bobaedream",
-        "dcinside",
-        "dogdrip"
+        "ruliweb"
       ],
-      "delta": -2,
-      "streak": 4,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        22,
-        22,
-        8,
-        14,
-        9,
-        8,
+        41,
+        24,
+        25,
         0,
-        2,
+        0,
+        19,
+        0,
         4,
-        6,
+        0,
+        5,
+        0,
         10
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "일본 기초수급자 수익금은 호스트바 유흥비로",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1050807",
-          "source": "bobaedream"
+          "title": "블루아카) 아코랑 오늘은 그런 플레이구나...다음 대사가...",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77553929",
+          "source": "ruliweb"
         },
         {
-          "title": "日소니 최첨단 제품 출시에 韓깜짝... 따라갈 수 없는 일본의 기술력",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482268",
-          "source": "dcinside"
+          "title": "블루아카) 분위기가 좋은 짤",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77553883",
+          "source": "ruliweb"
         },
         {
-          "title": "일본 수족관에 여행간 디시인.jpg",
-          "url": "https://www.dogdrip.net/737080508",
-          "source": "dogdrip"
+          "title": "블루아카) 블붕이 헤러시",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77553995",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 27,
-      "keyword": "솔플모드",
-      "category": "게임",
+      "rank": 14,
+      "keyword": "프리큐어",
+      "category": "연예",
       "score": 9,
-      "mentions": 4,
+      "mentions": 3,
       "sources": [
-        "inven"
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        26,
-        16,
+        9
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "프리큐어)떡밥이 마구마구 풀려가는 탐프리",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77553996",
+          "source": "ruliweb"
+        },
+        {
+          "title": "프리큐어) 아, 명작의 조건을 충족 시키기 위해 빠따를 드신거구나",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77553956",
+          "source": "ruliweb"
+        },
+        {
+          "title": "프리큐어)타임 패러독스!!!!!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77554038",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "예비군",
+      "category": "시사",
+      "score": 9,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        6,
+        0,
+        20,
+        29,
+        21,
         11,
+        13,
+        0,
+        5,
+        0,
+        9
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 16,
+      "keyword": "클로드",
+      "category": "테크",
+      "score": 9,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 2,
+      "streak": 4,
+      "spark": [
+        10,
         6,
-        6,
-        9,
+        15,
+        9
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "념글 만화 : 제미니, 클로드, 지피티 원시 CoT 비교...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482321",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "니케",
+      "category": "게임",
+      "score": 9,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         9
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "솔플모드가 있는데 왜 자꾸 솔플모드를 내라는거임",
-          "url": "https://www.inven.co.kr/board/maple/5974/7468562",
-          "source": "inven"
+          "title": "니케 4주년 매인 히로인 요약",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77553882",
+          "source": "ruliweb"
         },
         {
-          "title": "솔플모드 대체 뭐가 문제임?",
-          "url": "https://www.inven.co.kr/board/maple/5974/7468711",
-          "source": "inven"
+          "title": "니케) 어후 동정킬러 산타 브래디 사격자세 보소.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77554029",
+          "source": "ruliweb"
         },
         {
-          "title": "\"솔플모드도 좋지만.......\"",
-          "url": "https://www.inven.co.kr/board/maple/5974/7469056",
-          "source": "inven"
+          "title": "니케) 브래디 사격자세 음탕한 것 보소",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77553913",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 28,
-      "keyword": "중국",
+      "rank": 18,
+      "keyword": "플레이스테이션",
+      "category": "게임",
+      "score": 6,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        6
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "블프 할인 안 해도 \"매장마다 동났어요\"...플스5 '품절 대란' 터졌다",
+          "url": "https://bbs.ruliweb.com/best/board/300001/read/2367313",
+          "source": "ruliweb"
+        },
+        {
+          "title": "PS5 얼떨결에 왕알슈 0분침 4인팟",
+          "url": "https://bbs.ruliweb.com/best/board/186738/read/20206",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "keyword": "미국",
       "category": "시사",
       "score": 5,
       "mentions": 2,
@@ -947,14 +683,13 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        3,
-        32,
-        4,
-        14,
+        5,
         0,
+        8,
+        13,
         0,
-        6,
-        3,
+        7,
+        0,
         0,
         0,
         5
@@ -962,79 +697,62 @@
       "sensitive": false,
       "samples": [
         {
-          "title": "\"기술도 기업도 안키운 댓가\"...중국 속국되었다는 러시아 근황",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482134",
+          "title": "싱글벙글 미국 최상류층 전용 마트",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482317",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 29,
-      "keyword": "블프팩",
+      "rank": 20,
+      "keyword": "명조",
       "category": "게임",
-      "score": 4,
-      "mentions": 3,
+      "score": 5,
+      "mentions": 2,
       "sources": [
-        "inven"
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        5,
+        7,
         0,
-        4
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        5
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "이번달은 음.. 블프팩",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/771918",
-          "source": "inven"
+          "title": "명조 유저들아 평균은 원래 그렇게 높지 않다.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77553280",
+          "source": "ruliweb"
         },
         {
-          "title": "블프팩 후기",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/771909",
-          "source": "inven"
-        },
-        {
-          "title": "블프팩 풀매수 후기",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/771923",
-          "source": "inven"
+          "title": "[하나비] 명조 음림",
+          "url": "https://bbs.ruliweb.com/best/board/300086/read/30573521",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 30,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 4,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": 2,
-      "streak": 4,
-      "spark": [
-        5,
-        9,
-        3,
-        4
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 31,
+      "rank": 21,
       "keyword": "영국",
       "category": "시사",
-      "score": 3,
+      "score": 5,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 10,
+      "streak": 2,
       "spark": [
         8,
         0,
@@ -1045,86 +763,12 @@
         0,
         0,
         0,
-        3
+        3,
+        5
       ],
       "sensitive": true,
       "samples": []
     }
   ],
-  "fmkoreaSearch": {
-    "collectedAt": "2026-11-28T23:30:05.534Z",
-    "url": "https://www.fmkorea.com/best",
-    "items": [
-      {
-        "rank": 1,
-        "keyword": "카리나",
-        "change": 0,
-        "sensitive": false,
-        "matched": "카리나"
-      },
-      {
-        "rank": 2,
-        "keyword": "이강인",
-        "change": 2,
-        "sensitive": false,
-        "matched": "이강인"
-      },
-      {
-        "rank": 3,
-        "keyword": "맨유",
-        "change": 0,
-        "sensitive": false,
-        "matched": "맨유"
-      },
-      {
-        "rank": 4,
-        "keyword": "첼시",
-        "change": -2,
-        "sensitive": false,
-        "matched": "첼시"
-      },
-      {
-        "rank": 5,
-        "keyword": "김민재",
-        "change": 0,
-        "sensitive": false,
-        "matched": "김민재"
-      },
-      {
-        "rank": 6,
-        "keyword": "감스트",
-        "change": 2,
-        "sensitive": false,
-        "matched": "감스트"
-      },
-      {
-        "rank": 7,
-        "keyword": "와사비",
-        "change": -1,
-        "sensitive": false,
-        "matched": "와사비"
-      },
-      {
-        "rank": 8,
-        "keyword": "퀸와사비",
-        "change": -1,
-        "sensitive": false,
-        "matched": "퀸와사비"
-      },
-      {
-        "rank": 9,
-        "keyword": "듀오",
-        "change": 0,
-        "sensitive": true,
-        "matched": "듀오"
-      },
-      {
-        "rank": 10,
-        "keyword": "뮌헨",
-        "change": "new",
-        "sensitive": false,
-        "matched": "바이에른뮌헨"
-      }
-    ]
-  }
+  "fmkoreaSearch": null
 }
