@@ -1,27 +1,6 @@
 {
-  "generatedAt": "2026-11-28T03:00:23.714Z",
+  "generatedAt": "2026-11-29T01:45:52.156Z",
   "events": [
-    {
-      "id": "569373aece36734afd8f",
-      "title": "PFL 두바이(11월 14일): Nemkov vs Bilostenniy",
-      "category": "격투기",
-      "tags": [
-        "PFL",
-        "MMA",
-        "PFL Dubai",
-        "Vadim Nemkov",
-        "Sergei Bilostenniy"
-      ],
-      "series": "PFL",
-      "startsAt": "2026-11-14T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "PFL",
-      "sourceUrl": "https://pflmma.com/news/heavyweight-gold-on-the-line-as-vadim-nemkov-defends-his-pfl-world-title-against-sergei-bilostenniy-at-pfl-dubai",
-      "reason": "PFL 공식 뉴스 페이지에서 PFL Dubai 개최일(2026년 11월 14일, 토요일)이 명시됨."
-    },
     {
       "id": "49ee3b1f9df52ac279b8",
       "title": "Hello from Seattle: XBOX FanFest Comes Home November 12",
@@ -366,20 +345,20 @@
       "reason": "공식 게시물에서 11월 23일부터 27일까지의 XBOX 신규 게임 일정을 언급한다."
     },
     {
-      "id": "428294a4e30f823cc68d",
+      "id": "11f59bcbc041d14e10b2",
       "title": "Next Week on XBOX: New Games for November 30 to December 4",
-      "titleKo": "Xbox 위클리: 11/30-12/4 신규 게임",
+      "titleKo": "Next Week on XBOX 신규 라인업",
       "category": "게임",
       "tags": [],
-      "series": "Xbox Wire",
+      "series": "Next Week on XBOX",
       "startsAt": "2026-11-30T12:00:00+09:00",
       "timeTbd": true,
-      "eventMode": "scheduled",
+      "eventMode": "release-window",
       "datePrecision": "date",
       "confidence": "expected",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/",
-      "reason": "해당 주간 코너에서 11월 30일부터 12월 4일까지 출시 예정 게임을 소개한다."
+      "reason": "해당 주간에 출시 예정 게임을 소개하는 일정이 본문에 명시돼 있습니다."
     },
     {
       "id": "4f317775550a11f5d602",
@@ -444,13 +423,11 @@
     {
       "id": "c3ab91d804377d00ccd6",
       "title": "Football Manager and other hit franchises headline Apple Arcade’s holiday lineup",
-      "titleKo": "애플 아케이드 홀리데이 라인업",
+      "titleKo": "애플아케이드 홀리데이 라인업 공개",
       "category": "게임",
       "tags": [
         "Apple Arcade",
-        "Football Manager 27 Touch",
-        "출시",
-        "12월 3일"
+        "Football Manager 27 Touch"
       ],
       "series": "Apple Arcade",
       "startsAt": "2026-12-03T12:00:00+09:00",
@@ -460,7 +437,7 @@
       "confidence": "confirmed",
       "source": "Apple Newsroom",
       "sourceUrl": "https://www.apple.com/newsroom/2026/11/football-manager-and-other-hit-franchises-headline-apple-arcades-holiday-lineup/",
-      "reason": "공식 안내에서 Apple Arcade의 새 게임이 12월 3일 출시된다고 밝혔다."
+      "reason": "Apple Arcade의 홀리데이 라인업으로 12월 3일 신작들이 추가된다고 발표했다."
     },
     {
       "id": "e47ce5068027445e95e6",
@@ -643,13 +620,11 @@
     {
       "id": "52a66552fc763a31ed44",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "titleKo": "F1 ACADEMY 애플TV 미국 스트리밍",
+      "titleKo": "F1 ACADEMY 애플TV 미국 방영 시작",
       "category": "테크",
       "tags": [
         "Apple TV",
-        "F1 ACADEMY",
-        "스트리밍",
-        "미국"
+        "F1 ACADEMY"
       ],
       "series": "F1 ACADEMY",
       "startsAt": "2027-01-01T12:00:00+09:00",
@@ -659,7 +634,7 @@
       "confidence": "expected",
       "source": "Apple Newsroom",
       "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
-      "reason": "F1 ACADEMY를 애플TV가 2027년부터 미국에서 스트리밍한다고 발표했다."
+      "reason": "F1 ACADEMY가 2027년부터 미국에서 Apple TV로 스트리밍된다고 발표했다."
     },
     {
       "id": "c4b687a31a0822f86e63",
