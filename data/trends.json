@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T03:32:08.910Z",
+  "generatedAt": "2026-11-29T05:32:07.983Z",
   "sources": [
     {
       "id": "fmkorea",
       "name": "에펨코리아",
       "url": "https://www.fmkorea.com/best",
-      "posts": 41,
+      "posts": 42,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 22,
+      "posts": 19,
       "ok": true
     }
   ],
@@ -57,14 +57,14 @@
       "keyword": "카리나",
       "category": "연예",
       "score": 100,
-      "mentions": 10,
+      "mentions": 11,
       "sources": [
         "bobaedream",
         "fmkorea",
         "inven"
       ],
-      "delta": 5,
-      "streak": 8,
+      "delta": 0,
+      "streak": 9,
       "spark": [
         100,
         100,
@@ -73,13 +73,14 @@
         100,
         100,
         17,
+        100,
         100
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "산타 카리나 고화질 짤이 유독 쏟아진 이유",
-          "url": "https://www.fmkorea.com/10606224926",
+          "title": "카리나 때문에 분열된....여초 반응.jpg",
+          "url": "https://www.fmkorea.com/10606413078",
           "source": "fmkorea"
         },
         {
@@ -88,8 +89,8 @@
           "source": "inven"
         },
         {
-          "title": "카리나 때문에 분열된....여초 반응.jpg",
-          "url": "https://www.fmkorea.com/10606413078",
+          "title": "카리나 포스터 찢는 존박...mp4",
+          "url": "https://www.fmkorea.com/10606306838",
           "source": "fmkorea"
         }
       ],
@@ -101,6 +102,47 @@
     },
     {
       "rank": 2,
+      "keyword": "손흥민",
+      "category": "축구",
+      "score": 73,
+      "mentions": 6,
+      "sources": [
+        "bobaedream",
+        "clien",
+        "fmkorea"
+      ],
+      "delta": 4,
+      "streak": 2,
+      "spark": [
+        36,
+        73
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "손흥민 멀티골! LA FC 리그 플옾 2차전 4 대 1 대승!",
+          "url": "https://www.clien.net/service/board/park/19299938",
+          "source": "clien"
+        },
+        {
+          "title": "[LAFC v 세인트] 손흥민 쌍권총 난사 세리머니 ㄷㄷㄷㄷㄷ",
+          "url": "https://www.fmkorea.com/10606402191",
+          "source": "fmkorea"
+        },
+        {
+          "title": "오늘 손흥민 두골 작렬 장면",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1050872",
+          "source": "bobaedream"
+        }
+      ],
+      "fmSearch": {
+        "rank": 6,
+        "keyword": "손흥민",
+        "change": 3
+      }
+    },
+    {
+      "rank": 3,
       "keyword": "이강인",
       "category": "축구",
       "score": 58,
@@ -108,13 +150,14 @@
       "sources": [
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
         75,
         76,
         93,
         0,
+        58,
         58
       ],
       "sensitive": false,
@@ -132,18 +175,17 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "맨유",
       "category": "축구",
       "score": 58,
-      "mentions": 2,
+      "mentions": 3,
       "sources": [
         "fmkorea"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
-        41,
         50,
         42,
         43,
@@ -154,18 +196,24 @@
         72,
         60,
         0,
+        58,
         58
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "맨유 강등이 UFC인 이유",
-          "url": "https://www.fmkorea.com/10606002809",
+          "title": "전성기 시절 이분 오면 맨유 부활 가능 vs 불가능",
+          "url": "https://www.fmkorea.com/10605904273",
           "source": "fmkorea"
         },
         {
           "title": "[스카이스포츠] 포체티노 : “맨유는 현실을 받아들여야 합니다.”",
           "url": "https://www.fmkorea.com/10606142072",
+          "source": "fmkorea"
+        },
+        {
+          "title": "맨유 수비진 1인칭 상대 시점....MP4",
+          "url": "https://www.fmkorea.com/10605862356",
           "source": "fmkorea"
         }
       ],
@@ -176,173 +224,20 @@
       }
     },
     {
-      "rank": 4,
-      "keyword": "첼시",
-      "category": "축구",
-      "score": 38,
-      "mentions": 1,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        74,
-        80,
-        70,
-        85,
-        65,
-        90,
-        65,
-        52,
-        67,
-        47,
-        0,
-        38
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "노팅엄vs첼시 골장면.gif",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482240",
-          "source": "dcinside"
-        }
-      ],
-      "fmSearch": {
-        "rank": 6,
-        "keyword": "첼시",
-        "change": -2
-      }
-    },
-    {
       "rank": 5,
-      "keyword": "김민재",
-      "category": "축구",
-      "score": 37,
-      "mentions": 0,
-      "sources": [],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        43,
-        59,
-        53,
-        32,
-        0,
-        37
-      ],
-      "sensitive": false,
-      "samples": [],
-      "fmSearch": {
-        "rank": 4,
-        "keyword": "김민재",
-        "change": 1
-      }
-    },
-    {
-      "rank": 6,
-      "keyword": "손흥민",
-      "category": "축구",
-      "score": 36,
-      "mentions": 4,
-      "sources": [
-        "fmkorea"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        36
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[LAFC v 세인트] 손흥민 선제골 ㄷㄷㄷㄷㄷ 1-0",
-          "url": "https://www.fmkorea.com/10606371551",
-          "source": "fmkorea"
-        },
-        {
-          "title": "[LAFC v 세인트] 손흥민 멀티골 ㄷㄷㄷㄷㄷ 3-0",
-          "url": "https://www.fmkorea.com/10606399486",
-          "source": "fmkorea"
-        },
-        {
-          "title": "[LAFC v 세인트] 손흥민 쌍권총 난사 세리머니 ㄷㄷㄷㄷㄷ",
-          "url": "https://www.fmkorea.com/10606402191",
-          "source": "fmkorea"
-        }
-      ],
-      "fmSearch": {
-        "rank": 10,
-        "keyword": "손흥민",
-        "change": "new"
-      }
-    },
-    {
-      "rank": 7,
-      "keyword": "감스트",
-      "category": "기타",
-      "score": 34,
-      "mentions": 0,
-      "sources": [],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        7,
-        44,
-        41,
-        32,
-        0,
-        34
-      ],
-      "sensitive": false,
-      "samples": [],
-      "fmSearch": {
-        "rank": 5,
-        "keyword": "감스트",
-        "change": 1
-      }
-    },
-    {
-      "rank": 8,
-      "keyword": "와사비",
-      "category": "기타",
-      "score": 26,
-      "mentions": 0,
-      "sources": [],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        57,
-        39,
-        44,
-        42,
-        25,
-        0,
-        26
-      ],
-      "sensitive": false,
-      "samples": [],
-      "fmSearch": {
-        "rank": 7,
-        "keyword": "와사비",
-        "change": 0
-      }
-    },
-    {
-      "rank": 9,
       "keyword": "AI",
       "category": "테크",
-      "score": 25,
+      "score": 37,
       "mentions": 5,
       "sources": [
+        "clien",
         "dcinside",
         "dogdrip",
         "inven"
       ],
-      "delta": -8,
-      "streak": 12,
+      "delta": 4,
+      "streak": 13,
       "spark": [
-        39,
         50,
         60,
         23,
@@ -353,58 +248,178 @@
         47,
         27,
         100,
-        25
+        25,
+        37
       ],
       "sensitive": false,
       "samples": [
+        {
+          "title": "AI의 문제는 시험 치팅이 아니라 실무도 가능하다는 것이라고 봅니다.",
+          "url": "https://www.clien.net/service/board/park/19299949",
+          "source": "clien"
+        },
         {
           "title": "AI가 직업을 대체하는걸 보며 환호하는 특붕이",
           "url": "https://www.dogdrip.net/737089130",
           "source": "dogdrip"
         },
         {
-          "title": "유튜브 Ai slop영상들의 정체",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482236",
+          "title": "싱글벙글 국가별 ai 친화도 순위",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482376",
           "source": "dcinside"
-        },
-        {
-          "title": "요즘 AI가 편하다 보니까 리포트도 영어로 한번 더 보내주는편임",
-          "url": "https://www.inven.co.kr/board/overwatch/4538/5941916",
-          "source": "inven"
         }
       ]
     },
     {
-      "rank": 10,
-      "keyword": "레알마드리드",
+      "rank": 6,
+      "keyword": "김민재",
       "category": "축구",
-      "score": 24,
+      "score": 36,
       "mentions": 0,
       "sources": [],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
-        15,
+        43,
+        59,
+        53,
+        32,
         0,
-        24
+        37,
+        36
       ],
       "sensitive": false,
       "samples": [],
       "fmSearch": {
+        "rank": 4,
+        "keyword": "김민재",
+        "change": 0
+      }
+    },
+    {
+      "rank": 7,
+      "keyword": "감스트",
+      "category": "기타",
+      "score": 32,
+      "mentions": 0,
+      "sources": [],
+      "delta": 0,
+      "streak": 2,
+      "spark": [
+        7,
+        44,
+        41,
+        32,
+        0,
+        34,
+        32
+      ],
+      "sensitive": false,
+      "samples": [],
+      "fmSearch": {
+        "rank": 5,
+        "keyword": "감스트",
+        "change": 0
+      }
+    },
+    {
+      "rank": 8,
+      "keyword": "첼시",
+      "category": "축구",
+      "score": 30,
+      "mentions": 1,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -4,
+      "streak": 2,
+      "spark": [
+        80,
+        70,
+        85,
+        65,
+        90,
+        65,
+        52,
+        67,
+        47,
+        0,
+        38,
+        30
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "노팅엄vs첼시 골장면.gif",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482240",
+          "source": "dcinside"
+        }
+      ],
+      "fmSearch": {
         "rank": 8,
+        "keyword": "첼시",
+        "change": -2
+      }
+    },
+    {
+      "rank": 9,
+      "keyword": "레알마드리드",
+      "category": "축구",
+      "score": 27,
+      "mentions": 0,
+      "sources": [],
+      "delta": 1,
+      "streak": 2,
+      "spark": [
+        15,
+        0,
+        24,
+        27
+      ],
+      "sensitive": false,
+      "samples": [],
+      "fmSearch": {
+        "rank": 7,
         "keyword": "레알",
         "change": 1
+      }
+    },
+    {
+      "rank": 10,
+      "keyword": "와사비",
+      "category": "기타",
+      "score": 19,
+      "mentions": 0,
+      "sources": [],
+      "delta": -2,
+      "streak": 2,
+      "spark": [
+        57,
+        39,
+        44,
+        42,
+        25,
+        0,
+        26,
+        19
+      ],
+      "sensitive": false,
+      "samples": [],
+      "fmSearch": {
+        "rank": 9,
+        "keyword": "와사비",
+        "change": -2
       }
     },
     {
       "rank": 11,
       "keyword": "퀸와사비",
       "category": "기타",
-      "score": 19,
+      "score": 17,
       "mentions": 0,
       "sources": [],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
         47,
         84,
@@ -416,28 +431,29 @@
         29,
         22,
         0,
-        19
+        19,
+        17
       ],
       "sensitive": false,
       "samples": [],
       "fmSearch": {
-        "rank": 9,
+        "rank": 10,
         "keyword": "퀸와사비",
-        "change": -1
+        "change": 0
       }
     },
     {
       "rank": 12,
       "keyword": "교통사고",
-      "category": "기타",
-      "score": 15,
+      "category": "시사",
+      "score": 14,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
         20,
         12,
@@ -446,21 +462,11 @@
         13,
         0,
         0,
-        15
+        15,
+        14
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "교통사고난 뒤 병원에서 귀인을 만남.",
-          "url": "https://www.dogdrip.net/737080779",
-          "source": "dogdrip"
-        },
-        {
-          "title": "교통사고난 뒤 병원에서 귀인을 만남",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1050772",
-          "source": "bobaedream"
-        }
-      ]
+      "sensitive": true,
+      "samples": []
     },
     {
       "rank": 13,
@@ -472,14 +478,15 @@
         "dogdrip",
         "fmkorea"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
         10,
         0,
         11,
         16,
         0,
+        14,
         14
       ],
       "sensitive": true,
@@ -487,61 +494,35 @@
     },
     {
       "rank": 14,
-      "keyword": "듀오",
-      "category": "테크",
-      "score": 14,
+      "keyword": "수석합격자",
+      "category": "기타",
+      "score": 12,
       "mentions": 2,
       "sources": [
-        "clien",
-        "fmkorea"
+        "bobaedream",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        56,
-        0,
-        51,
-        47,
-        0,
-        34,
-        32,
-        0,
-        14
+        12
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "글로벌화된 생방송 중 아이폰 듀오 깨진영상",
-          "url": "https://www.fmkorea.com/10606228870",
-          "source": "fmkorea"
+          "title": "21세 행시 수석 합격자 \"AI 컨닝 반드시 들통 날 것\"",
+          "url": "https://www.dogdrip.net/737095962",
+          "source": "dogdrip"
         },
         {
-          "title": "GTA6 남녀 듀오 나온다길래 이걸 기대했죠",
-          "url": "https://www.clien.net/service/board/park/19299912",
-          "source": "clien"
+          "title": "행정고시 수석합격자..",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1050827",
+          "source": "bobaedream"
         }
       ]
     },
     {
       "rank": 15,
-      "keyword": "법무부",
-      "category": "시사",
-      "score": 13,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "fmkorea"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        13
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 16,
       "keyword": "국민연금",
       "category": "돈",
       "score": 12,
@@ -550,8 +531,8 @@
         "dcinside",
         "dogdrip"
       ],
-      "delta": -10,
-      "streak": 4,
+      "delta": 1,
+      "streak": 5,
       "spark": [
         25,
         0,
@@ -561,6 +542,7 @@
         10,
         15,
         18,
+        12,
         12
       ],
       "sensitive": false,
@@ -573,8 +555,26 @@
       ]
     },
     {
+      "rank": 16,
+      "keyword": "9급 공무원",
+      "category": "시사",
+      "score": 12,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "fmkorea"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        12
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
       "rank": 17,
-      "keyword": "유치원",
+      "keyword": "유치원 민원",
       "category": "기타",
       "score": 11,
       "mentions": 2,
@@ -585,6 +585,9 @@
       "delta": null,
       "streak": 1,
       "spark": [
+        13,
+        0,
+        0,
         11
       ],
       "sensitive": false,
@@ -603,6 +606,30 @@
     },
     {
       "rank": 18,
+      "keyword": "커피",
+      "category": "기타",
+      "score": 10,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        10
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "삼성이 커피를 안파는 이유",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1050868",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 19,
       "keyword": "수능",
       "category": "시사",
       "score": 10,
@@ -611,8 +638,8 @@
         "dcinside",
         "dogdrip"
       ],
-      "delta": -14,
-      "streak": 4,
+      "delta": 0,
+      "streak": 5,
       "spark": [
         7,
         0,
@@ -620,6 +647,7 @@
         8,
         12,
         21,
+        10,
         10
       ],
       "sensitive": false,
@@ -637,122 +665,113 @@
       ]
     },
     {
-      "rank": 19,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 10,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": -16,
-      "streak": 6,
-      "spark": [
-        5,
-        9,
-        3,
-        4,
-        32,
-        10
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
       "rank": 20,
       "keyword": "성폭행",
       "category": "시사",
-      "score": 9,
+      "score": 8,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
-        9
+        9,
+        8
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 21,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 8,
-      "mentions": 5,
+      "keyword": "현대차",
+      "category": "자동차",
+      "score": 7,
+      "mentions": 2,
       "sources": [
-        "bobaedream",
-        "dcinside",
-        "dogdrip"
+        "fmkorea"
       ],
-      "delta": -10,
-      "streak": 6,
+      "delta": 1,
+      "streak": 2,
       "spark": [
-        22,
         8,
-        14,
-        9,
-        8,
-        0,
-        2,
-        4,
-        6,
-        10,
-        15,
-        8
+        7
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "日소니 최첨단 제품 출시에 韓깜짝... 따라갈 수 없는 일본의 기술력",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482268",
-          "source": "dcinside"
+          "title": "7년전 현대차에서 만든 자율주행을 극찬하는 정의선 회장 ㄷㄷ",
+          "url": "https://www.fmkorea.com/10606412069",
+          "source": "fmkorea"
         },
         {
-          "title": "일본의 푸딩 계란말이 한번 해봤슴니다",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1050837",
-          "source": "bobaedream"
-        },
-        {
-          "title": "일본 수족관에 여행간 디시인.jpg",
-          "url": "https://www.dogdrip.net/737080508",
-          "source": "dogdrip"
+          "title": "포텐 간 현대차 문제점 협력사 반응",
+          "url": "https://www.fmkorea.com/10606506434",
+          "source": "fmkorea"
         }
       ]
     },
     {
       "rank": 22,
-      "keyword": "현대차",
-      "category": "자동차",
-      "score": 8,
+      "keyword": "지피티",
+      "category": "게임",
+      "score": 6,
       "mentions": 2,
       "sources": [
-        "fmkorea"
+        "dcinside",
+        "inven"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        8
+        6
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "유튜브 조회수 220만 찍은 현대자동차 현 민심 ㄷㄷㄷㄷ",
-          "url": "https://www.fmkorea.com/10606284516",
-          "source": "fmkorea"
+          "title": "지피티로 모코코 배경화면 만들었어!",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4346450",
+          "source": "inven"
         },
         {
-          "title": "7년전 현대차에서 만든 자율주행을 극찬하는 정의선 회장 ㄷㄷ",
-          "url": "https://www.fmkorea.com/10606412069",
-          "source": "fmkorea"
+          "title": "념글 만화 : 제미니, 클로드, 지피티 원시 CoT 비교...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482321",
+          "source": "dcinside"
         }
       ]
     },
     {
       "rank": 23,
+      "keyword": "굿즈",
+      "category": "게임",
+      "score": 6,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        6
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "아내가 화난 순간을 굿즈로 만드는 남편",
+          "url": "https://www.dogdrip.net/737151558",
+          "source": "dogdrip"
+        },
+        {
+          "title": "유희왕 굿즈 주의사항...jpg",
+          "url": "https://www.inven.co.kr/board/maple/5974/7469561",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 24,
       "keyword": "클로드",
       "category": "테크",
       "score": 6,
@@ -761,13 +780,14 @@
         "dcinside",
         "dogdrip"
       ],
-      "delta": -8,
-      "streak": 5,
+      "delta": -1,
+      "streak": 6,
       "spark": [
         10,
         6,
         15,
         9,
+        6,
         6
       ],
       "sensitive": false,
@@ -780,34 +800,6 @@
       ]
     },
     {
-      "rank": 24,
-      "keyword": "예비군",
-      "category": "시사",
-      "score": 6,
-      "mentions": 3,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": -9,
-      "streak": 2,
-      "spark": [
-        6,
-        0,
-        20,
-        29,
-        21,
-        11,
-        13,
-        0,
-        5,
-        0,
-        9,
-        6
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
       "rank": 25,
       "keyword": "리니지",
       "category": "게임",
@@ -817,9 +809,10 @@
         "dcinside",
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
+        5,
         5
       ],
       "sensitive": false,
@@ -838,25 +831,74 @@
     },
     {
       "rank": 26,
-      "keyword": "중국인",
-      "category": "시사",
+      "keyword": "FM27",
+      "category": "게임",
       "score": 3,
       "mentions": 2,
       "sources": [
-        "dcinside",
-        "inven"
+        "fmkorea"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
         3
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "[FM27] 시즌 결산 자동 업데이트 포함 버전 (MOTTA)",
+          "url": "https://www.fmkorea.com/10606281936",
+          "source": "fmkorea"
+        },
+        {
+          "title": "[FM27] 이적시장 간 몸값 변동 알림 플러그인 자동 업데이트 (MOTTA)",
+          "url": "https://www.fmkorea.com/10606331215",
+          "source": "fmkorea"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 2,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -6,
+      "streak": 7,
+      "spark": [
+        8,
+        14,
+        9,
+        8,
+        0,
+        2,
+        4,
+        6,
+        10,
+        15,
+        8,
+        2
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "日소니 최첨단 제품 출시에 韓깜짝... 따라갈 수 없는 일본의 기술력",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482268",
+          "source": "dcinside"
+        },
+        {
+          "title": "점점 한국화 되어가는 일본 근황",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482346",
+          "source": "dcinside"
+        }
+      ]
     }
   ],
   "fmkoreaSearch": {
-    "collectedAt": "2026-11-29T03:30:05.808Z",
+    "collectedAt": "2026-11-29T05:30:06.164Z",
     "url": "https://www.fmkorea.com/best",
     "items": [
       {
@@ -883,51 +925,51 @@
       {
         "rank": 4,
         "keyword": "김민재",
-        "change": 1,
+        "change": 0,
         "sensitive": false,
         "matched": "김민재"
       },
       {
         "rank": 5,
         "keyword": "감스트",
-        "change": 1,
+        "change": 0,
         "sensitive": false,
         "matched": "감스트"
       },
       {
         "rank": 6,
-        "keyword": "첼시",
-        "change": -2,
+        "keyword": "손흥민",
+        "change": 3,
         "sensitive": false,
-        "matched": "첼시"
+        "matched": "손흥민"
       },
       {
         "rank": 7,
-        "keyword": "와사비",
-        "change": 0,
-        "sensitive": false,
-        "matched": "와사비"
-      },
-      {
-        "rank": 8,
         "keyword": "레알",
         "change": 1,
         "sensitive": false,
         "matched": "레알마드리드"
       },
       {
-        "rank": 9,
-        "keyword": "퀸와사비",
-        "change": -1,
+        "rank": 8,
+        "keyword": "첼시",
+        "change": -2,
         "sensitive": false,
-        "matched": "퀸와사비"
+        "matched": "첼시"
+      },
+      {
+        "rank": 9,
+        "keyword": "와사비",
+        "change": -2,
+        "sensitive": false,
+        "matched": "와사비"
       },
       {
         "rank": 10,
-        "keyword": "손흥민",
-        "change": "new",
+        "keyword": "퀸와사비",
+        "change": 0,
         "sensitive": false,
-        "matched": "손흥민"
+        "matched": "퀸와사비"
       }
     ]
   }
