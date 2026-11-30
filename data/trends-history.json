@@ -1,137 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-11-26T07:50:56.565Z",
-      "keywords": [
-        {
-          "keyword": "김준표",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "존박",
-          "rank": 2,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 3,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "카페",
-          "rank": 4,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "대한민국",
-          "rank": 5,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "둠스데이",
-          "rank": 6,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "쏘나타",
-          "rank": 7,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "한국은행",
-          "rank": 8,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "보조배터리",
-          "rank": 9,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "김도영",
-          "rank": 10,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 11,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "KBO",
-          "rank": 12,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "제우스",
-          "rank": 13,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "아파트",
-          "rank": 14,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "서울",
-          "rank": 15,
-          "score": 9,
-          "sensitive": true
-        },
-        {
-          "keyword": "림버스",
-          "rank": 16,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 17,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "리니지",
-          "rank": 18,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 19,
-          "score": 6,
-          "sensitive": true
-        },
-        {
-          "keyword": "젠지",
-          "rank": 20,
-          "score": 6,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 21,
-          "score": 6,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-11-26T07:53:21.697Z",
       "keywords": [
         {
@@ -8588,6 +8457,125 @@
           "keyword": "최민희",
           "rank": 14,
           "score": 28,
+          "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-11-30T19:31:43.771Z",
+      "keywords": [
+        {
+          "keyword": "카리나",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 81,
+          "sensitive": false
+        },
+        {
+          "keyword": "대통령",
+          "rank": 3,
+          "score": 63,
+          "sensitive": true
+        },
+        {
+          "keyword": "여초",
+          "rank": 4,
+          "score": 54,
+          "sensitive": false
+        },
+        {
+          "keyword": "김준표",
+          "rank": 5,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "판사",
+          "rank": 6,
+          "score": 42,
+          "sensitive": true
+        },
+        {
+          "keyword": "안세영",
+          "rank": 7,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 8,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 9,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "타입문",
+          "rank": 10,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "림버스",
+          "rank": 11,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 12,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "금손어워즈",
+          "rank": 13,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "금손",
+          "rank": 14,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "집값",
+          "rank": 15,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "클체",
+          "rank": 16,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "칼부림",
+          "rank": 17,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "최민희",
+          "rank": 18,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "중국인",
+          "rank": 19,
+          "score": 14,
           "sensitive": true
         }
       ]
