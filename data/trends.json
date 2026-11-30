@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:31:43.771Z",
+  "generatedAt": "2026-11-30T21:31:50.632Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 63,
+      "posts": 62,
       "ok": true
     },
     {
@@ -54,20 +54,37 @@
   "keywords": [
     {
       "rank": 1,
+      "keyword": "대통령",
+      "category": "시사",
+      "score": 100,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": 2,
+      "streak": 2,
+      "spark": [
+        63,
+        100
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 2,
       "keyword": "카리나",
       "category": "연예",
-      "score": 100,
-      "mentions": 4,
+      "score": 94,
+      "mentions": 3,
       "sources": [
         "clien",
         "dcinside",
-        "dogdrip",
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
-        100,
         12,
         100,
         39,
@@ -78,7 +95,8 @@
         0,
         30,
         0,
-        100
+        100,
+        94
       ],
       "sensitive": false,
       "samples": [
@@ -100,20 +118,89 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "keyword": "대한민국",
+      "category": "기타",
+      "score": 72,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "대한민국에 남아 있는 아름다운 문화",
+          "url": "https://www.dogdrip.net/737379091",
+          "source": "dogdrip"
+        },
+        {
+          "title": "비상걸린 대한민국 씨름판.jpg",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051281",
+          "source": "bobaedream"
+        },
+        {
+          "title": "대한민국 평범한 어느 중1의 간식..jpg",
+          "url": "https://www.dogdrip.net/737366766",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "keyword": "몬스터",
+      "category": "자동차",
+      "score": 70,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        70
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "현재 해외에서 핫한 몬스터 vs 레드불 신경전 싸움..jpg",
+          "url": "https://www.dogdrip.net/737357184",
+          "source": "dogdrip"
+        },
+        {
+          "title": "지금 해외에서 난리난 몬스터 vs 레드불 사건.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77575051",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "keyword": "AI",
       "category": "테크",
-      "score": 81,
-      "mentions": 4,
+      "score": 67,
+      "mentions": 3,
       "sources": [
         "dcinside",
-        "dogdrip",
-        "inven"
+        "dogdrip"
       ],
-      "delta": -1,
-      "streak": 2,
+      "delta": -2,
+      "streak": 3,
       "spark": [
-        63,
         100,
         48,
         100,
@@ -124,7 +211,8 @@
         80,
         0,
         100,
-        81
+        81,
+        67
       ],
       "sensitive": false,
       "samples": [
@@ -134,84 +222,24 @@
           "source": "dogdrip"
         },
         {
-          "title": "AI) 군단장 레이드부터 카제로스 레이드를 지나 그림자 레이드에 이르기까지",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4348351",
-          "source": "inven"
-        },
-        {
-          "title": "현제 AI로 안락사 당하는 게임.bot",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482662",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "대통령",
-      "category": "시사",
-      "score": 63,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        63
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 4,
-      "keyword": "여초",
-      "category": "연예",
-      "score": 54,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 1,
-      "streak": 2,
-      "spark": [
-        90,
-        0,
-        84,
-        54
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "요즘 여초 발작 가성비 1위 단어",
-          "url": "https://www.dogdrip.net/737340071",
+          "title": "이젠 진짜로 구별 안된다는 AI 영상..",
+          "url": "https://www.dogdrip.net/737394873",
           "source": "dogdrip"
-        },
-        {
-          "title": "카리나 산타에 여초 대충격 ㄷㄷㄷㄷ 남초 연말 천하통일 .",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482549",
-          "source": "dcinside"
-        },
-        {
-          "title": "여초에서도 욕 하는 육아휴직 제도",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482689",
-          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "keyword": "김준표",
       "category": "시사",
-      "score": 42,
+      "score": 66,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
       "delta": -1,
-      "streak": 2,
+      "streak": 3,
       "spark": [
         8,
         26,
@@ -220,7 +248,8 @@
         75,
         0,
         85,
-        42
+        42,
+        66
       ],
       "sensitive": false,
       "samples": [
@@ -237,10 +266,10 @@
       ]
     },
     {
-      "rank": 6,
-      "keyword": "판사",
-      "category": "테크",
-      "score": 42,
+      "rank": 7,
+      "keyword": "여교사",
+      "category": "기타",
+      "score": 61,
       "mentions": 2,
       "sources": [
         "bobaedream",
@@ -249,25 +278,101 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        42
+        61
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 60,
+      "mentions": 6,
+      "sources": [
+        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 0,
+      "streak": 26,
+      "spark": [
+        21,
+        10,
+        9,
+        10,
+        23,
+        4,
+        21,
+        100,
+        23,
+        55,
+        34,
+        60
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "일본에 오픈한 순두부집",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051185",
+          "source": "bobaedream"
+        },
+        {
+          "title": "일본 인턴 회식참여 논란",
+          "url": "https://www.dogdrip.net/737370159",
+          "source": "dogdrip"
+        },
+        {
+          "title": "일본 경제는 왜 이렇게 망했을까?",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482585",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "치킨",
+      "category": "연예",
+      "score": 55,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        55
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "치킨 아예 안먹는 안세영 선수",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051226",
+          "source": "bobaedream"
+        },
+        {
+          "title": "치킨결과나옴",
+          "url": "https://www.inven.co.kr/board/fifaonline4/3146/8678262",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "keyword": "안세영",
       "category": "연예",
-      "score": 35,
+      "score": 55,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -3,
+      "streak": 2,
       "spark": [
-        35
+        35,
+        55
       ],
       "sensitive": false,
       "samples": [
@@ -284,65 +389,18 @@
       ]
     },
     {
-      "rank": 8,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 34,
-      "mentions": 5,
-      "sources": [
-        "bobaedream",
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 0,
-      "streak": 25,
-      "spark": [
-        7,
-        21,
-        10,
-        9,
-        10,
-        23,
-        4,
-        21,
-        100,
-        23,
-        55,
-        34
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "일본 인턴 회식참여 논란",
-          "url": "https://www.dogdrip.net/737370159",
-          "source": "dogdrip"
-        },
-        {
-          "title": "이제야 보이는 일본의 집값",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482612",
-          "source": "dcinside"
-        },
-        {
-          "title": "일본설사초밥 이찍노예는있다",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051260",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 11,
       "keyword": "이재명",
       "category": "시사",
-      "score": 32,
+      "score": 50,
       "mentions": 3,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
-      "delta": -4,
-      "streak": 4,
+      "delta": -2,
+      "streak": 5,
       "spark": [
-        17,
         62,
         21,
         0,
@@ -353,55 +411,23 @@
         76,
         100,
         64,
-        32
+        32,
+        50
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 10,
-      "keyword": "타입문",
-      "category": "게임",
-      "score": 26,
-      "mentions": 4,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        26
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "타입문)현장을 모르는 나스특",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77574782",
-          "source": "ruliweb"
-        },
-        {
-          "title": "타입문)'설정노트 산다씨!'의 취급은 좀 웃김 ㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77574731",
-          "source": "ruliweb"
-        },
-        {
-          "title": "타입문 세계관에서 작정하고 사기캐로 밀어준 인간",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77574838",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 11,
+      "rank": 12,
       "keyword": "림버스",
       "category": "게임",
-      "score": 22,
-      "mentions": 3,
+      "score": 44,
+      "mentions": 8,
       "sources": [
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
         10,
         11,
@@ -410,67 +436,24 @@
         60,
         41,
         0,
-        22
+        22,
+        44
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "림버스) 난 뭐 기싸움 이런 거 다 괜찮은데",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77574766",
+          "title": "림버스) 스팀 11월 평가 그래프 웃김",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77574927",
           "source": "ruliweb"
         },
         {
-          "title": "림버스) 김지훈한테 림버스좀 '제대로' 아껴주라고 하고싶음",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77574378",
+          "title": "림버스) 디렉터 김지훈이 아니라 작가 김지훈으로서도 크게 실망했음",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77574749",
           "source": "ruliweb"
         },
         {
-          "title": "림버스)오늘 방송요약",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77574628",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 21,
-      "mentions": 6,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        4,
-        38,
-        25,
-        0,
-        0,
-        0,
-        0,
-        20,
-        24,
-        20,
-        0,
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블루아카) 메이플 콜라보 섭섭해졌어",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77565579",
-          "source": "ruliweb"
-        },
-        {
-          "title": "(블루아카) 대코토 찬양을 시작하겠습니다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77571366",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카) 히에엨...히나+아리스..",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570564",
+          "title": "림버스) 매번하는 지훈교육이 좇같은 점",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570282",
           "source": "ruliweb"
         }
       ]
@@ -479,13 +462,13 @@
       "rank": 13,
       "keyword": "금손어워즈",
       "category": "게임",
-      "score": 21,
-      "mentions": 3,
+      "score": 43,
+      "mentions": 6,
       "sources": [
         "inven"
       ],
-      "delta": -3,
-      "streak": 7,
+      "delta": 0,
+      "streak": 8,
       "spark": [
         16,
         11,
@@ -497,10 +480,16 @@
         37,
         36,
         52,
-        21
+        21,
+        43
       ],
       "sensitive": false,
       "samples": [
+        {
+          "title": "[금손어워즈] INT4얼굴이 1차 통과했슴니다..!",
+          "url": "https://www.inven.co.kr/board/maple/5974/7474566",
+          "source": "inven"
+        },
         {
           "title": "[금손어워즈] 의상부문 '내가 바로 사냥개 세트' 입니다!",
           "url": "https://www.inven.co.kr/board/maple/5974/7474893",
@@ -510,122 +499,267 @@
           "title": "[금손어워즈] 건방진 흉성 출품했습니다",
           "url": "https://www.inven.co.kr/board/maple/5974/7474901",
           "source": "inven"
-        },
-        {
-          "title": "[금손어워즈] 사이좋은 눈 / 사이먼 눈 제출했습니다!",
-          "url": "https://www.inven.co.kr/board/maple/5974/7475648",
-          "source": "inven"
         }
       ]
     },
     {
       "rank": 14,
-      "keyword": "금손",
+      "keyword": "시즌2",
       "category": "게임",
-      "score": 19,
-      "mentions": 3,
+      "score": 42,
+      "mentions": 2,
       "sources": [
-        "inven"
+        "inven",
+        "ruliweb"
       ],
-      "delta": -1,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        38,
-        19
+        42
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "와 금손은손에 이런게존재하다니",
-          "url": "https://www.inven.co.kr/board/maple/5974/7474037",
+          "title": "(심각)언리미티드 시즌2를 찍은 GMS 근황",
+          "url": "https://www.inven.co.kr/board/maple/5974/7474567",
           "source": "inven"
         },
         {
-          "title": "금손은손,,,웹페이지,,담당자는,,,보시오...",
-          "url": "https://www.inven.co.kr/board/maple/5974/7474105",
-          "source": "inven"
-        },
-        {
-          "title": "금손 '작고 소중한 공포' 펫 심사 떨어진 후기",
-          "url": "https://www.inven.co.kr/board/maple/5974/7474670",
-          "source": "inven"
+          "title": "림버스) 게임성이 시즌2로 회귀하지 않을까?",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77574311",
+          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 15,
-      "keyword": "집값",
-      "category": "돈",
-      "score": 17,
-      "mentions": 2,
+      "keyword": "블루아카이브",
+      "category": "게임",
+      "score": 37,
+      "mentions": 6,
       "sources": [
-        "dcinside"
+        "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -3,
+      "streak": 2,
       "spark": [
+        38,
+        25,
+        0,
+        0,
+        0,
+        0,
+        20,
+        24,
+        20,
+        0,
         21,
-        0,
-        0,
-        0,
-        0,
-        21,
-        0,
-        17
+        37
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "(블루아카) 대코토 찬양을 시작하겠습니다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77571366",
+          "source": "ruliweb"
+        },
+        {
+          "title": "블루아카) 호시노와 그 꿈이 남기고 간 흔적들",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77536455",
+          "source": "ruliweb"
+        },
+        {
+          "title": "블루아카) 히에엨...히나+아리스..",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570564",
+          "source": "ruliweb"
+        }
+      ]
     },
     {
       "rank": 16,
-      "keyword": "클체",
+      "keyword": "사냥터",
       "category": "게임",
-      "score": 16,
-      "mentions": 3,
+      "score": 34,
+      "mentions": 2,
       "sources": [
+        "dcinside",
         "inven"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        5,
+        43,
         0,
-        0,
-        32,
-        22,
-        0,
-        16
+        34
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "현시점 클체와 클체비에 대한 의견. (장문주의)",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/772130",
-          "source": "inven"
+          "title": "이거 사냥터 누가 주인임? ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482611",
+          "source": "dcinside"
         },
         {
-          "title": "지금 클체 민심 보면",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/772097",
-          "source": "inven"
-        },
-        {
-          "title": "클체시 버리는스킬들",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/772079",
+          "title": "노가다 사냥터 추천. 과금러형들은 안봐도됨",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/772166",
           "source": "inven"
         }
       ]
     },
     {
       "rank": 17,
-      "keyword": "칼부림",
-      "category": "게임",
-      "score": 14,
+      "keyword": "중국",
+      "category": "시사",
+      "score": 33,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        10,
+        6,
+        0,
+        5,
+        0,
+        12,
+        22,
+        0,
+        0,
+        0,
+        33
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 18,
+      "keyword": "전기차",
+      "category": "자동차",
+      "score": 33,
       "mentions": 2,
+      "sources": [
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        33
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "베트남 전기차 빈페스트 근황",
+          "url": "https://www.dogdrip.net/737375654",
+          "source": "dogdrip"
+        },
+        {
+          "title": "중국과 전기차, 제조업과 산업의 붕괴",
+          "url": "https://www.dogdrip.net/737402191",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "keyword": "리부트",
+      "category": "게임",
+      "score": 32,
+      "mentions": 3,
       "sources": [
         "inven"
       ],
       "delta": null,
       "streak": 1,
+      "spark": [
+        32
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "[클래스 리부트 정보] 법사 &기사 리부트 GIF추가",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/772366",
+          "source": "inven"
+        },
+        {
+          "title": "리부트 전 확인 용",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/772219",
+          "source": "inven"
+        },
+        {
+          "title": "리부트 가장 성공적이였던 클래스",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/772360",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "keyword": "강릉",
+      "category": "시사",
+      "score": 31,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        31
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 21,
+      "keyword": "헤카테",
+      "category": "게임",
+      "score": 29,
+      "mentions": 3,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        27,
+        37,
+        0,
+        29
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "[금손 어워즈] 솔 헤카테 스티치 제출했습니다!",
+          "url": "https://www.inven.co.kr/board/maple/5974/7474386",
+          "source": "inven"
+        },
+        {
+          "title": "헤카테 개웃기네이거",
+          "url": "https://www.inven.co.kr/board/maple/5974/7473961",
+          "source": "inven"
+        },
+        {
+          "title": "헤카테 이거 뭔가 갬성 좋네",
+          "url": "https://www.inven.co.kr/board/maple/5974/7474508",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "keyword": "칼부림",
+      "category": "게임",
+      "score": 22,
+      "mentions": 2,
+      "sources": [
+        "inven"
+      ],
+      "delta": -5,
+      "streak": 2,
       "spark": [
         14,
         0,
@@ -633,22 +767,23 @@
         0,
         48,
         0,
-        14
+        14,
+        22
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 18,
+      "rank": 23,
       "keyword": "최민희",
       "category": "시사",
-      "score": 14,
+      "score": 22,
       "mentions": 2,
       "sources": [
         "bobaedream"
       ],
-      "delta": -4,
-      "streak": 3,
+      "delta": -5,
+      "streak": 4,
       "spark": [
         17,
         0,
@@ -658,32 +793,8 @@
         0,
         23,
         28,
-        14
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 19,
-      "keyword": "중국인",
-      "category": "기타",
-      "score": 14,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        8,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        14
+        14,
+        22
       ],
       "sensitive": true,
       "samples": []
