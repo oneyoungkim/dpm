@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:32:01.377Z",
+  "generatedAt": "2026-11-30T11:31:58.026Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,342 +47,26 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 19,
+      "posts": 21,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "반도체",
-      "category": "테크",
-      "score": 100,
-      "mentions": 4,
-      "sources": [
-        "clien",
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 9,
-      "streak": 2,
-      "spark": [
-        24,
-        100
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "미국 반도체 과잉생산에 15% 관세는 웃기는 처사네요",
-          "url": "https://www.clien.net/service/board/park/19300493",
-          "source": "clien"
-        },
-        {
-          "title": "삭제된 호남 반도체 영상",
-          "url": "https://www.dogdrip.net/737347915",
-          "source": "dogdrip"
-        },
-        {
-          "title": "반도체 초과세수, 국민배당이나 K-보너스로 활용 검토",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482600",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 79,
-      "mentions": 4,
-      "sources": [
-        "clien",
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 5,
-      "streak": 27,
-      "spark": [
-        18,
-        58,
-        36,
-        43,
-        63,
-        100,
-        48,
-        100,
-        30,
-        51,
-        29,
-        79
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "음악창작자 73% 'AI 썼거나 쓸 것'.'양지서 관리하자'(종합)",
-          "url": "https://www.clien.net/service/board/park/19300501",
-          "source": "clien"
-        },
-        {
-          "title": "30대 쉬었음청년이 AI을 잘 못 다루는 이유",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482414",
-          "source": "dcinside"
-        },
-        {
-          "title": "싱글벙글 충격적인 중국의 ai 활용 근황...jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482444",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "칼부림",
-      "category": "시사",
-      "score": 76,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        14,
-        0,
-        76
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 4,
-      "keyword": "김준표",
-      "category": "시사",
-      "score": 66,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip",
-        "inven"
-      ],
-      "delta": 6,
-      "streak": 4,
-      "spark": [
-        8,
-        26,
-        25,
-        66
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "뭔가 점점 일이 커지고 있는 김준표 저작권 관련 사건",
-          "url": "https://www.dogdrip.net/737329515",
-          "source": "dogdrip"
-        },
-        {
-          "title": "싱글벙글 김준표 나락간거 체감되는 짤.JPG",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482578",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "엔화",
-      "category": "돈",
-      "score": 51,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        51
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "엔화를 지금이라도 사는게 맞는건지 모르겠네요",
-          "url": "https://www.clien.net/service/board/park/19300491",
-          "source": "clien"
-        },
-        {
-          "title": "엔화는 달러랑 비교해야지 억까하려고 원화랑 비교하네 ㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568849",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "머스탱",
-      "category": "자동차",
-      "score": 43,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": 9,
-      "streak": 4,
-      "spark": [
-        26,
-        39,
-        14,
-        43
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "어제자 강남 대로변 머스탱",
-          "url": "https://www.dogdrip.net/737302610",
-          "source": "dogdrip"
-        },
-        {
-          "title": "어제자 강남대로 머스탱",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051102",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "카리나",
-      "category": "연예",
-      "score": 34,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "inven"
-      ],
-      "delta": -5,
-      "streak": 23,
-      "spark": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        12,
-        100,
-        39,
-        100,
-        100,
-        100,
-        34
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "카리나 산타에 여초 대충격 ㄷㄷㄷㄷ 남초 연말 천하통일 .",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482549",
-          "source": "dcinside"
-        },
-        {
-          "title": "카리나 산타 랠리 시작",
-          "url": "https://www.inven.co.kr/board/black/3583/2027565",
-          "source": "inven"
-        },
-        {
-          "title": "카리나가 지금 전성기 메시라고 보면 된다",
-          "url": "https://www.inven.co.kr/board/fifaonline4/3146/8678037",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "금손어워즈",
-      "category": "게임",
-      "score": 22,
-      "mentions": 4,
-      "sources": [
-        "inven"
-      ],
-      "delta": 10,
-      "streak": 3,
-      "spark": [
-        16,
-        11,
-        0,
-        0,
-        8,
-        7,
-        22
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[금손어워즈] 의상부문 '내가 바로 사냥개 세트' 입니다!",
-          "url": "https://www.inven.co.kr/board/maple/5974/7474893",
-          "source": "inven"
-        },
-        {
-          "title": "[금손어워즈] 건방진 흉성 출품했습니다",
-          "url": "https://www.inven.co.kr/board/maple/5974/7474901",
-          "source": "inven"
-        },
-        {
-          "title": "[금손 어워즈] 솔 헤카테 : 〃 플로린 〃 제출했습니다!",
-          "url": "https://www.inven.co.kr/board/maple/5974/7472981",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "림버스",
-      "category": "게임",
-      "score": 21,
-      "mentions": 3,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": 15,
-      "streak": 4,
-      "spark": [
-        10,
-        11,
-        7,
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "림버스)도상구축에서 사람들이 인지 못하는 더 무서운거 뭔지 암?",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568973",
-          "source": "ruliweb"
-        },
-        {
-          "title": "림버스)젠장 오티스! 이 ㅎㅃ력은 뭐냐!",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568929",
-          "source": "ruliweb"
-        },
-        {
-          "title": "림버스) 설문조사용 도상구축 출시 이후 느낀 불만점 기록",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568803",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "keyword": "일본",
       "category": "시사",
-      "score": 21,
-      "mentions": 5,
+      "score": 100,
+      "mentions": 6,
       "sources": [
         "bobaedream",
-        "dcinside"
+        "clien",
+        "dcinside",
+        "ruliweb"
       ],
-      "delta": 18,
-      "streak": 21,
+      "delta": 8,
+      "streak": 22,
       "spark": [
-        1,
         1,
         2,
         6,
@@ -393,19 +77,20 @@
         10,
         23,
         4,
-        21
+        21,
+        100
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "일본에 오픈한 순두부집",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051185",
-          "source": "bobaedream"
+          "title": "서양을 이해하려면 기독교, 일본은...'와' 입니다.",
+          "url": "https://www.clien.net/service/board/park/19300529",
+          "source": "clien"
         },
         {
-          "title": "싱글벙글 일본과 한국의 존잘존예 대우차이",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482432",
-          "source": "dcinside"
+          "title": "어설프지만 귀여운 일본 학생들의 비빔밥 파티.mp4",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570721",
+          "source": "ruliweb"
         },
         {
           "title": "이제야 보이는 일본의 집값",
@@ -415,22 +100,311 @@
       ]
     },
     {
+      "rank": 2,
+      "keyword": "여초",
+      "category": "시사",
+      "score": 90,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        90
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "요즘 여초 발작 가성비 1위 단어",
+          "url": "https://www.dogdrip.net/737340071",
+          "source": "dogdrip"
+        },
+        {
+          "title": "요즘 여초 발작 가성비 1위 단어",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568441",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 80,
+      "mentions": 4,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": -1,
+      "streak": 28,
+      "spark": [
+        58,
+        36,
+        43,
+        63,
+        100,
+        48,
+        100,
+        30,
+        51,
+        29,
+        79,
+        80
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "???: AI가 판사하면 책임은 누가 질건데??",
+          "url": "https://www.dogdrip.net/737353944",
+          "source": "dogdrip"
+        },
+        {
+          "title": "싱글벙글 충격적인 중국의 ai 활용 근황...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482444",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "keyword": "비뇨기과 원장",
+      "category": "기타",
+      "score": 78,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        78
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 5,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 76,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16,
+        20,
+        17,
+        62,
+        21,
+        0,
+        13,
+        0,
+        0,
+        0,
+        76
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 6,
+      "keyword": "반도체",
+      "category": "테크",
+      "score": 75,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": -3,
+      "streak": 3,
+      "spark": [
+        24,
+        100,
+        75
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "삭제된 호남 반도체 영상",
+          "url": "https://www.dogdrip.net/737347915",
+          "source": "dogdrip"
+        },
+        {
+          "title": "난 솔직히 장기적으로 보면 반도체 하락뷰임",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482506",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "김준표",
+      "category": "시사",
+      "score": 75,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": -3,
+      "streak": 5,
+      "spark": [
+        8,
+        26,
+        25,
+        66,
+        75
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 8,
+      "keyword": "오픈AI",
+      "category": "테크",
+      "score": 61,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        61
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "openai 빡치네요. ( 환불 )",
+          "url": "https://www.clien.net/service/board/park/19300535",
+          "source": "clien"
+        },
+        {
+          "title": "Open AI는 그냥 실수했던 대로 사용량을 차감하라!!",
+          "url": "https://www.clien.net/service/board/park/19300526",
+          "source": "clien"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "림버스",
+      "category": "게임",
+      "score": 60,
+      "mentions": 24,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": 2,
+      "streak": 5,
+      "spark": [
+        10,
+        11,
+        7,
+        21,
+        60
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "림버스) 루리웹 안전한거 맞다니까 ㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570881",
+          "source": "ruliweb"
+        },
+        {
+          "title": "림버스) 반농담으로 겜사가 기강잡는다는 소릴 했는데 여긴 찐으로 하네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570844",
+          "source": "ruliweb"
+        },
+        {
+          "title": "림버스) 이젠 진짜 별걸로 다 징징댄다 싶기도 함",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570785",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "세종시",
+      "category": "시사",
+      "score": 52,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        11,
+        49,
+        60,
+        0,
+        52
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
       "rank": 11,
+      "keyword": "김지훈",
+      "category": "연예",
+      "score": 47,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        47
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "림버스)김지훈 병크 터질때마다 나스 머리채 끌고오는 초식은 참 신기함",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570859",
+          "source": "ruliweb"
+        },
+        {
+          "title": "림버스) 김지훈은 조앤롤링을 떠올리게 한다.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570793",
+          "source": "ruliweb"
+        },
+        {
+          "title": "림버스) 김지훈은 지금 지친이유를 혼동하는듯.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570829",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 12,
       "keyword": "로스트아크",
       "category": "게임",
-      "score": 21,
+      "score": 39,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": 10,
-      "streak": 3,
+      "delta": 2,
+      "streak": 4,
       "spark": [
         21,
         0,
         6,
         7,
-        21
+        21,
+        39
       ],
       "sensitive": false,
       "samples": [
@@ -452,92 +426,20 @@
       ]
     },
     {
-      "rank": 12,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 20,
-      "mentions": 3,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        9,
-        7,
-        19,
-        0,
-        4,
-        38,
-        25,
-        0,
-        0,
-        0,
-        0,
-        20
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블루아카) 유즈 의상은 걍 말이 안되는데",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568993",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카) 키보토스의 맛잘알 학생",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77569103",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
       "rank": 13,
-      "keyword": "GTA6",
-      "category": "게임",
-      "score": 19,
-      "mentions": 2,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        6,
-        6,
-        12,
-        0,
-        13,
-        0,
-        18,
-        0,
-        0,
-        10,
-        0,
-        19
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "젤다 시오가 GTA6와 합쳐졌다면",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77530878",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 14,
       "keyword": "존박",
       "category": "연예",
-      "score": 19,
+      "score": 37,
       "mentions": 2,
       "sources": [
         "dogdrip"
       ],
-      "delta": -9,
-      "streak": 2,
+      "delta": 4,
+      "streak": 3,
       "spark": [
         40,
-        19
+        19,
+        37
       ],
       "sensitive": false,
       "samples": [
@@ -554,147 +456,133 @@
       ]
     },
     {
-      "rank": 15,
-      "keyword": "트릭컬",
+      "rank": 14,
+      "keyword": "금손어워즈",
       "category": "게임",
-      "score": 18,
+      "score": 37,
       "mentions": 3,
       "sources": [
-        "ruliweb"
+        "inven"
       ],
-      "delta": 10,
+      "delta": -3,
       "streak": 4,
       "spark": [
-        10,
+        16,
+        11,
         0,
-        4,
-        4,
-        6,
-        18
+        0,
+        8,
+        7,
+        22,
+        37
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "트릭컬) \"반가워... 너가 교주구나?\"",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568741",
-          "source": "ruliweb"
+          "title": "[금손어워즈] 의상부문 '내가 바로 사냥개 세트' 입니다!",
+          "url": "https://www.inven.co.kr/board/maple/5974/7474893",
+          "source": "inven"
         },
         {
-          "title": "트릭컬) 네르지 마세요",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568848",
-          "source": "ruliweb"
+          "title": "[금손어워즈] '웨펀 마스터' (내부 심사 통과 재홍보)",
+          "url": "https://www.inven.co.kr/board/maple/5974/7474500",
+          "source": "inven"
         },
         {
-          "title": "트릭컬)귀여운 아가가 둘",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568234",
-          "source": "ruliweb"
+          "title": "[금손어워즈] 의상 [황야의 검은새] 출품했습니다.",
+          "url": "https://www.inven.co.kr/board/maple/5974/7472638",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "클체",
+      "category": "게임",
+      "score": 32,
+      "mentions": 4,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        5,
+        0,
+        0,
+        32
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "현시점 클체와 클체비에 대한 의견. (장문주의)",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/772130",
+          "source": "inven"
+        },
+        {
+          "title": "클체 비용은 문제가 맞음",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/772062",
+          "source": "inven"
+        },
+        {
+          "title": "암광요투 클체 다 해봤는데",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/772075",
+          "source": "inven"
         }
       ]
     },
     {
       "rank": 16,
-      "keyword": "최민희",
-      "category": "시사",
-      "score": 15,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": 18,
-      "streak": 2,
-      "spark": [
-        17,
-        0,
-        0,
-        5,
-        15
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 17,
-      "keyword": "젠레스",
+      "keyword": "블루아카이브",
       "category": "게임",
-      "score": 15,
-      "mentions": 3,
+      "score": 24,
+      "mentions": 2,
       "sources": [
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
-        15
+        7,
+        19,
+        0,
+        4,
+        38,
+        25,
+        0,
+        0,
+        0,
+        0,
+        20,
+        24
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "젠레스) 레미엘 코스의 필수요소",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568286",
+          "title": "블루아카) 베스트 보내줘!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570733",
           "source": "ruliweb"
         },
         {
-          "title": "젠레스) 시시아 목도리",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568695",
-          "source": "ruliweb"
-        },
-        {
-          "title": "젠레스)호불호 갈리는 시시아 코스프레",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77568102",
+          "title": "블루아카) 우라라 통상주제 왜케 사기냐니 이제와서 그런소릴",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77529481",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 18,
-      "keyword": "미국",
-      "category": "시사",
-      "score": 15,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        1,
-        0,
-        0,
-        0,
-        0,
-        9,
-        0,
-        15
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "미국 반도체 과잉생산에 15% 관세는 웃기는 처사네요",
-          "url": "https://www.clien.net/service/board/park/19300493",
-          "source": "clien"
-        },
-        {
-          "title": "미국사는 흙수저 자동차 정비팁 - 브레이크 패드 잔량 가장 쉽게 확인하기",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051108",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 19,
+      "rank": 17,
       "keyword": "중국",
       "category": "시사",
-      "score": 12,
+      "score": 22,
       "mentions": 2,
       "sources": [
         "dcinside",
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 4,
+      "streak": 2,
       "spark": [
-        1,
         1,
         0,
         3,
@@ -705,13 +593,14 @@
         0,
         5,
         0,
-        12
+        12,
+        22
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "중국 짭프라 통수의 통수 최신 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77565954",
+          "title": "중국에 대한 우리가 착각한거",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77570843",
           "source": "ruliweb"
         },
         {
@@ -722,18 +611,17 @@
       ]
     },
     {
-      "rank": 20,
+      "rank": 18,
       "keyword": "프랑스",
       "category": "시사",
-      "score": 5,
+      "score": 10,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": 17,
-      "streak": 13,
+      "delta": 2,
+      "streak": 14,
       "spark": [
-        1,
         1,
         2,
         2,
@@ -744,10 +632,22 @@
         2,
         3,
         2,
-        5
+        5,
+        10
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "싱글벙글 가불기에 걸린 지금 프랑스 상황",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482486",
+          "source": "dcinside"
+        },
+        {
+          "title": "시위로 국가 신용등급 '부정적' 전망... 성탄 트리도 태운 프랑스.채널A",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482440",
+          "source": "dcinside"
+        }
+      ]
     }
   ],
   "fmkoreaSearch": null
