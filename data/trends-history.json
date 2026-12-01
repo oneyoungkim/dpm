@@ -1,101 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-11-27T01:26:36.384Z",
-      "keywords": [
-        {
-          "keyword": "이재명",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 2,
-          "score": 77,
-          "sensitive": false
-        },
-        {
-          "keyword": "김준표",
-          "rank": 3,
-          "score": 71,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 4,
-          "score": 63,
-          "sensitive": false
-        },
-        {
-          "keyword": "집값",
-          "rank": 5,
-          "score": 56,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 6,
-          "score": 49,
-          "sensitive": true
-        },
-        {
-          "keyword": "삼성전자",
-          "rank": 7,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "주식",
-          "rank": 8,
-          "score": 43,
-          "sensitive": false
-        },
-        {
-          "keyword": "한덕수",
-          "rank": 9,
-          "score": 42,
-          "sensitive": true
-        },
-        {
-          "keyword": "마운자로",
-          "rank": 10,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "머스크",
-          "rank": 11,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 12,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "플레이스테이션",
-          "rank": 13,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "부동산",
-          "rank": 14,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "윤석열",
-          "rank": 15,
-          "score": 21,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-11-27T03:32:55.022Z",
       "keywords": [
         {
@@ -8611,6 +8516,185 @@
         {
           "keyword": "프랑스",
           "rank": 31,
+          "score": 3,
+          "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-01T03:31:53.758Z",
+      "keywords": [
+        {
+          "keyword": "마운자로",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "세종",
+          "rank": 2,
+          "score": 79,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 3,
+          "score": 56,
+          "sensitive": true
+        },
+        {
+          "keyword": "버튜버",
+          "rank": 4,
+          "score": 41,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 5,
+          "score": 39,
+          "sensitive": true
+        },
+        {
+          "keyword": "70대 노부부",
+          "rank": 6,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국집",
+          "rank": 7,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "결혼식",
+          "rank": 8,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "전소연",
+          "rank": 9,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 10,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "인천공항",
+          "rank": 11,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "지지율",
+          "rank": 12,
+          "score": 26,
+          "sensitive": true
+        },
+        {
+          "keyword": "정읍시",
+          "rank": 13,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "6억 집",
+          "rank": 14,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "기자",
+          "rank": 15,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "복귀",
+          "rank": 16,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "림버스",
+          "rank": 17,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "칼부림",
+          "rank": 18,
+          "score": 19,
+          "sensitive": true
+        },
+        {
+          "keyword": "유저",
+          "rank": 19,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "금손어워즈",
+          "rank": 20,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "사냥터",
+          "rank": 21,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 22,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "소전2",
+          "rank": 23,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "집값",
+          "rank": 24,
+          "score": 11,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본",
+          "rank": 25,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 26,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "쵸비",
+          "rank": 27,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 28,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "프랑스",
+          "rank": 29,
           "score": 3,
           "sensitive": true
         }
