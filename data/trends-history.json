@@ -1,197 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-11-27T13:32:07.189Z",
-      "keywords": [
-        {
-          "keyword": "뮤지컬",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "김준표",
-          "rank": 2,
-          "score": 86,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 3,
-          "score": 56,
-          "sensitive": false
-        },
-        {
-          "keyword": "존박",
-          "rank": 4,
-          "score": 51,
-          "sensitive": false
-        },
-        {
-          "keyword": "여배우",
-          "rank": 5,
-          "score": 50,
-          "sensitive": false
-        },
-        {
-          "keyword": "마운자로",
-          "rank": 6,
-          "score": 48,
-          "sensitive": false
-        },
-        {
-          "keyword": "머스크",
-          "rank": 7,
-          "score": 47,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 8,
-          "score": 46,
-          "sensitive": false
-        },
-        {
-          "keyword": "신태일",
-          "rank": 9,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "국정원",
-          "rank": 10,
-          "score": 42,
-          "sensitive": true
-        },
-        {
-          "keyword": "이동연",
-          "rank": 11,
-          "score": 41,
-          "sensitive": false
-        },
-        {
-          "keyword": "주식",
-          "rank": 12,
-          "score": 41,
-          "sensitive": false
-        },
-        {
-          "keyword": "데블스",
-          "rank": 13,
-          "score": 37,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 14,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "삼성전자",
-          "rank": 15,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "백종원",
-          "rank": 16,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "최민희",
-          "rank": 17,
-          "score": 27,
-          "sensitive": true
-        },
-        {
-          "keyword": "삼성",
-          "rank": 18,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "흑백리뷰",
-          "rank": 19,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 20,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "플레이스테이션",
-          "rank": 21,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 22,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "의사",
-          "rank": 23,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "소방관",
-          "rank": 24,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "이라333",
-          "rank": 25,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 26,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 27,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "미국인",
-          "rank": 28,
-          "score": 8,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 29,
-          "score": 7,
-          "sensitive": true
-        },
-        {
-          "keyword": "블프",
-          "rank": 30,
-          "score": 6,
-          "sensitive": false
-        },
-        {
-          "keyword": "북한",
-          "rank": 31,
-          "score": 4,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-11-27T15:32:00.018Z",
       "keywords": [
         {
@@ -8481,6 +8290,179 @@
           "rank": 27,
           "score": 8,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-01T15:32:08.482Z",
+      "keywords": [
+        {
+          "keyword": "유시민",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 2,
+          "score": 85,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 3,
+          "score": 71,
+          "sensitive": false
+        },
+        {
+          "keyword": "림버스",
+          "rank": 4,
+          "score": 59,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 5,
+          "score": 49,
+          "sensitive": false
+        },
+        {
+          "keyword": "대통령",
+          "rank": 6,
+          "score": 44,
+          "sensitive": true
+        },
+        {
+          "keyword": "회식",
+          "rank": 7,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "넥슨",
+          "rank": 8,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "대한민국",
+          "rank": 9,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "여권",
+          "rank": 10,
+          "score": 30,
+          "sensitive": true
+        },
+        {
+          "keyword": "한국여자",
+          "rank": 11,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "치킨",
+          "rank": 12,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "군대",
+          "rank": 13,
+          "score": 26,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본",
+          "rank": 14,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "디렉터",
+          "rank": 15,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "사보타주",
+          "rank": 16,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "멘탈",
+          "rank": 17,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "다나",
+          "rank": 18,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "김창섭",
+          "rank": 19,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "신창섭",
+          "rank": 20,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "삼대남",
+          "rank": 21,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "장원영",
+          "rank": 22,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 23,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 24,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 25,
+          "score": 10,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본인",
+          "rank": 26,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "카리나",
+          "rank": 27,
+          "score": 8,
+          "sensitive": true
+        },
+        {
+          "keyword": "프랑스",
+          "rank": 28,
+          "score": 3,
+          "sensitive": true
         }
       ]
     }
