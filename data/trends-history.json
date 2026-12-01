@@ -1,203 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-11-27T05:31:57.600Z",
-      "keywords": [
-        {
-          "keyword": "GTA6",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "BYD",
-          "rank": 2,
-          "score": 84,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 3,
-          "score": 81,
-          "sensitive": false
-        },
-        {
-          "keyword": "김준표",
-          "rank": 4,
-          "score": 54,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 5,
-          "score": 46,
-          "sensitive": false
-        },
-        {
-          "keyword": "삼성전자",
-          "rank": 6,
-          "score": 43,
-          "sensitive": false
-        },
-        {
-          "keyword": "코스피",
-          "rank": 7,
-          "score": 42,
-          "sensitive": false
-        },
-        {
-          "keyword": "손연재",
-          "rank": 8,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "대마도",
-          "rank": 9,
-          "score": 32,
-          "sensitive": true
-        },
-        {
-          "keyword": "뮤지컬배우",
-          "rank": 10,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "교도소",
-          "rank": 11,
-          "score": 31,
-          "sensitive": true
-        },
-        {
-          "keyword": "뮤지컬",
-          "rank": 12,
-          "score": 31,
-          "sensitive": true
-        },
-        {
-          "keyword": "비상계엄",
-          "rank": 13,
-          "score": 30,
-          "sensitive": true
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 14,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "백종원",
-          "rank": 15,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "주식",
-          "rank": 16,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "국정원",
-          "rank": 17,
-          "score": 24,
-          "sensitive": true
-        },
-        {
-          "keyword": "여자친구",
-          "rank": 18,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "윤석열",
-          "rank": 19,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "이진우",
-          "rank": 20,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "집값",
-          "rank": 21,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "플레이스테이션",
-          "rank": 22,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 23,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "이라333",
-          "rank": 24,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "대만",
-          "rank": 25,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "마운자로",
-          "rank": 26,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "블프팩",
-          "rank": 27,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "머스크",
-          "rank": 28,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 29,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "명조",
-          "rank": 30,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "부산",
-          "rank": 31,
-          "score": 8,
-          "sensitive": true
-        },
-        {
-          "keyword": "KBO",
-          "rank": 32,
-          "score": 8,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-11-27T07:31:58.206Z",
       "keywords": [
         {
@@ -8661,6 +8464,149 @@
           "rank": 19,
           "score": 5,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-01T07:31:59.384Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "전소연",
+          "rank": 2,
+          "score": 65,
+          "sensitive": false
+        },
+        {
+          "keyword": "여초",
+          "rank": 3,
+          "score": 58,
+          "sensitive": false
+        },
+        {
+          "keyword": "세종",
+          "rank": 4,
+          "score": 48,
+          "sensitive": true
+        },
+        {
+          "keyword": "림버스",
+          "rank": 5,
+          "score": 47,
+          "sensitive": false
+        },
+        {
+          "keyword": "마운자로",
+          "rank": 6,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "결혼식",
+          "rank": 7,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "시엄마",
+          "rank": 8,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "리트냥이",
+          "rank": 9,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "디즈니",
+          "rank": 10,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "제주도",
+          "rank": 11,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "남경주",
+          "rank": 12,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "여자들",
+          "rank": 13,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "리센느",
+          "rank": 14,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "밸런스",
+          "rank": 15,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "김창섭",
+          "rank": 16,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "다나",
+          "rank": 17,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "jyp",
+          "rank": 18,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 19,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "리부트",
+          "rank": 20,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "장원영",
+          "rank": 21,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "쵸비",
+          "rank": 22,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 23,
+          "score": 8,
+          "sensitive": false
         }
       ]
     }
