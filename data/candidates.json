@@ -1,29 +1,6 @@
 {
-  "generatedAt": "2026-12-01T09:39:29.254Z",
+  "generatedAt": "2026-12-02T16:31:19.367Z",
   "events": [
-    {
-      "id": "2fea588a02a674e2ce5c",
-      "title": "Once Human: Season 5 gameplay showcases co-op Colossus boss battle, live November 18",
-      "category": "게임",
-      "tags": [
-        "Once Human",
-        "Season 5",
-        "Dissonant Resonance",
-        "gameplay showcase",
-        "co-op",
-        "Colossus boss battle",
-        "live"
-      ],
-      "series": "Once Human: Season 5",
-      "startsAt": "2026-11-18T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "live-trigger",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "PlayStation Blog",
-      "sourceUrl": "https://blog.playstation.com/2026/11/12/once-human-season-5-gameplay-showcases-co-op-colossus-boss-battle-live-november-18/",
-      "reason": "Once Human 시즌 5 관련 코옵 보스 전투 게임플레이 쇼케이스가 11월 18일에 진행된다고 발표했다."
-    },
     {
       "id": "efa8b6f611f1204ab4c9",
       "title": "Grand Theft Auto VI 공식 런치 트레일러 공개 – 게임은 11월 19일 출시",
@@ -588,8 +565,8 @@
     {
       "id": "52a66552fc763a31ed44",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "titleKo": "Apple TV, F1 ACADEMY 미국 스트리밍",
-      "category": "기타 스포츠",
+      "titleKo": "Apple TV에서 F1 ACADEMY 스트리밍",
+      "category": "테크",
       "tags": [
         "Apple TV",
         "F1 ACADEMY",
