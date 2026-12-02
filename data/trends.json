@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:31:49.135Z",
+  "generatedAt": "2026-12-02T09:31:55.505Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 63,
+      "posts": 64,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 25,
+      "posts": 17,
       "ok": true
     }
   ],
@@ -57,16 +57,15 @@
       "keyword": "이재명",
       "category": "시사",
       "score": 100,
-      "mentions": 7,
+      "mentions": 5,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
-      "delta": 2,
-      "streak": 6,
+      "delta": 0,
+      "streak": 7,
       "spark": [
-        50,
         100,
         19,
         56,
@@ -77,6 +76,7 @@
         84,
         85,
         51,
+        100,
         100
       ],
       "sensitive": true,
@@ -84,396 +84,61 @@
     },
     {
       "rank": 2,
-      "keyword": "양홍원",
+      "keyword": "유시민",
       "category": "시사",
-      "score": 71,
-      "mentions": 3,
+      "score": 86,
+      "mentions": 9,
       "sources": [
         "bobaedream",
-        "clien",
-        "dogdrip"
+        "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 1,
+      "streak": 6,
       "spark": [
-        71
+        100,
+        100,
+        100,
+        49,
+        68,
+        86
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 3,
-      "keyword": "유시민",
-      "category": "시사",
-      "score": 68,
-      "mentions": 7,
+      "keyword": "양홍원",
+      "category": "기타",
+      "score": 71,
+      "mentions": 4,
       "sources": [
         "bobaedream",
-        "clien"
+        "dcinside",
+        "dogdrip"
       ],
-      "delta": 1,
-      "streak": 5,
+      "delta": -1,
+      "streak": 2,
       "spark": [
-        100,
-        100,
-        100,
-        49,
-        68
+        71,
+        71
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 4,
-      "keyword": "워렌버핏",
-      "category": "돈",
-      "score": 58,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "dcinside",
-        "inven"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        100,
-        58
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "워렌 버핏의 마지막 인사",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051662",
-          "source": "bobaedream"
-        },
-        {
-          "title": "속보) 워렌버핏 별세",
-          "url": "https://www.inven.co.kr/board/maple/5974/7480830",
-          "source": "inven"
-        },
-        {
-          "title": "워렌 버핏 별세",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051718",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 56,
-      "mentions": 4,
-      "sources": [
-        "clien",
-        "dogdrip"
-      ],
-      "delta": 2,
-      "streak": 14,
-      "spark": [
-        67,
-        82,
-        42,
-        39,
-        65,
-        100,
-        69,
-        92,
-        71,
-        71,
-        36,
-        56
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "디아블로 4 AI가 플레이하기 (feat. 그록티머스)",
-          "url": "https://www.clien.net/service/board/park/19301430",
-          "source": "clien"
-        },
-        {
-          "title": "ai에게 원하는 대답을 유도하려는 일본 넷우익",
-          "url": "https://www.dogdrip.net/737638893",
-          "source": "dogdrip"
-        },
-        {
-          "title": "AI감속 발전이 일상화된 미래 MANHWA",
-          "url": "https://www.dogdrip.net/737632999",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "국힘",
-      "category": "시사",
-      "score": 34,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        34
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 7,
-      "keyword": "디아블로4",
-      "category": "게임",
-      "score": 33,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        33
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "디아블로 4 AI가 플레이하기 (feat. 그록티머스)",
-          "url": "https://www.clien.net/service/board/park/19301430",
-          "source": "clien"
-        },
-        {
-          "title": "우리 디아4하자",
-          "url": "https://www.inven.co.kr/board/diablo4/6025/269364",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "림버스",
-      "category": "게임",
-      "score": 30,
-      "mentions": 4,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": -1,
-      "streak": 7,
-      "spark": [
-        44,
-        21,
-        22,
-        20,
-        0,
-        47,
-        64,
-        58,
-        47,
-        59,
-        38,
-        30
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "훌쩍훌쩍 림버스 유입이 미래인 이유",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482805",
-          "source": "dcinside"
-        },
-        {
-          "title": "림버스)공지가 필요한이유",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595055",
-          "source": "ruliweb"
-        },
-        {
-          "title": "림버스 대표 보법이 ㅈㄴ다르긴하네;;;",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482792",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "SK하이닉스",
-      "category": "테크",
-      "score": 27,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        30,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        27
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "하이닉스 고점에 팔았던 사람.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595377",
-          "source": "ruliweb"
-        },
-        {
-          "title": "이주완 박사 맨날 하닉 저주하는게 이거때문이었음?",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482822",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "keyword": "삼성",
-      "category": "테크",
-      "score": 22,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        22
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "삼성 모바일 근황",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051696",
-          "source": "bobaedream"
-        },
-        {
-          "title": "갤럭시 번인 뉴스 천안문시킨 삼성",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482793",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 21,
-      "mentions": 5,
-      "sources": [
-        "dcinside",
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        60,
-        40,
-        5,
-        11,
-        40,
-        12,
-        18,
-        12,
-        12,
-        24,
-        0,
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "ai에게 원하는 대답을 유도하려는 일본 넷우익",
-          "url": "https://www.dogdrip.net/737638893",
-          "source": "dogdrip"
-        },
-        {
-          "title": "KV)일본 애들도 어지간히 빠돌이거나 그냥 비꼬려는거 아니면 경악하는게 웃긺 ㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595455",
-          "source": "ruliweb"
-        },
-        {
-          "title": "오들오들 일본에서 판다는 4리터 위스키",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482882",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "keyword": "도레미",
-      "category": "연예",
-      "score": 20,
-      "mentions": 3,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        20
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "KV) 도레미는 사실상 이거임",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595349",
-          "source": "ruliweb"
-        },
-        {
-          "title": "KV) 도레미의 기습 감성팔이가 욕 쳐먹는 진짜 이유",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595472",
-          "source": "ruliweb"
-        },
-        {
-          "title": "KV)도레미 하는 행보가 역겨운 이유",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595464",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "keyword": "관리자",
-      "category": "게임",
-      "score": 20,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        20
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 14,
       "keyword": "블루아카이브",
       "category": "게임",
-      "score": 19,
-      "mentions": 2,
+      "score": 63,
+      "mentions": 4,
       "sources": [
         "dcinside",
-        "inven"
+        "inven",
+        "ruliweb"
       ],
-      "delta": -4,
-      "streak": 6,
+      "delta": 8,
+      "streak": 7,
       "spark": [
-        37,
         16,
         17,
         0,
@@ -484,13 +149,19 @@
         42,
         49,
         20,
-        19
+        19,
+        63
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "블아 콜라보 소식 떴었을때 은근 기대했던것",
-          "url": "https://www.inven.co.kr/board/maple/5974/7480594",
+          "title": "블루아카) 엣... 정존쌌창 안하는거야...?",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596749",
+          "source": "ruliweb"
+        },
+        {
+          "title": "블아 이벤트중에 초쳐서 죄송하지만 미니게임이거..",
+          "url": "https://www.inven.co.kr/board/maple/5974/7480969",
           "source": "inven"
         },
         {
@@ -501,44 +172,283 @@
       ]
     },
     {
-      "rank": 15,
-      "keyword": "기데온",
-      "category": "게임",
-      "score": 18,
-      "mentions": 3,
+      "rank": 5,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 50,
+      "mentions": 6,
       "sources": [
-        "inven"
+        "bobaedream",
+        "clien",
+        "dcinside",
+        "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 5,
+      "streak": 2,
       "spark": [
-        18
+        40,
+        5,
+        11,
+        40,
+        12,
+        18,
+        12,
+        12,
+        24,
+        0,
+        21,
+        50
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "기데온 제작자입니다.",
-          "url": "https://www.inven.co.kr/board/maple/5974/7479295",
-          "source": "inven"
+          "title": "일본에서 좋아하는 음료수.jpg",
+          "url": "https://www.clien.net/service/board/park/19301503",
+          "source": "clien"
         },
         {
-          "title": "헤카테 기데온 좋다고 빠는사람들은 ㅋㅋ",
-          "url": "https://www.inven.co.kr/board/maple/5974/7480914",
-          "source": "inven"
+          "title": "중국인 혐오가 극에 달한 일본 상황",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051733",
+          "source": "bobaedream"
+        },
+        {
+          "title": "일본 철덕이 은근 무서운 이유.mp4",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596798",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 16,
-      "keyword": "트릭컬",
-      "category": "게임",
-      "score": 18,
-      "mentions": 4,
+      "rank": 6,
+      "keyword": "아이오닉5",
+      "category": "자동차",
+      "score": 43,
+      "mentions": 2,
       "sources": [
+        "dogdrip",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
+      "spark": [
+        43
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "아이오닉5 HDA 사고",
+          "url": "https://www.dogdrip.net/737634538",
+          "source": "dogdrip"
+        },
+        {
+          "title": "아이오닉5 HDA 사고",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596063",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "림버스",
+      "category": "게임",
+      "score": 39,
+      "mentions": 4,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": 0,
+      "streak": 8,
+      "spark": [
+        21,
+        22,
+        20,
+        0,
+        47,
+        64,
+        58,
+        47,
+        59,
+        38,
+        30,
+        39
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "림버스) 뭐임? 그새를 못참고 또 방송킴?",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596774",
+          "source": "ruliweb"
+        },
+        {
+          "title": "훌쩍훌쩍 림버스 유입이 미래인 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482805",
+          "source": "dcinside"
+        },
+        {
+          "title": "림버스 대표 보법이 ㅈㄴ다르긴하네;;;",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482792",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 33,
+      "mentions": 3,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": -3,
+      "streak": 15,
+      "spark": [
+        82,
+        42,
+        39,
+        65,
+        100,
+        69,
+        92,
+        71,
+        71,
+        36,
+        56,
+        33
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "ai에게 원하는 대답을 유도하려는 일본 넷우익",
+          "url": "https://www.dogdrip.net/737638893",
+          "source": "dogdrip"
+        },
+        {
+          "title": "AI한테 여자친구를 자랑해선 안되는 이유 .GPT",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596231",
+          "source": "ruliweb"
+        },
+        {
+          "title": "AI감속 발전이 일상화된 미래 MANHWA",
+          "url": "https://www.dogdrip.net/737632999",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "국힘",
+      "category": "시사",
+      "score": 32,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": -3,
+      "streak": 2,
+      "spark": [
+        34,
+        32
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 10,
+      "keyword": "이수현",
+      "category": "시사",
+      "score": 31,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        31
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 11,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 31,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": 10,
+      "streak": 5,
+      "spark": [
+        25,
+        15,
+        9,
+        0,
+        0,
+        100,
+        0,
+        27,
+        11,
+        53,
+        11,
+        31
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "메타크리틱 GTA6 유저리뷰 13000개 삭제",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482815",
+          "source": "dcinside"
+        },
+        {
+          "title": "GTA) 전방에 바이시클 크루 출몰!!!!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77575439",
+          "source": "ruliweb"
+        },
+        {
+          "title": "싱글벙글 GTA6가 불편하신분들",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482861",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "워렌버핏",
+      "category": "돈",
+      "score": 27,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "inven"
+      ],
+      "delta": -8,
+      "streak": 3,
+      "spark": [
+        100,
+        58,
+        27
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 13,
+      "keyword": "트릭컬",
+      "category": "게임",
+      "score": 20,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": 4,
+      "streak": 2,
       "spark": [
         17,
         0,
@@ -550,67 +460,95 @@
         9,
         0,
         0,
-        18
+        18,
+        20
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "트릭컬) 정신 못 차린 딸래미... (빡침주의)",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595374",
+          "title": "트릭컬)이정도면 쵸피 이격좀 내주라",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596669",
           "source": "ruliweb"
         },
         {
-          "title": "트릭컬) 엘드르 깨우는 Manhwa",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595407",
+          "title": "트릭컬)내일 추가되는 포스터 개웃기네 ㅋㅋㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596832",
           "source": "ruliweb"
         },
         {
-          "title": "트릭컬) 댓글이 안써진다고??",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595052",
+          "title": "트릭컬) 포스터 웃기네 ㅋㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596235",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 17,
-      "keyword": "볼카노프스키",
-      "category": "격투기",
-      "score": 18,
-      "mentions": 2,
+      "rank": 14,
+      "keyword": "버핏",
+      "category": "돈",
+      "score": 16,
+      "mentions": 3,
       "sources": [
-        "dcinside",
-        "dogdrip"
+        "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        18
+        16
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "딸이 화장실 가는게 무섭다는걸 진정시키는 UFC 챔피언 볼카노프스키.jpg",
-          "url": "https://www.dogdrip.net/737626956",
-          "source": "dogdrip"
+          "title": "결국 버핏이 죽을때까지 게임 안만든 사람...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482897",
+          "source": "dcinside"
         },
         {
-          "title": "화장실 가기 무섭다는 딸을 진정시킨 볼카노프스키",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482890",
+          "title": "버핏 추종하는거 까는 애들",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482927",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 18,
+      "rank": 15,
+      "keyword": "명조",
+      "category": "게임",
+      "score": 16,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "명조) 첫 등장은 정말 역대급이던 캐릭터",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596692",
+          "source": "ruliweb"
+        },
+        {
+          "title": "명조)이때 주마등이 스쳐갔다.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596546",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 16,
       "keyword": "장원영",
       "category": "연예",
-      "score": 14,
+      "score": 16,
       "mentions": 3,
       "sources": [
         "dcinside"
       ],
-      "delta": -4,
-      "streak": 7,
+      "delta": 3,
+      "streak": 8,
       "spark": [
         9,
         17,
@@ -618,7 +556,8 @@
         13,
         15,
         11,
-        14
+        14,
+        16
       ],
       "sensitive": false,
       "samples": [
@@ -640,66 +579,24 @@
       ]
     },
     {
-      "rank": 19,
-      "keyword": "MCU",
-      "category": "연예",
-      "score": 14,
-      "mentions": 3,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        23,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "MCU) 솔직히 죽을만 했던 어스파 캐릭터",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595144",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU) 둠스데이 예고편에서 해석이 갈리는 장면",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77594733",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU)크리스 에반스X크리스 헴스워스, '유퀴즈' 출연확정...유재석 만난다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77593249",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "keyword": "넥슨",
       "category": "게임",
-      "score": 12,
+      "score": 14,
       "mentions": 2,
       "sources": [
         "inven"
       ],
-      "delta": -9,
-      "streak": 4,
+      "delta": 4,
+      "streak": 5,
       "spark": [
         17,
         0,
         31,
         34,
         18,
-        12
+        12,
+        14
       ],
       "sensitive": false,
       "samples": [
@@ -711,95 +608,124 @@
       ]
     },
     {
-      "rank": 21,
-      "keyword": "신천지",
-      "category": "기타",
-      "score": 12,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        12
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 22,
-      "keyword": "GTA6",
+      "rank": 18,
+      "keyword": "로스트아크",
       "category": "게임",
-      "score": 11,
+      "score": 13,
       "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": -14,
-      "streak": 4,
-      "spark": [
-        25,
-        15,
-        9,
-        0,
-        0,
-        100,
-        0,
-        27,
-        11,
-        53,
-        11
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "메타크리틱 GTA6 유저리뷰 13000개 삭제",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482815",
-          "source": "dcinside"
-        },
-        {
-          "title": "싱글벙글 GTA6가 불편하신분들",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482861",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 23,
-      "keyword": "시즌16",
-      "category": "게임",
-      "score": 9,
-      "mentions": 3,
       "sources": [
         "inven"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        9
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "시즌 16에서는 어떤 직업과 빌드로 플레이하실 건가요?",
-          "url": "https://www.inven.co.kr/board/diablo4/6025/269353",
+          "title": "근데 로아 쌀먹들은 진짜 멍청하네",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4351674",
           "source": "inven"
         },
         {
-          "title": "시즌16 망햇나여? 15시즌이랑 분위기 너무 비교돼는데 ㅋㅋ",
-          "url": "https://www.inven.co.kr/board/diablo4/6025/269368",
-          "source": "inven"
-        },
-        {
-          "title": "시즌16 나의 스타터 직업은?",
-          "url": "https://www.inven.co.kr/board/diablo4/6025/269349",
+          "title": "로아최고유명닉도 풀리네 ㄷㄷ",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4353521",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 24,
+      "rank": 19,
+      "keyword": "투표",
+      "category": "게임",
+      "score": 13,
+      "mentions": 2,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 20,
+      "keyword": "중국인",
+      "category": "시사",
+      "score": 13,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        23,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 21,
+      "keyword": "소전2",
+      "category": "게임",
+      "score": 12,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "소전2,스포) 세계관이 같은게임이 출시될때 단점",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77596216",
+          "source": "ruliweb"
+        },
+        {
+          "title": "소전2) ??? : 지시판의 안내를 준수하시오",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595909",
+          "source": "ruliweb"
+        },
+        {
+          "title": "소전2) 이번 미니 게임은 좀 게임다웠다...",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77595792",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 22,
       "keyword": "중국",
       "category": "시사",
       "score": 4,
@@ -807,10 +733,9 @@
       "sources": [
         "dcinside"
       ],
-      "delta": -11,
-      "streak": 5,
+      "delta": 2,
+      "streak": 6,
       "spark": [
-        33,
         31,
         16,
         26,
@@ -821,10 +746,22 @@
         10,
         10,
         3,
+        4,
         4
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "[속보] 중국 드라마, 재벌 남자 주인공 금지&20만편 삭제 ㄹㅇ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482905",
+          "source": "dcinside"
+        },
+        {
+          "title": "김연아 100명 있어도 안 부럽다는 중국..jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482874",
+          "source": "dcinside"
+        }
+      ]
     }
   ],
   "fmkoreaSearch": null
