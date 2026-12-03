@@ -1,41 +1,6 @@
 {
-  "generatedAt": "2026-12-02T16:31:19.367Z",
+  "generatedAt": "2026-12-03T20:48:11.744Z",
   "events": [
-    {
-      "id": "efa8b6f611f1204ab4c9",
-      "title": "Grand Theft Auto VI 공식 런치 트레일러 공개 – 게임은 11월 19일 출시",
-      "category": "게임",
-      "tags": [
-        "공식 런치 트레일러",
-        "출시",
-        "Grand Theft Auto VI",
-        "Leonida"
-      ],
-      "series": "Xbox Wire",
-      "startsAt": "2026-11-19T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "release-window",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/10/23/watch-the-official-grand-theft-auto-vi-launch-trailer-explore-leonida-before-the-game-arrives-november-19/",
-      "reason": "공식 런치 트레일러가 공개되며 게임이 11월 19일 도착(출시)한다고 명시되어 있다."
-    },
-    {
-      "id": "2e10113c7173f179528e",
-      "title": "Pre-Order Grand Theft Auto VI Now. Coming to XBOX Series X|S November 19, 2026",
-      "category": "게임",
-      "tags": [],
-      "series": "Grand Theft Auto VI",
-      "startsAt": "2026-11-19T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9NNZSNHLR63L#new_tab",
-      "reason": "공식 페이지 문구에 따라 2026년 11월 19일에 XBOX Series X|S로 출시된다."
-    },
     {
       "id": "c6b3fca18f3c03513fa3",
       "title": "2026 MAMA AWARDS CHAPTER 1 (Samsung TV Plus 라이브 스트리밍)",
@@ -425,6 +390,27 @@
       "reason": "Marathon의 Symbiosis 업데이트가 12월 8일 출시된다고 안내한다."
     },
     {
+      "id": "6b7866dd001358236105",
+      "title": "RuneScape: Dragonwilds’ Timeless Treasures Collector’s Pack, 1.1 Update launch Dec 8",
+      "titleKo": "RuneScape Dragonwilds 1.1 업데이트 12월 8일 출시",
+      "category": "게임",
+      "tags": [
+        "RuneScape",
+        "Dragonwilds",
+        "Timeless Treasures Collector’s Pack",
+        "1.1 Update"
+      ],
+      "series": "PlayStation Blog",
+      "startsAt": "2026-12-08T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/",
+      "reason": "해당 글에서 RuneScape Dragonwilds의 1.1 업데이트가 12월 8일 출시된다고 명시합니다."
+    },
+    {
       "id": "c51e1138c80bc4d34a95",
       "title": "지능형 아이웨어(Intelligent Eyewear) 라인업 출시",
       "category": "테크",
@@ -442,6 +428,26 @@
       "source": "Samsung Global Newsroom",
       "sourceUrl": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world",
       "reason": "원문에서 지능형 아이웨어 전체 라인업의 출시일이 12월 10일(미국 및 한국)로 명시되어 있습니다."
+    },
+    {
+      "id": "284942a2123d53d96d0c",
+      "title": "UFC 6 Pride FC Expansion gameplay details revealed, out December 11",
+      "titleKo": "UFC 6 Pride FC 확장 12월 11일 출시",
+      "category": "게임",
+      "tags": [
+        "EA Sports UFC 6",
+        "Pride FC Expansion",
+        "PS5"
+      ],
+      "series": "PlayStation Blog",
+      "startsAt": "2026-12-11T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
+      "reason": "UFC 6의 Pride FC Expansion이 12월 11일 출시된다고 안내합니다."
     },
     {
       "id": "2cc6ac4df4297fc9a2f3",
@@ -565,7 +571,7 @@
     {
       "id": "52a66552fc763a31ed44",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "titleKo": "Apple TV에서 F1 ACADEMY 스트리밍",
+      "titleKo": "Apple TV, F1 ACADEMY 미국 스트리밍 시작",
       "category": "테크",
       "tags": [
         "Apple TV",
