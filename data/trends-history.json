@@ -1,107 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-11-28T01:31:49.511Z",
-      "keywords": [
-        {
-          "keyword": "민주당",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "최민희",
-          "rank": 2,
-          "score": 98,
-          "sensitive": true
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 3,
-          "score": 71,
-          "sensitive": false
-        },
-        {
-          "keyword": "국정원",
-          "rank": 4,
-          "score": 64,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 5,
-          "score": 56,
-          "sensitive": false
-        },
-        {
-          "keyword": "리만가설",
-          "rank": 6,
-          "score": 56,
-          "sensitive": false
-        },
-        {
-          "keyword": "뮤지컬",
-          "rank": 7,
-          "score": 41,
-          "sensitive": true
-        },
-        {
-          "keyword": "소방관",
-          "rank": 8,
-          "score": 40,
-          "sensitive": true
-        },
-        {
-          "keyword": "이서진",
-          "rank": 9,
-          "score": 40,
-          "sensitive": false
-        },
-        {
-          "keyword": "의사고시",
-          "rank": 10,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "니케",
-          "rank": 11,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "소전2",
-          "rank": 12,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "머스크",
-          "rank": 13,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 14,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 15,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 16,
-          "score": 15,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-11-28T03:32:13.107Z",
       "keywords": [
         {
@@ -8181,6 +8080,191 @@
           "rank": 33,
           "score": 4,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-03T05:31:58.562Z",
+      "keywords": [
+        {
+          "keyword": "이경규",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "교사",
+          "rank": 2,
+          "score": 62,
+          "sensitive": true
+        },
+        {
+          "keyword": "유시민",
+          "rank": 3,
+          "score": 55,
+          "sensitive": true
+        },
+        {
+          "keyword": "성추행",
+          "rank": 4,
+          "score": 53,
+          "sensitive": true
+        },
+        {
+          "keyword": "카리나",
+          "rank": 5,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "김정일",
+          "rank": 6,
+          "score": 39,
+          "sensitive": true
+        },
+        {
+          "keyword": "아파트",
+          "rank": 7,
+          "score": 39,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 8,
+          "score": 37,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 9,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "집주인",
+          "rank": 10,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 11,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "컨닝",
+          "rank": 12,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "이경규TV",
+          "rank": 13,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "태권도",
+          "rank": 14,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "현대차",
+          "rank": 15,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "카메라",
+          "rank": 16,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "체코",
+          "rank": 17,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "키수술",
+          "rank": 18,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "CNN",
+          "rank": 19,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 20,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "100일의 거짓말",
+          "rank": 21,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "챗GPT",
+          "rank": 22,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 23,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "림버스",
+          "rank": 24,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "다나",
+          "rank": 25,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 26,
+          "score": 15,
+          "sensitive": true
+        },
+        {
+          "keyword": "양홍원",
+          "rank": 27,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "리부트",
+          "rank": 28,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 29,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "북한",
+          "rank": 30,
+          "score": 4,
+          "sensitive": true
         }
       ]
     }
