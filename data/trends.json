@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:31:50.131Z",
+  "generatedAt": "2026-12-04T01:31:57.032Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 63,
+      "posts": 62,
       "ok": true
     },
     {
@@ -40,145 +40,73 @@
       "id": "dogdrip",
       "name": "개드립",
       "url": "https://www.dogdrip.net/dogdrip?sort_index=popular",
-      "posts": 39,
+      "posts": 40,
       "ok": true
     },
     {
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 21,
+      "posts": 23,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "젠슨황",
-      "category": "테크",
+      "keyword": "주식",
+      "category": "돈",
       "score": 100,
       "mentions": 4,
       "sources": [
         "bobaedream",
         "clien",
-        "dcinside"
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        26,
-        23,
+        79,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         100
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "젠슨 황",
-          "url": "https://www.clien.net/service/board/park/19302226",
+          "title": "[주식] 금리 오르는데 주식 왜 오르는걸까요 ㄷㄷ",
+          "url": "https://www.clien.net/service/board/park/19302272",
           "source": "clien"
         },
         {
-          "title": "젠슨황: 풀가속ㄱㄱ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483286",
-          "source": "dcinside"
+          "title": "주식할때 제일 무서운 상황",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052239",
+          "source": "bobaedream"
         },
         {
-          "title": "미의회, 젠슨황아 엘리스랑 몇번했어?",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052197",
-          "source": "bobaedream"
+          "title": "주식)ㅋㅋㅋㅋ 주식 개쉽네 돈이 복사되네 ㅋㅋㅋ 90만원 범",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77615068",
+          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 2,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 83,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip",
-        "inven"
-      ],
-      "delta": -1,
-      "streak": 8,
-      "spark": [
-        100,
-        100,
-        34,
-        0,
-        80,
-        92,
-        60,
-        60,
-        100,
-        100,
-        100,
-        83
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "솔직히 AI 개발에 빡치는 점.jpg",
-          "url": "https://www.dogdrip.net/737874367",
-          "source": "dogdrip"
-        },
-        {
-          "title": "AI한테 물어봐도 AI라고하네",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483220",
-          "source": "dcinside"
-        },
-        {
-          "title": "근데 AI지리긴 한다",
-          "url": "https://www.inven.co.kr/board/overwatch/4538/5942080",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 66,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 6,
-      "streak": 2,
-      "spark": [
-        40,
-        93,
-        37,
-        69,
-        0,
-        99,
-        64,
-        70,
-        0,
-        0,
-        34,
-        66
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 4,
       "keyword": "유시민",
       "category": "시사",
-      "score": 64,
-      "mentions": 2,
+      "score": 73,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": -1,
-      "streak": 18,
+      "delta": 2,
+      "streak": 19,
       "spark": [
-        60,
         66,
         55,
         75,
@@ -189,359 +117,194 @@
         65,
         56,
         64,
-        64
+        64,
+        73
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 3,
+      "keyword": "윤석열",
+      "category": "시사",
+      "score": 67,
+      "mentions": 3,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": 16,
+      "streak": 5,
+      "spark": [
+        37,
+        0,
+        0,
+        33,
+        0,
+        0,
+        0,
+        47,
+        41,
+        48,
+        21,
+        67
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 4,
+      "keyword": "김어준",
+      "category": "시사",
+      "score": 54,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        54
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 5,
-      "keyword": "종교",
-      "category": "기타",
-      "score": 60,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": 1,
-      "streak": 3,
-      "spark": [
-        38,
-        43,
-        60
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "종교가 인류사의 발전에 꼭 필요한 존재인 이유",
-          "url": "https://www.dogdrip.net/737895425",
-          "source": "dogdrip"
-        },
-        {
-          "title": "인류에게 종교가 필요했던 이유.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77613342",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "노무현",
-      "category": "시사",
-      "score": 58,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        58
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 7,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 57,
-      "mentions": 4,
-      "sources": [
-        "inven",
-        "ruliweb"
-      ],
-      "delta": -1,
-      "streak": 19,
-      "spark": [
-        85,
-        15,
-        24,
-        44,
-        18,
-        72,
-        39,
-        52,
-        48,
-        32,
-        54,
-        57
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블루아카) 아직 사내에 해러시 집단이 남아있음",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77613938",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블아 데미안 순서대로 쉽게 꺠는법",
-          "url": "https://www.inven.co.kr/board/maple/5974/7486773",
-          "source": "inven"
-        },
-        {
-          "title": "블루아카) 선생님의 아침을 깨워주는 노조미.manhwa",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77613966",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "비트코인",
-      "category": "돈",
-      "score": 57,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        57
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "비트 코인 하루 사이에 12.5% 폭락, 현재 52,173달러가 되었네요.",
-          "url": "https://www.clien.net/service/board/park/19302219",
-          "source": "clien"
-        },
-        {
-          "title": "비트코인 떡락중",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052210",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 45,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 2,
-      "streak": 4,
-      "spark": [
-        12,
-        39,
-        32,
-        45
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "카리나",
-      "category": "연예",
-      "score": 45,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": 0,
-      "streak": 7,
-      "spark": [
-        27,
-        29,
-        44,
-        0,
-        0,
-        51,
-        41,
-        33,
-        33,
-        30,
-        32,
-        45
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "카리나를 그만보고싶다는 처자",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052170",
-          "source": "bobaedream"
-        },
-        {
-          "title": "오늘자 카리나 윈터.... 근황 ㄷㄷㄷㄷㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483236",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "가세연",
-      "category": "연예",
-      "score": 44,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -9,
-      "streak": 5,
-      "spark": [
-        36,
-        30,
-        29,
-        67,
-        44
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
       "keyword": "AGF",
-      "category": "기타",
-      "score": 37,
-      "mentions": 2,
+      "category": "게임",
+      "score": 48,
+      "mentions": 3,
       "sources": [
         "dogdrip",
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 5,
+      "streak": 2,
       "spark": [
         30,
         29,
         0,
         0,
         0,
-        37
+        37,
+        48
       ],
       "sensitive": false,
       "samples": [
+        {
+          "title": "AGF)트릭컬 부스 모습",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77614927",
+          "source": "ruliweb"
+        },
         {
           "title": "[ㅆㄷ] AGF '아스트라에 오라티오' 인플루언서 긴급탈출",
           "url": "https://www.dogdrip.net/737904831",
           "source": "dogdrip"
         },
         {
-          "title": "AGF) 본인 앞 현황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77614059",
+          "title": "라오) 이번 agf 소식으로 다시한번 알게된것",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77615090",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 13,
-      "keyword": "한준호",
+      "rank": 6,
+      "keyword": "대전",
       "category": "시사",
-      "score": 36,
+      "score": 46,
       "mentions": 2,
       "sources": [
-        "clien"
+        "bobaedream",
+        "dogdrip"
       ],
-      "delta": -7,
-      "streak": 6,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        71,
-        60,
-        45,
-        45,
-        47,
-        36
+        46
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 14,
-      "keyword": "중국",
-      "category": "시사",
-      "score": 36,
-      "mentions": 4,
+      "rank": 7,
+      "keyword": "젠슨황",
+      "category": "테크",
+      "score": 44,
+      "mentions": 3,
       "sources": [
         "dcinside",
-        "dogdrip",
         "ruliweb"
       ],
-      "delta": 5,
-      "streak": 9,
-      "spark": [
-        27,
-        15,
-        22,
-        22,
-        18,
-        14,
-        15,
-        14,
-        36
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "주식) 중국에서 증시폭락 막는법",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77613997",
-          "source": "ruliweb"
-        },
-        {
-          "title": "또 이상한 장난감을 만드느냐 중국아",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483322",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "keyword": "버튜버",
-      "category": "게임",
-      "score": 32,
-      "mentions": 2,
-      "sources": [
-        "inven",
-        "ruliweb"
-      ],
-      "delta": -1,
+      "delta": -6,
       "streak": 2,
       "spark": [
-        31,
+        26,
+        23,
         0,
-        27,
+        100,
+        44
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 8,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 40,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "inven"
+      ],
+      "delta": -1,
+      "streak": 9,
+      "spark": [
+        100,
+        34,
         0,
-        24,
-        32
+        80,
+        92,
+        60,
+        60,
+        100,
+        100,
+        100,
+        83,
+        40
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "버튜버에 쌩얼 공개",
-          "url": "https://www.inven.co.kr/board/maple/5974/7485357",
-          "source": "inven"
+          "title": "의외로 한국이 AI랑 다양성에 제일 잘 적응하는 나라일지도 모르겠네요",
+          "url": "https://www.clien.net/service/board/park/19302289",
+          "source": "clien"
         },
         {
-          "title": "버튜버)저희 수녀님이 또 사고쳤다고 들었습니다...",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77613893",
-          "source": "ruliweb"
+          "title": "근데 AI지리긴 한다",
+          "url": "https://www.inven.co.kr/board/overwatch/4538/5942080",
+          "source": "inven"
         }
       ]
     },
     {
-      "rank": 16,
+      "rank": 9,
       "keyword": "전원주택",
-      "category": "기타",
-      "score": 30,
+      "category": "돈",
+      "score": 40,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 6,
+      "streak": 2,
       "spark": [
-        30
+        30,
+        40
       ],
       "sensitive": false,
       "samples": [
@@ -558,103 +321,135 @@
       ]
     },
     {
-      "rank": 17,
-      "keyword": "반명은나의것",
-      "category": "시사",
-      "score": 24,
-      "mentions": 3,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        20,
-        0,
-        0,
-        24
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 18,
-      "keyword": "MCU",
+      "rank": 10,
+      "keyword": "코스프레",
       "category": "연예",
-      "score": 23,
-      "mentions": 3,
+      "score": 37,
+      "mentions": 2,
       "sources": [
+        "dcinside",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        20,
-        0,
-        0,
-        0,
-        23
+        37
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "MCU)샘 캡관련 재밌는거",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77614028",
+          "title": "의외로 난이도가 높은 코스프레.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77614883",
           "source": "ruliweb"
         },
         {
-          "title": "MCU)헬멧을 깜빡한 매그니토.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77613994",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU) 아이고 의미없다 모음집",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77614015",
-          "source": "ruliweb"
+          "title": "와들와들 외국인이 지하철에서 코스프레했다고 불타는 중인 일본",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483408",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 19,
-      "keyword": "윤석열",
+      "rank": 11,
+      "keyword": "대통령",
       "category": "시사",
-      "score": 21,
+      "score": 37,
       "mentions": 2,
       "sources": [
+        "bobaedream",
         "dcinside"
       ],
-      "delta": -14,
-      "streak": 4,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        37,
-        0,
-        0,
-        33,
-        0,
-        0,
-        0,
-        47,
+        51,
         41,
-        48,
-        21
+        0,
+        0,
+        37
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 20,
+      "rank": 12,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 36,
+      "mentions": 2,
+      "sources": [
+        "inven",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        53,
+        40,
+        0,
+        28,
+        36,
+        31,
+        0,
+        36
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "지금 플스5 gta 살수는 있나요? (아들 선물)",
+          "url": "https://www.inven.co.kr/board/aion2/6388/309360",
+          "source": "inven"
+        },
+        {
+          "title": "역대급 GTA6 로열티 수입을 올린 소니의 한국 선물",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77615053",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "keyword": "엔화",
+      "category": "돈",
+      "score": 36,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        36
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "'여보, 일본여행 미룰까'.엔화 '800원대 아래' 파격 전망",
+          "url": "https://www.clien.net/service/board/park/19302294",
+          "source": "clien"
+        },
+        {
+          "title": "엔화 740원대 다시 오나요~ ㄷㄷㄷ",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052269",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 14,
       "keyword": "일본",
       "category": "시사",
-      "score": 20,
-      "mentions": 5,
+      "score": 35,
+      "mentions": 4,
       "sources": [
+        "clien",
         "dcinside",
         "dogdrip"
       ],
-      "delta": -5,
-      "streak": 14,
+      "delta": 4,
+      "streak": 15,
       "spark": [
-        9,
         4,
         19,
         28,
@@ -665,14 +460,15 @@
         32,
         41,
         29,
-        20
+        20,
+        35
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "싱글벙글 일본에서 게이팝 인기 체감하는법...jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483272",
-          "source": "dcinside"
+          "title": "일본 차원이 달라.txt",
+          "url": "https://www.clien.net/service/board/park/19302286",
+          "source": "clien"
         },
         {
           "title": "싱글벙글 일본에서 K팝 인기 진짜 근황",
@@ -680,23 +476,122 @@
           "source": "dcinside"
         },
         {
-          "title": "일본과 한국의 커뮤 얼굴을 살펴보자",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483331",
+          "title": "와들와들 외국인이 지하철에서 코스프레했다고 불타는 중인 일본",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483408",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 21,
+      "rank": 15,
+      "keyword": "문재인",
+      "category": "시사",
+      "score": 22,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        22
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 16,
+      "keyword": "니케",
+      "category": "게임",
+      "score": 20,
+      "mentions": 4,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        20
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "니케) 소라 코스프레",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77614514",
+          "source": "ruliweb"
+        },
+        {
+          "title": "니케) 베이 코스프레",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77615032",
+          "source": "ruliweb"
+        },
+        {
+          "title": "니케)(스포) 정의괴도단 의리에 눈물흘림",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77612576",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 19,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": -8,
+      "streak": 5,
+      "spark": [
+        12,
+        39,
+        32,
+        45,
+        19
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 18,
+      "keyword": "전북",
+      "category": "축구",
+      "score": 18,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        18
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "벤투, 전북과 3년 계약 체결",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77615027",
+          "source": "ruliweb"
+        },
+        {
+          "title": "\"벤투, 전북과 3년 계약 체결...연봉 세후 37억에 코치 4명 동행\"",
+          "url": "https://bbs.ruliweb.com/best/board/300276/read/3833645",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 19,
       "keyword": "성추행",
       "category": "게임",
-      "score": 19,
+      "score": 17,
       "mentions": 2,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 2,
+      "streak": 2,
       "spark": [
         53,
         15,
@@ -707,70 +602,110 @@
         14,
         13,
         0,
-        19
+        19,
+        17
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 22,
-      "keyword": "원신",
+      "rank": 20,
+      "keyword": "블루아카이브",
       "category": "게임",
-      "score": 13,
+      "score": 17,
       "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": -7,
+      "streak": 20,
+      "spark": [
+        15,
+        24,
+        44,
+        18,
+        72,
+        39,
+        52,
+        48,
+        32,
+        54,
+        57,
+        17
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "(블루아카)학생 상담받는 manhwa",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77614976",
+          "source": "ruliweb"
+        },
+        {
+          "title": "[Phat!] 블루 아카이브 - 레이사 (매지컬) 채색 원형",
+          "url": "https://bbs.ruliweb.com/best/board/300017/read/2444592",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "keyword": "라오",
+      "category": "게임",
+      "score": 17,
+      "mentions": 3,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        16,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        13
+        17
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "[원신] 동거하는 베스다니 만화",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77612226",
+          "title": "라오) 찾아보니까 다이카 신스킨 수정됐네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77611914",
+          "source": "ruliweb"
+        },
+        {
+          "title": "라오) 이번 agf 소식으로 다시한번 알게된것",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77615090",
+          "source": "ruliweb"
+        },
+        {
+          "title": "라오2) 갠적으로 잘나오길 바라는 이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77614974",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 23,
-      "keyword": "유럽",
-      "category": "자동차",
-      "score": 13,
+      "rank": 22,
+      "keyword": "중국",
+      "category": "시사",
+      "score": 12,
       "mentions": 2,
       "sources": [
-        "bobaedream",
+        "dcinside",
         "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -8,
+      "streak": 10,
       "spark": [
-        13
+        27,
+        15,
+        22,
+        22,
+        18,
+        14,
+        15,
+        14,
+        36,
+        12
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "왜 유럽의 2억명이 아프리카 16억명을 받아들일 의무가 있는지 설명해봐",
-          "url": "https://www.dogdrip.net/737892687",
-          "source": "dogdrip"
-        },
-        {
-          "title": "유럽은 이제 전기차가 더 많다네요~",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052223",
-          "source": "bobaedream"
-        }
-      ]
+      "sensitive": true,
+      "samples": []
     }
   ],
   "fmkoreaSearch": null
