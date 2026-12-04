@@ -1,227 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-11-29T07:32:03.589Z",
-      "keywords": [
-        {
-          "keyword": "카리나",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "이강인",
-          "rank": 2,
-          "score": 58,
-          "sensitive": false
-        },
-        {
-          "keyword": "손흥민",
-          "rank": 3,
-          "score": 48,
-          "sensitive": false
-        },
-        {
-          "keyword": "맨유",
-          "rank": 4,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "김민재",
-          "rank": 5,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 6,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "첼시",
-          "rank": 7,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "감스트",
-          "rank": 8,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "레알마드리드",
-          "rank": 9,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "바이에른뮌헨",
-          "rank": 10,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "대구",
-          "rank": 11,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "윈터",
-          "rank": 12,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 13,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "결혼식",
-          "rank": 14,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "코스프레",
-          "rank": 15,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "국민연금",
-          "rank": 16,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 17,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 18,
-          "score": 8,
-          "sensitive": true
-        },
-        {
-          "keyword": "커피",
-          "rank": 19,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "문재인",
-          "rank": 20,
-          "score": 8,
-          "sensitive": true
-        },
-        {
-          "keyword": "뉴욕",
-          "rank": 21,
-          "score": 7,
-          "sensitive": true
-        },
-        {
-          "keyword": "정부",
-          "rank": 22,
-          "score": 7,
-          "sensitive": true
-        },
-        {
-          "keyword": "성폭행",
-          "rank": 23,
-          "score": 6,
-          "sensitive": true
-        },
-        {
-          "keyword": "쏘나타",
-          "rank": 24,
-          "score": 6,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 25,
-          "score": 6,
-          "sensitive": false
-        },
-        {
-          "keyword": "굿즈",
-          "rank": 26,
-          "score": 5,
-          "sensitive": false
-        },
-        {
-          "keyword": "티아고",
-          "rank": 27,
-          "score": 4,
-          "sensitive": false
-        },
-        {
-          "keyword": "지피티",
-          "rank": 28,
-          "score": 4,
-          "sensitive": false
-        },
-        {
-          "keyword": "트위터",
-          "rank": 29,
-          "score": 4,
-          "sensitive": false
-        },
-        {
-          "keyword": "리니지",
-          "rank": 30,
-          "score": 4,
-          "sensitive": false
-        },
-        {
-          "keyword": "울산",
-          "rank": 31,
-          "score": 4,
-          "sensitive": false
-        },
-        {
-          "keyword": "갤럭시",
-          "rank": 32,
-          "score": 3,
-          "sensitive": false
-        },
-        {
-          "keyword": "블프팩",
-          "rank": 33,
-          "score": 2,
-          "sensitive": false
-        },
-        {
-          "keyword": "영국",
-          "rank": 34,
-          "score": 2,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국인",
-          "rank": 35,
-          "score": 2,
-          "sensitive": false
-        },
-        {
-          "keyword": "미국",
-          "rank": 36,
-          "score": 1,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-11-29T09:32:01.562Z",
       "keywords": [
         {
@@ -8000,6 +7779,137 @@
           "keyword": "로스트아크",
           "rank": 23,
           "score": 25,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-04T11:31:52.139Z",
+      "keywords": [
+        {
+          "keyword": "AGF",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "백종원",
+          "rank": 2,
+          "score": 96,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 3,
+          "score": 92,
+          "sensitive": false
+        },
+        {
+          "keyword": "한문철",
+          "rank": 4,
+          "score": 87,
+          "sensitive": false
+        },
+        {
+          "keyword": "원피스",
+          "rank": 5,
+          "score": 87,
+          "sensitive": false
+        },
+        {
+          "keyword": "코스프레",
+          "rank": 6,
+          "score": 78,
+          "sensitive": false
+        },
+        {
+          "keyword": "박승수",
+          "rank": 7,
+          "score": 74,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 8,
+          "score": 73,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 9,
+          "score": 72,
+          "sensitive": false
+        },
+        {
+          "keyword": "젠슨황",
+          "rank": 10,
+          "score": 64,
+          "sensitive": true
+        },
+        {
+          "keyword": "강아지",
+          "rank": 11,
+          "score": 62,
+          "sensitive": false
+        },
+        {
+          "keyword": "코스어",
+          "rank": 12,
+          "score": 58,
+          "sensitive": false
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 13,
+          "score": 58,
+          "sensitive": false
+        },
+        {
+          "keyword": "이수현",
+          "rank": 14,
+          "score": 54,
+          "sensitive": true
+        },
+        {
+          "keyword": "림버스",
+          "rank": 15,
+          "score": 46,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 16,
+          "score": 40,
+          "sensitive": false
+        },
+        {
+          "keyword": "버튜버",
+          "rank": 17,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "넥슨",
+          "rank": 18,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 19,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "포켓몬",
+          "rank": 20,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 21,
+          "score": 21,
           "sensitive": false
         }
       ]
