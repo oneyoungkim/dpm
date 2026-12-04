@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:31:54.784Z",
+  "generatedAt": "2026-12-04T09:31:57.886Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 22,
+      "posts": 21,
       "ok": true
     }
   ],
@@ -57,19 +57,14 @@
       "keyword": "윤석열",
       "category": "시사",
       "score": 100,
-      "mentions": 5,
+      "mentions": 3,
       "sources": [
-        "bobaedream",
         "clien",
         "dcinside"
       ],
-      "delta": 8,
-      "streak": 8,
+      "delta": 0,
+      "streak": 9,
       "spark": [
-        33,
-        0,
-        0,
-        0,
         47,
         41,
         48,
@@ -77,6 +72,7 @@
         67,
         40,
         28,
+        100,
         100
       ],
       "sensitive": true,
@@ -84,65 +80,19 @@
     },
     {
       "rank": 2,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 49,
-      "mentions": 5,
-      "sources": [
-        "bobaedream",
-        "clien",
-        "dogdrip",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        7,
-        35,
-        39,
-        31,
-        32,
-        41,
-        29,
-        20,
-        35,
-        0,
-        0,
-        49
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "2026년 1월~10월 일본 방문 외국인 수",
-          "url": "https://www.clien.net/service/board/park/19302488",
-          "source": "clien"
-        },
-        {
-          "title": "와들와들 외국인이 지하철에서 코스프레했다고 불타는 중인 일본",
-          "url": "https://www.dogdrip.net/737983660",
-          "source": "dogdrip"
-        },
-        {
-          "title": "한국과 일본에서 범죄자를 대하는 방법",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052338",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "keyword": "주우재",
       "category": "연예",
-      "score": 45,
+      "score": 81,
       "mentions": 2,
       "sources": [
         "dogdrip",
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 1,
+      "streak": 2,
       "spark": [
-        45
+        45,
+        81
       ],
       "sensitive": false,
       "samples": [
@@ -159,19 +109,226 @@
       ]
     },
     {
+      "rank": 3,
+      "keyword": "코스어",
+      "category": "게임",
+      "score": 80,
+      "mentions": 3,
+      "sources": [
+        "dogdrip",
+        "inven"
+      ],
+      "delta": 4,
+      "streak": 2,
+      "spark": [
+        36,
+        80
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "창창한 나이에 코스프레를 잠시 그만둔다는 코스어",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488466",
+          "source": "inven"
+        },
+        {
+          "title": "한창 창창한 나이에 코스프레를 잠시 그만둔다는 코스어",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4357269",
+          "source": "inven"
+        }
+      ]
+    },
+    {
       "rank": 4,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 78,
+      "mentions": 6,
+      "sources": [
+        "bobaedream",
+        "dcinside",
+        "inven",
+        "ruliweb"
+      ],
+      "delta": -2,
+      "streak": 2,
+      "spark": [
+        35,
+        39,
+        31,
+        32,
+        41,
+        29,
+        20,
+        35,
+        0,
+        0,
+        49,
+        78
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "한국과 일본에서 범죄자를 대하는 방법",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052338",
+          "source": "bobaedream"
+        },
+        {
+          "title": "일본 ㅈ됐네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77620252",
+          "source": "ruliweb"
+        },
+        {
+          "title": "싱글벙글 일본에서 K팝 인기 진짜 근황",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483329",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "세무냥이",
+      "category": "시사",
+      "score": 70,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 0,
+      "streak": 3,
+      "spark": [
+        32,
+        39,
+        70
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 6,
+      "keyword": "한준호",
+      "category": "시사",
+      "score": 68,
+      "mentions": 3,
+      "sources": [
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        71,
+        60,
+        45,
+        45,
+        47,
+        36,
+        0,
+        59,
+        41,
+        0,
+        68
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 7,
+      "keyword": "모델",
+      "category": "게임",
+      "score": 66,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        66
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "AI5 달린 테슬라 모델 언제 나올까요?",
+          "url": "https://www.clien.net/service/board/park/19302534",
+          "source": "clien"
+        },
+        {
+          "title": "썬데이 메이플 모델좀 바꾸자",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488952",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "명조",
+      "category": "게임",
+      "score": 64,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        19,
+        22,
+        0,
+        64
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "김도 명조 관련 공지 또 뜸",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483427",
+          "source": "dcinside"
+        },
+        {
+          "title": "명조)청초의 청초하지 않은 얼굴",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77619669",
+          "source": "ruliweb"
+        },
+        {
+          "title": "\"승니갤 명조견들이 5년째 호요게임을 까고 있다\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483361",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "한문철",
+      "category": "시사",
+      "score": 59,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        59
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 10,
       "keyword": "블루아카이브",
       "category": "게임",
-      "score": 44,
-      "mentions": 5,
+      "score": 59,
+      "mentions": 3,
       "sources": [
         "inven",
         "ruliweb"
       ],
-      "delta": 0,
-      "streak": 23,
+      "delta": -3,
+      "streak": 24,
       "spark": [
-        18,
         72,
         39,
         52,
@@ -182,7 +339,8 @@
         17,
         42,
         36,
-        44
+        44,
+        59
       ],
       "sensitive": false,
       "samples": [
@@ -192,333 +350,103 @@
           "source": "inven"
         },
         {
-          "title": "kv)얘네 성공법은 블루아카이브에 답이 있음",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618643",
+          "title": "블루아카) 후우카는 선배들에게도 존대를 딱히 안함",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77620226",
           "source": "ruliweb"
         },
         {
-          "title": "말딸)블루아카 맘스터치 작가의 심볼리 아돌프",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618692",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "세무냥이",
-      "category": "시사",
-      "score": 39,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 1,
-      "streak": 2,
-      "spark": [
-        32,
-        39
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 6,
-      "keyword": "오픈AI",
-      "category": "테크",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        37
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "오픈ai가 매출이 아무리 떨어졌어도 이건 아니죠.",
-          "url": "https://www.clien.net/service/board/park/19302497",
-          "source": "clien"
-        },
-        {
-          "title": "오픈ai 매출 세부 내용",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483503",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "젠슨황",
-      "category": "테크",
-      "score": 36,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -4,
-      "streak": 5,
-      "spark": [
-        26,
-        23,
-        0,
-        100,
-        44,
-        17,
-        100,
-        36
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "점점 상남자 이미지 돼가는 젠슨황",
-          "url": "https://www.dogdrip.net/738007255",
-          "source": "dogdrip"
-        },
-        {
-          "title": "젠슨황: 풀가속ㄱㄱ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483286",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "코스어",
-      "category": "기타",
-      "score": 36,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        36
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "군대 간다는 코스어",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483423",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "조은혜",
-      "category": "연예",
-      "score": 35,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -2,
-      "streak": 2,
-      "spark": [
-        29,
-        35
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "KBS 동행) 19살 여고생 조은혜....스압",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052293",
-          "source": "bobaedream"
-        },
-        {
-          "title": "싱글벙글 19살 여고생 조은혜.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483392",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "keyword": "김세의",
-      "category": "시사",
-      "score": 35,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -3,
-      "streak": 3,
-      "spark": [
-        33,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        100,
-        30,
-        35
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 11,
-      "keyword": "AGF",
-      "category": "게임",
-      "score": 32,
-      "mentions": 2,
-      "sources": [
-        "inven",
-        "ruliweb"
-      ],
-      "delta": 1,
-      "streak": 5,
-      "spark": [
-        30,
-        29,
-        0,
-        0,
-        0,
-        37,
-        48,
-        52,
-        25,
-        32
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "AGF)라오 가지마셈",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618775",
-          "source": "ruliweb"
-        },
-        {
-          "title": "AGF 넥슨 이거 똘게이들이네 ㅋㅋㅋ",
-          "url": "https://www.inven.co.kr/board/maple/5974/7488748",
+          "title": "블루아카이브 해피 엔딩",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488645",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 12,
-      "keyword": "둠스데이",
-      "category": "연예",
-      "score": 31,
-      "mentions": 2,
+      "rank": 11,
+      "keyword": "트릭컬",
+      "category": "게임",
+      "score": 55,
+      "mentions": 3,
       "sources": [
-        "dogdrip",
+        "inven",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        31
+        22,
+        28,
+        25,
+        16,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        55
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "어벤져스4 둠스데이 망함?",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618849",
+          "title": "(트릭컬) 여전히 봐도 여러모로 역대급인 사진",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77617647",
           "source": "ruliweb"
         },
         {
-          "title": "스포주의)브리라슨이 지 sns에 둠스데이 스포 올렸다가 급하게 지움..jpg",
-          "url": "https://www.dogdrip.net/737980661",
+          "title": "캬 트릭컬 코스프레",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488769",
+          "source": "inven"
+        },
+        {
+          "title": "트릭컬)쿨쿨",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77620020",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "박승수",
+      "category": "축구",
+      "score": 55,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        55
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "\"박승수 때문에 후배들 진짜 군대 간다!\" 병무청 연구진 \"..",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052353",
+          "source": "bobaedream"
+        },
+        {
+          "title": "이기혁 양민혁 박승수 병역특례 사다리 걷어차기 성공!",
+          "url": "https://www.dogdrip.net/738037812",
           "source": "dogdrip"
         }
       ]
     },
     {
       "rank": 13,
-      "keyword": "코스프레",
-      "category": "게임",
-      "score": 26,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "inven"
-      ],
-      "delta": -8,
-      "streak": 2,
-      "spark": [
-        37,
-        0,
-        44,
-        26
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "창창한 나이에 코스프레를 잠시 그만둔다는 코스어",
-          "url": "https://www.inven.co.kr/board/maple/5974/7488466",
-          "source": "inven"
-        },
-        {
-          "title": "의외로 난이도가 높은 코스프레.jpg",
-          "url": "https://www.dogdrip.net/737970180",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "keyword": "가세연",
-      "category": "시사",
-      "score": 26,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        36,
-        30,
-        29,
-        67,
-        44,
-        0,
-        0,
-        0,
-        26
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "실시간 방송 복귀한 가세연 김세의ㄷㄷㄷㄷㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483372",
-          "source": "dcinside"
-        },
-        {
-          "title": "가세연 김세의 근황",
-          "url": "https://www.dogdrip.net/737978255",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 15,
       "keyword": "림버스",
       "category": "게임",
-      "score": 25,
-      "mentions": 10,
+      "score": 51,
+      "mentions": 15,
       "sources": [
         "ruliweb"
       ],
-      "delta": 2,
-      "streak": 2,
+      "delta": 3,
+      "streak": 3,
       "spark": [
-        18,
         28,
         23,
         19,
@@ -529,68 +457,98 @@
         0,
         0,
         18,
-        25
+        25,
+        51
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "림버스)장작글들보면 대부분 망해라가 아니라",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618750",
+          "title": "림버스)같은 말이라도 돌려말할 방법이 없진 않았음",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77620113",
           "source": "ruliweb"
         },
         {
-          "title": "림버스) 억지쉴드 초식중에 가장 짜치는게 문장구조까지 배낀건 아니다 도르였음",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618811",
+          "title": "림버스) 꼬접 하세요를 대표라방에서 했다고??",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77620211",
           "source": "ruliweb"
         },
         {
-          "title": "림버스) 왜 자꾸 불타냐고???",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618724",
+          "title": "림버스)난 계속 밀고 나가는 모습 보고싶음",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77620045",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "젠슨황",
+      "category": "테크",
+      "score": 50,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": -7,
+      "streak": 6,
+      "spark": [
+        26,
+        23,
+        0,
+        100,
+        44,
+        17,
+        100,
+        36,
+        50
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 15,
+      "keyword": "AGF",
+      "category": "게임",
+      "score": 48,
+      "mentions": 2,
+      "sources": [
+        "inven",
+        "ruliweb"
+      ],
+      "delta": -2,
+      "streak": 6,
+      "spark": [
+        30,
+        29,
+        0,
+        0,
+        0,
+        37,
+        48,
+        52,
+        25,
+        32,
+        48
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "AGF 넥슨 이거 똘게이들이네 ㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488748",
+          "source": "inven"
+        },
+        {
+          "title": "AGF) 오늘 대뾰님이랑 사진찍을줄 알았으면 더 꾸미고 오는건데",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77620283",
           "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 16,
-      "keyword": "라오",
-      "category": "게임",
-      "score": 24,
-      "mentions": 4,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": -1,
-      "streak": 4,
-      "spark": [
-        17,
-        26,
-        21,
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "AGF)라오 가지마셈",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618775",
-          "source": "ruliweb"
-        },
-        {
-          "title": "AGF) 괴담 : 라오 부스에서 나온 참가자의 바지 앞이 빳빳했다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618831",
-          "source": "ruliweb"
-        },
-        {
-          "title": "라오) 비밀의 방 가지말라는 사람",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618908",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "keyword": "인스타",
-      "category": "테크",
-      "score": 22,
+      "keyword": "이수현",
+      "category": "시사",
+      "score": 44,
       "mentions": 2,
       "sources": [
         "dcinside",
@@ -599,65 +557,180 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        22
+        44
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "요즘 인스타에서 여자들한테 유행한다는 '공주대접'.jpg",
-          "url": "https://www.dogdrip.net/738020982",
-          "source": "dogdrip"
+          "title": "(국뽕주의)중국인 전철역밀침 일본서 재조명된 25년 전 의인 이수현 씨",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483412",
+          "source": "dcinside"
         },
         {
-          "title": "전세연 인스타",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483304",
-          "source": "dcinside"
+          "title": "20년 넘게 이수현을 추모하는 일본, 최근 추모식 근황.jpg",
+          "url": "https://www.dogdrip.net/738040150",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "범벅",
+      "category": "게임",
+      "score": 34,
+      "mentions": 3,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        34
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "스카니아 구름길드 '범벅'님을 박제합니다.",
+          "url": "https://www.inven.co.kr/board/maple/5974/7487438",
+          "source": "inven"
+        },
+        {
+          "title": "범벅 댓글 꼬라지 보니까 예약금 필수임",
+          "url": "https://www.inven.co.kr/board/maple/5974/7487664",
+          "source": "inven"
+        },
+        {
+          "title": "안녕하세요 범벅입니다.",
+          "url": "https://www.inven.co.kr/board/maple/5974/7487512",
+          "source": "inven"
         }
       ]
     },
     {
       "rank": 18,
-      "keyword": "주식",
-      "category": "돈",
-      "score": 16,
-      "mentions": 2,
+      "keyword": "코스프레",
+      "category": "게임",
+      "score": 34,
+      "mentions": 4,
       "sources": [
-        "ruliweb"
+        "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -3,
+      "streak": 3,
       "spark": [
-        79,
+        37,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        100,
-        27,
-        0,
-        16
+        44,
+        26,
+        34
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "주식 망한 유게이 식단에서 문제점",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618790",
-          "source": "ruliweb"
+          "title": "창창한 나이에 코스프레를 잠시 그만둔다는 코스어",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488466",
+          "source": "inven"
         },
         {
-          "title": "주식 망한 유게이 저녁 식사 평가좀 ㅇㅇ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77618829",
-          "source": "ruliweb"
+          "title": "산타걸 코스프레한 QWER 맴버",
+          "url": "https://www.inven.co.kr/board/maple/5974/7489244",
+          "source": "inven"
+        },
+        {
+          "title": "캬 트릭컬 코스프레",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488769",
+          "source": "inven"
         }
       ]
     },
     {
       "rank": 19,
+      "keyword": "대통령",
+      "category": "시사",
+      "score": 31,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        51,
+        41,
+        0,
+        0,
+        37,
+        0,
+        0,
+        0,
+        31
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 20,
+      "keyword": "치이카와",
+      "category": "연예",
+      "score": 30,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        30
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "아일릿, '치이카와'와 귀여움 가득한 만남...사랑스러운 춤사위 [N샷]",
+          "url": "https://bbs.ruliweb.com/best/board/300446/read/3833841",
+          "source": "ruliweb"
+        },
+        {
+          "title": "절멸했다던 치이카와 근황",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483575",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 21,
       "keyword": "메이플스토리",
       "category": "게임",
-      "score": 15,
+      "score": 28,
+      "mentions": 2,
+      "sources": [
+        "inven"
+      ],
+      "delta": 1,
+      "streak": 2,
+      "spark": [
+        15,
+        28
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "썬데이 메이플 모델좀 바꾸자",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488952",
+          "source": "inven"
+        },
+        {
+          "title": "12월 6일 썬데이 메이플",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488219",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "keyword": "넥슨",
+      "category": "게임",
+      "score": 27,
       "mentions": 2,
       "sources": [
         "inven"
@@ -665,7 +738,7 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        11,
+        16,
         0,
         0,
         0,
@@ -674,65 +747,37 @@
         0,
         0,
         0,
-        0,
-        0,
-        15
+        27
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "12월 6일 썬데이 메이플",
-          "url": "https://www.inven.co.kr/board/maple/5974/7488219",
+          "title": "넥슨 vs NC 여론전 시작",
+          "url": "https://www.inven.co.kr/board/maple/5974/7489355",
           "source": "inven"
         },
         {
-          "title": "썬데이 메이플 모델좀 바꾸자",
-          "url": "https://www.inven.co.kr/board/maple/5974/7488952",
+          "title": "AGF 넥슨 이거 똘게이들이네 ㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488748",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 20,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 14,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": 0,
-      "streak": 3,
-      "spark": [
-        99,
-        64,
-        70,
-        0,
-        0,
-        34,
-        66,
-        0,
-        13,
-        11,
-        14
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 21,
+      "rank": 23,
       "keyword": "로스트아크",
       "category": "게임",
-      "score": 14,
+      "score": 25,
       "mentions": 2,
       "sources": [
         "inven"
       ],
-      "delta": -2,
-      "streak": 2,
+      "delta": 0,
+      "streak": 3,
       "spark": [
         11,
-        14
+        14,
+        25
       ],
       "sensitive": false,
       "samples": [
@@ -745,41 +790,6 @@
           "title": "로아가 쓰레기 게임인 이유 반박x",
           "url": "https://www.inven.co.kr/board/lostark/6271/4356437",
           "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 22,
-      "keyword": "중국",
-      "category": "시사",
-      "score": 11,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        15,
-        22,
-        22,
-        18,
-        14,
-        15,
-        14,
-        36,
-        12,
-        0,
-        0,
-        11
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "중국에서 운행중인 무인 화물차",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052278",
-          "source": "bobaedream"
         }
       ]
     }
