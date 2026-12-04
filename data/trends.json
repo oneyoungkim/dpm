@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:32:11.207Z",
+  "generatedAt": "2026-12-04T15:32:16.213Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,8 +19,8 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 0,
-      "ok": false
+      "posts": 63,
+      "ok": true
     },
     {
       "id": "bobaedream",
@@ -47,27 +47,73 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 18,
+      "posts": 15,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
+      "keyword": "블루아카이브",
+      "category": "게임",
+      "score": 100,
+      "mentions": 9,
+      "sources": [
+        "inven",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        48,
+        32,
+        54,
+        57,
+        17,
+        42,
+        36,
+        44,
+        59,
+        72,
+        0,
+        100
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "블루아카) 나츠 밴드 러프 긞여왔습니다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77624776",
+          "source": "ruliweb"
+        },
+        {
+          "title": "✳️사람들이 잘 모르는 블아 코인샵 숨은 꿀템 (+어워즈 홍보 약간)",
+          "url": "https://www.inven.co.kr/board/maple/5974/7489839",
+          "source": "inven"
+        },
+        {
+          "title": "블루아카)양미카 머리에 귤 얹는 미카",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77624774",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "keyword": "백종원",
       "category": "연예",
-      "score": 100,
+      "score": 96,
       "mentions": 3,
       "sources": [
         "bobaedream",
         "dcinside",
         "dogdrip"
       ],
-      "delta": 1,
-      "streak": 2,
+      "delta": -1,
+      "streak": 3,
       "spark": [
         96,
-        100
+        100,
+        96
       ],
       "sensitive": false,
       "samples": [
@@ -89,18 +135,42 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "keyword": "김어준",
+      "category": "시사",
+      "score": 76,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        54,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        76
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 4,
       "keyword": "한준호",
       "category": "시사",
-      "score": 78,
-      "mentions": 3,
+      "score": 71,
+      "mentions": 2,
       "sources": [
         "clien"
       ],
-      "delta": 6,
-      "streak": 3,
+      "delta": -2,
+      "streak": 4,
       "spark": [
-        60,
         45,
         45,
         47,
@@ -111,27 +181,29 @@
         0,
         68,
         73,
-        78
+        78,
+        71
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 3,
+      "rank": 5,
       "keyword": "박승수",
       "category": "시사",
-      "score": 70,
+      "score": 64,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dogdrip"
       ],
-      "delta": 5,
-      "streak": 3,
+      "delta": -1,
+      "streak": 4,
       "spark": [
         55,
         74,
-        70
+        70,
+        64
       ],
       "sensitive": false,
       "samples": [
@@ -148,108 +220,209 @@
       ]
     },
     {
-      "rank": 4,
-      "keyword": "젠슨황",
-      "category": "테크",
-      "score": 60,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 6,
-      "streak": 8,
-      "spark": [
-        26,
-        23,
-        0,
-        100,
-        44,
-        17,
-        100,
-        36,
-        50,
-        64,
-        60
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 5,
-      "keyword": "강아지",
-      "category": "기타",
-      "score": 58,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": 6,
-      "streak": 2,
-      "spark": [
-        62,
-        58
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "할머니가 주워오신 강아지",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052374",
-          "source": "bobaedream"
-        },
-        {
-          "title": "할머니가 산에서 주워온 강아지",
-          "url": "https://www.dogdrip.net/738033283",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "keyword": "이수현",
-      "category": "시사",
-      "score": 54,
+      "keyword": "원피스",
+      "category": "연예",
+      "score": 59,
       "mentions": 2,
       "sources": [
         "dcinside",
-        "dogdrip"
+        "ruliweb"
       ],
-      "delta": 8,
-      "streak": 3,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        44,
-        54,
-        54
+        87,
+        0,
+        59
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "(국뽕주의)중국인 전철역밀침 일본서 재조명된 25년 전 의인 이수현 씨",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483412",
-          "source": "dcinside"
+          "title": "지금 코인계에는 원피스가 생긴 상황임.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77620837",
+          "source": "ruliweb"
         },
         {
-          "title": "20년 넘게 이수현을 추모하는 일본, 최근 추모식 근황.jpg",
-          "url": "https://www.dogdrip.net/738040150",
-          "source": "dogdrip"
+          "title": "지금 코인계에는 원피스가 생긴 상황임",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483590",
+          "source": "dcinside"
         }
       ]
     },
     {
       "rank": 7,
+      "keyword": "코스프레",
+      "category": "게임",
+      "score": 54,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "inven"
+      ],
+      "delta": 2,
+      "streak": 6,
+      "spark": [
+        37,
+        0,
+        44,
+        26,
+        34,
+        78,
+        33,
+        54
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "창창한 나이에 코스프레를 잠시 그만둔다는 코스어",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488466",
+          "source": "inven"
+        },
+        {
+          "title": "싱글벙글 군대가야돼서 코스프레 접는다는 누나 ㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483668",
+          "source": "dcinside"
+        },
+        {
+          "title": "한창 창창한 나이에 코스프레를 잠시 그만둔다는 코스어",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4357269",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 50,
+      "mentions": 5,
+      "sources": [
+        "bobaedream",
+        "dogdrip",
+        "inven"
+      ],
+      "delta": 0,
+      "streak": 5,
+      "spark": [
+        32,
+        41,
+        29,
+        20,
+        35,
+        0,
+        0,
+        49,
+        78,
+        21,
+        48,
+        50
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "이번에 일본에서 여자 선로로 민 중국놈",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052376",
+          "source": "bobaedream"
+        },
+        {
+          "title": "20년 넘게 이수현을 추모하는 일본, 최근 추모식 근황.jpg",
+          "url": "https://www.dogdrip.net/738040150",
+          "source": "dogdrip"
+        },
+        {
+          "title": "한국과 일본에서 범죄자를 대하는 방법",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052338",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "림버스",
+      "category": "게임",
+      "score": 48,
+      "mentions": 22,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        18,
+        25,
+        51,
+        46,
+        0,
+        48
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "림버스)유저 아닌 분들은 놀랍겠지만 일단 진화중이었습니다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77624713",
+          "source": "ruliweb"
+        },
+        {
+          "title": "림버스) \"민심이 개작살 났나보군\"",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77624781",
+          "source": "ruliweb"
+        },
+        {
+          "title": "림버스) 김지훈 인터뷰 보다가 웃긴 장면만 찍어봄.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77624752",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "김지훈",
+      "category": "게임",
+      "score": 45,
+      "mentions": 5,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        45
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "림버스) 김지훈 인터뷰 보다가 웃긴 장면만 찍어봄.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77624752",
+          "source": "ruliweb"
+        },
+        {
+          "title": "김지훈 김지훈 여기가 김지훈 갤러리냐",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77624858",
+          "source": "ruliweb"
+        },
+        {
+          "title": "림버스)김지훈 방송이고 표절이고 뭐고",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77624707",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 11,
       "keyword": "천마",
       "category": "기타",
-      "score": 49,
+      "score": 44,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -4,
+      "streak": 2,
       "spark": [
-        49
+        49,
+        44
       ],
       "sensitive": false,
       "samples": [
@@ -266,150 +439,97 @@
       ]
     },
     {
-      "rank": 8,
-      "keyword": "일본",
+      "rank": 12,
+      "keyword": "치이카와",
+      "category": "기타",
+      "score": 43,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        30,
+        0,
+        0,
+        43
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "치이카와도 동인지가 있네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77624878",
+          "source": "ruliweb"
+        },
+        {
+          "title": "절멸했다던 치이카와 근황",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483575",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "keyword": "군대",
       "category": "시사",
-      "score": 48,
-      "mentions": 4,
+      "score": 39,
+      "mentions": 2,
       "sources": [
         "bobaedream",
-        "dcinside",
-        "inven"
+        "dcinside"
       ],
-      "delta": 13,
-      "streak": 4,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        31,
-        32,
-        41,
-        29,
-        20,
-        35,
+        39
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "\"군대 안 갑니다” 하더니..",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052419",
+          "source": "bobaedream"
+        },
+        {
+          "title": "싱글벙글 군대가야돼서 코스프레 접는다는 누나 ㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483668",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "트릭컬",
+      "category": "게임",
+      "score": 34,
+      "mentions": 2,
+      "sources": [
+        "inven",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16,
+        12,
         0,
         0,
-        49,
-        78,
-        21,
-        48
+        0,
+        0,
+        0,
+        0,
+        55,
+        0,
+        0,
+        34
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 9,
-      "keyword": "범벅",
-      "category": "게임",
-      "score": 34,
-      "mentions": 3,
-      "sources": [
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        34,
-        0,
-        34
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "스카니아 구름길드 '범벅'님을 박제합니다.",
-          "url": "https://www.inven.co.kr/board/maple/5974/7487438",
-          "source": "inven"
-        },
-        {
-          "title": "속보) 비매유저 '범벅' 노블압수",
-          "url": "https://www.inven.co.kr/board/maple/5974/7489475",
-          "source": "inven"
-        },
-        {
-          "title": "안녕하세요 범벅입니다.",
-          "url": "https://www.inven.co.kr/board/maple/5974/7487512",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "keyword": "코스프레",
-      "category": "게임",
-      "score": 33,
-      "mentions": 3,
-      "sources": [
-        "inven"
-      ],
-      "delta": -1,
-      "streak": 5,
-      "spark": [
-        37,
-        0,
-        44,
-        26,
-        34,
-        78,
-        33
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "창창한 나이에 코스프레를 잠시 그만둔다는 코스어",
-          "url": "https://www.inven.co.kr/board/maple/5974/7488466",
-          "source": "inven"
-        },
-        {
-          "title": "한창 창창한 나이에 코스프레를 잠시 그만둔다는 코스어",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4357269",
-          "source": "inven"
-        },
-        {
-          "title": "캬 트릭컬 코스프레",
-          "url": "https://www.inven.co.kr/board/maple/5974/7488769",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "넥슨",
-      "category": "게임",
-      "score": 31,
-      "mentions": 2,
-      "sources": [
-        "inven"
-      ],
-      "delta": 7,
-      "streak": 3,
-      "spark": [
-        16,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        27,
-        34,
-        31
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "넥슨 vs NC 여론전 시작",
-          "url": "https://www.inven.co.kr/board/maple/5974/7489355",
-          "source": "inven"
-        },
-        {
-          "title": "AGF 넥슨 이거 똘게이들이네 ㅋㅋㅋ",
-          "url": "https://www.inven.co.kr/board/maple/5974/7488748",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 12,
+      "rank": 15,
       "keyword": "AI",
       "category": "테크",
       "score": 29,
@@ -417,10 +537,9 @@
       "sources": [
         "dcinside"
       ],
-      "delta": -6,
-      "streak": 2,
+      "delta": -3,
+      "streak": 3,
       "spark": [
-        60,
         100,
         100,
         100,
@@ -431,6 +550,7 @@
         0,
         0,
         92,
+        29,
         29
       ],
       "sensitive": false,
@@ -453,21 +573,53 @@
       ]
     },
     {
-      "rank": 13,
-      "keyword": "메이플스토리",
+      "rank": 16,
+      "keyword": "넥슨",
       "category": "게임",
-      "score": 29,
+      "score": 28,
       "mentions": 2,
       "sources": [
         "inven"
       ],
-      "delta": 6,
+      "delta": -5,
       "streak": 4,
+      "spark": [
+        27,
+        34,
+        31,
+        28
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "넥슨 vs NC 여론전 시작",
+          "url": "https://www.inven.co.kr/board/maple/5974/7489355",
+          "source": "inven"
+        },
+        {
+          "title": "AGF 넥슨 이거 똘게이들이네 ㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/maple/5974/7488748",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "메이플스토리",
+      "category": "게임",
+      "score": 27,
+      "mentions": 2,
+      "sources": [
+        "inven"
+      ],
+      "delta": -4,
+      "streak": 5,
       "spark": [
         15,
         28,
         33,
-        29
+        29,
+        27
       ],
       "sensitive": false,
       "samples": [
@@ -484,45 +636,19 @@
       ]
     },
     {
-      "rank": 14,
-      "keyword": "로스트아크",
-      "category": "게임",
-      "score": 24,
-      "mentions": 2,
-      "sources": [
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        11,
-        14,
-        25,
-        0,
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "로아가 쓰레기 게임인 이유 반박x",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4356437",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 15,
+      "rank": 18,
       "keyword": "모험담",
       "category": "게임",
-      "score": 21,
+      "score": 19,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -3,
+      "streak": 2,
       "spark": [
-        21
+        21,
+        19
       ],
       "sensitive": false,
       "samples": [
