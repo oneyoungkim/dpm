@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:48:11.744Z",
+  "generatedAt": "2026-12-04T10:28:58.342Z",
   "events": [
     {
       "id": "c6b3fca18f3c03513fa3",
@@ -370,6 +370,27 @@
       "reason": "문서에서 Rayman Legends Retold가 12월 3일에 출시된다고 명시되어 있습니다."
     },
     {
+      "id": "6677599810623b440b98",
+      "title": "ONE Friday Fights 181",
+      "titleKo": "ONE Friday Fights 181",
+      "category": "격투기",
+      "tags": [
+        "ONE",
+        "MMA",
+        "무에타이",
+        "킥복싱"
+      ],
+      "series": "ONE Championship",
+      "startsAt": "2026-12-04T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "live-trigger",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "ONE Championship",
+      "sourceUrl": "https://www.onefc.com/news/full-card-revealed-for-one-friday-fights-181-on-december-4",
+      "reason": "공식 기사에 ONE Friday Fights 181이 2026년 12월 4일(Dec 4) 개최로 명시."
+    },
+    {
       "id": "00b412a0a43c3ef5de69",
       "title": "Marathon Symbiosis update launches December 8, adding new PvE and PvP modes, weapons, and more",
       "category": "게임",
@@ -390,17 +411,12 @@
       "reason": "Marathon의 Symbiosis 업데이트가 12월 8일 출시된다고 안내한다."
     },
     {
-      "id": "6b7866dd001358236105",
+      "id": "b77a63cbab51f86ce5e8",
       "title": "RuneScape: Dragonwilds’ Timeless Treasures Collector’s Pack, 1.1 Update launch Dec 8",
-      "titleKo": "RuneScape Dragonwilds 1.1 업데이트 12월 8일 출시",
+      "titleKo": "RuneScape: Dragonwilds 1.1 업데이트 12월 8일 출시",
       "category": "게임",
-      "tags": [
-        "RuneScape",
-        "Dragonwilds",
-        "Timeless Treasures Collector’s Pack",
-        "1.1 Update"
-      ],
-      "series": "PlayStation Blog",
+      "tags": [],
+      "series": "RuneScape",
       "startsAt": "2026-12-08T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "release-window",
@@ -408,7 +424,7 @@
       "confidence": "confirmed",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/",
-      "reason": "해당 글에서 RuneScape Dragonwilds의 1.1 업데이트가 12월 8일 출시된다고 명시합니다."
+      "reason": "Timeless Treasures Collector’s Pack과 1.1 업데이트가 12월 8일 출시된다고 안내한다."
     },
     {
       "id": "c51e1138c80bc4d34a95",
@@ -430,16 +446,12 @@
       "reason": "원문에서 지능형 아이웨어 전체 라인업의 출시일이 12월 10일(미국 및 한국)로 명시되어 있습니다."
     },
     {
-      "id": "284942a2123d53d96d0c",
+      "id": "9ec198e50f254faef0bb",
       "title": "UFC 6 Pride FC Expansion gameplay details revealed, out December 11",
-      "titleKo": "UFC 6 Pride FC 확장 12월 11일 출시",
+      "titleKo": "EA Sports UFC 6 Pride FC 확장팩 12월 11일 출시",
       "category": "게임",
-      "tags": [
-        "EA Sports UFC 6",
-        "Pride FC Expansion",
-        "PS5"
-      ],
-      "series": "PlayStation Blog",
+      "tags": [],
+      "series": "EA Sports UFC 6",
       "startsAt": "2026-12-11T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "release-window",
@@ -447,7 +459,7 @@
       "confidence": "confirmed",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
-      "reason": "UFC 6의 Pride FC Expansion이 12월 11일 출시된다고 안내합니다."
+      "reason": "Pride FC Expansion이 EA Sports UFC 6에 12월 11일 출시된다고 밝힌다."
     },
     {
       "id": "2cc6ac4df4297fc9a2f3",
@@ -571,7 +583,7 @@
     {
       "id": "52a66552fc763a31ed44",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "titleKo": "Apple TV, F1 ACADEMY 미국 스트리밍 시작",
+      "titleKo": "Apple TV, F1 ACADEMY™ 미국 스트리밍 시작",
       "category": "테크",
       "tags": [
         "Apple TV",
@@ -581,12 +593,12 @@
       "series": "F1 ACADEMY",
       "startsAt": "2027-01-01T12:00:00+09:00",
       "timeTbd": true,
-      "eventMode": "scheduled",
+      "eventMode": "release-window",
       "datePrecision": "date",
       "confidence": "expected",
       "source": "Apple Newsroom",
       "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
-      "reason": "F1 ACADEMY가 2027년부터 미국에서 Apple TV로 스트리밍된다고 발표했다."
+      "reason": "Apple TV에서 F1 ACADEMY™가 2027년부터 미국에서 스트리밍된다고 발표했다."
     },
     {
       "id": "8ca112b4eaebf59e92a6",
