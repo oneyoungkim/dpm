@@ -1,107 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-11-30T01:32:05.621Z",
-      "keywords": [
-        {
-          "keyword": "AI",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "응급실",
-          "rank": 2,
-          "score": 73,
-          "sensitive": false
-        },
-        {
-          "keyword": "필리핀인",
-          "rank": 3,
-          "score": 62,
-          "sensitive": true
-        },
-        {
-          "keyword": "남미 강도들",
-          "rank": 4,
-          "score": 48,
-          "sensitive": true
-        },
-        {
-          "keyword": "현대차",
-          "rank": 5,
-          "score": 48,
-          "sensitive": false
-        },
-        {
-          "keyword": "조국혁신당",
-          "rank": 6,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "카리나",
-          "rank": 7,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "흡연",
-          "rank": 8,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "갤럭시",
-          "rank": 9,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 10,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "클체비용",
-          "rank": 11,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "서울",
-          "rank": 12,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "최민희",
-          "rank": 13,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "프랑스",
-          "rank": 14,
-          "score": 9,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 15,
-          "score": 9,
-          "sensitive": true
-        },
-        {
-          "keyword": "중국",
-          "rank": 16,
-          "score": 6,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-11-30T03:32:14.574Z",
       "keywords": [
         {
@@ -7257,6 +7156,167 @@
           "rank": 22,
           "score": 10,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-05T05:31:40.985Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 2,
+          "score": 90,
+          "sensitive": true
+        },
+        {
+          "keyword": "AGF",
+          "rank": 3,
+          "score": 69,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 4,
+          "score": 64,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 5,
+          "score": 58,
+          "sensitive": false
+        },
+        {
+          "keyword": "연세대",
+          "rank": 6,
+          "score": 54,
+          "sensitive": false
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 7,
+          "score": 53,
+          "sensitive": true
+        },
+        {
+          "keyword": "이근",
+          "rank": 8,
+          "score": 52,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 9,
+          "score": 51,
+          "sensitive": true
+        },
+        {
+          "keyword": "칼부림",
+          "rank": 10,
+          "score": 50,
+          "sensitive": true
+        },
+        {
+          "keyword": "지하철",
+          "rank": 11,
+          "score": 43,
+          "sensitive": true
+        },
+        {
+          "keyword": "출산",
+          "rank": 12,
+          "score": 40,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 13,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "니케",
+          "rank": 14,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "동물농장",
+          "rank": 15,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "아이폰",
+          "rank": 16,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "사기",
+          "rank": 17,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "마나미",
+          "rank": 18,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "그랜저",
+          "rank": 19,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "쇼케",
+          "rank": 20,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "범벅",
+          "rank": 21,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "리센느",
+          "rank": 22,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "김어준",
+          "rank": 23,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "중국",
+          "rank": 24,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "유시민",
+          "rank": 25,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본",
+          "rank": 26,
+          "score": 9,
+          "sensitive": false
         }
       ]
     }
