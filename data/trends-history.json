@@ -1,233 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-11-30T07:32:09.727Z",
-      "keywords": [
-        {
-          "keyword": "카리나",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "세종시",
-          "rank": 2,
-          "score": 60,
-          "sensitive": true
-        },
-        {
-          "keyword": "아스널",
-          "rank": 3,
-          "score": 60,
-          "sensitive": false
-        },
-        {
-          "keyword": "토트넘",
-          "rank": 4,
-          "score": 59,
-          "sensitive": false
-        },
-        {
-          "keyword": "존박",
-          "rank": 5,
-          "score": 40,
-          "sensitive": false
-        },
-        {
-          "keyword": "맨유",
-          "rank": 6,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "손흥민",
-          "rank": 7,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 8,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "이강인",
-          "rank": 9,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "김준표",
-          "rank": 10,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "반도체",
-          "rank": 11,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "리버풀",
-          "rank": 12,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "코스피",
-          "rank": 13,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "문무",
-          "rank": 14,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "국방부",
-          "rank": 15,
-          "score": 16,
-          "sensitive": true
-        },
-        {
-          "keyword": "알바생",
-          "rank": 16,
-          "score": 15,
-          "sensitive": true
-        },
-        {
-          "keyword": "머스탱",
-          "rank": 17,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "극단적 선택",
-          "rank": 18,
-          "score": 13,
-          "sensitive": true
-        },
-        {
-          "keyword": "K-보너스",
-          "rank": 19,
-          "score": 12,
-          "sensitive": true
-        },
-        {
-          "keyword": "김민석",
-          "rank": 20,
-          "score": 12,
-          "sensitive": true
-        },
-        {
-          "keyword": "장원영",
-          "rank": 21,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "KAIST",
-          "rank": 22,
-          "score": 11,
-          "sensitive": true
-        },
-        {
-          "keyword": "챗GPT",
-          "rank": 23,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "중학교",
-          "rank": 24,
-          "score": 11,
-          "sensitive": true
-        },
-        {
-          "keyword": "금손어워즈",
-          "rank": 25,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "냐루비",
-          "rank": 26,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "도핑",
-          "rank": 27,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 28,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "MCU",
-          "rank": 29,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "쌀먹",
-          "rank": 30,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "림버스",
-          "rank": 31,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 32,
-          "score": 6,
-          "sensitive": false
-        },
-        {
-          "keyword": "클체비용",
-          "rank": 33,
-          "score": 5,
-          "sensitive": false
-        },
-        {
-          "keyword": "최민희",
-          "rank": 34,
-          "score": 5,
-          "sensitive": true
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 35,
-          "score": 4,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 36,
-          "score": 4,
-          "sensitive": false
-        },
-        {
-          "keyword": "프랑스",
-          "rank": 37,
-          "score": 2,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-11-30T09:32:01.377Z",
       "keywords": [
         {
@@ -7053,6 +6826,101 @@
           "rank": 23,
           "score": 14,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-05T11:31:52.212Z",
+      "keywords": [
+        {
+          "keyword": "AGF",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 2,
+          "score": 55,
+          "sensitive": true
+        },
+        {
+          "keyword": "지하철",
+          "rank": 3,
+          "score": 51,
+          "sensitive": true
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 4,
+          "score": 51,
+          "sensitive": true
+        },
+        {
+          "keyword": "출산",
+          "rank": 5,
+          "score": 47,
+          "sensitive": false
+        },
+        {
+          "keyword": "리센느",
+          "rank": 6,
+          "score": 39,
+          "sensitive": false
+        },
+        {
+          "keyword": "코인",
+          "rank": 7,
+          "score": 38,
+          "sensitive": true
+        },
+        {
+          "keyword": "소전2",
+          "rank": 8,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 9,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "창팝",
+          "rank": 10,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 11,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "그랜저",
+          "rank": 12,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 13,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 14,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 15,
+          "score": 11,
+          "sensitive": false
         }
       ]
     }
