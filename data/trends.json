@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:31:49.658Z",
+  "generatedAt": "2026-12-05T19:47:58.609Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -33,15 +33,15 @@
       "id": "inven",
       "name": "인벤",
       "url": "https://hot.inven.co.kr/",
-      "posts": 100,
-      "ok": true
+      "posts": 0,
+      "ok": false
     },
     {
       "id": "dogdrip",
       "name": "개드립",
       "url": "https://www.dogdrip.net/dogdrip?sort_index=popular",
-      "posts": 40,
-      "ok": true
+      "posts": 0,
+      "ok": false
     },
     {
       "id": "clien",
@@ -55,17 +55,16 @@
     {
       "rank": 1,
       "keyword": "한준호",
-      "category": "시사",
+      "category": "기타",
       "score": 100,
-      "mentions": 3,
+      "mentions": 4,
       "sources": [
         "clien",
         "dcinside"
       ],
-      "delta": 1,
-      "streak": 15,
+      "delta": 0,
+      "streak": 16,
       "spark": [
-        71,
         78,
         54,
         100,
@@ -76,6 +75,7 @@
         100,
         100,
         55,
+        100,
         100
       ],
       "sensitive": true,
@@ -83,79 +83,16 @@
     },
     {
       "rank": 2,
-      "keyword": "김세의",
-      "category": "시사",
-      "score": 93,
-      "mentions": 3,
-      "sources": [
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        93
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "개빡친 가로세로연구소 김세의 근황..jpg",
-          "url": "https://www.dogdrip.net/738159194",
-          "source": "dogdrip"
-        },
-        {
-          "title": "장사의신 \"김세의에게 2천만원 이상 돈 빌려준사람들 채권 싹 매입하겠다\"",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77635148",
-          "source": "ruliweb"
-        },
-        {
-          "title": "이근과 손잡고 김세의 조지기 들어간 장사의신",
-          "url": "https://www.dogdrip.net/738178664",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "축구",
-      "category": "축구",
-      "score": 74,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        74
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "축구 보려고 팔보채 하나 픽업해 왔습니다",
-          "url": "https://www.clien.net/service/board/park/19302975",
-          "source": "clien"
-        },
-        {
-          "title": "유럽의 선진축구는 다른이유",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77635068",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "keyword": "비트코인",
       "category": "돈",
-      "score": 71,
-      "mentions": 2,
+      "score": 51,
+      "mentions": 3,
       "sources": [
-        "clien",
+        "dcinside",
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 2,
+      "streak": 2,
       "spark": [
         13,
         33,
@@ -164,65 +101,228 @@
         0,
         0,
         0,
-        71
+        71,
+        51
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "비트코인.다시 5천만원대네요",
-          "url": "https://www.clien.net/service/board/park/19302966",
-          "source": "clien"
+          "title": "비트코인 실시간.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77637713",
+          "source": "ruliweb"
         },
         {
-          "title": "비트코인)현재 비트코인 공탐지수",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77635010",
-          "source": "ruliweb"
+          "title": "비트코인 많이 많이 사세요",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484152",
+          "source": "dcinside"
+        },
+        {
+          "title": "비트코인은 매번 대폭락때 다음폭락땐 산다생각하는데",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484176",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 5,
-      "keyword": "트럼프",
-      "category": "시사",
-      "score": 60,
+      "rank": 3,
+      "keyword": "대한민국",
+      "category": "자동차",
+      "score": 40,
       "mentions": 2,
       "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": -1,
-      "streak": 2,
-      "spark": [
-        53,
-        0,
-        0,
-        51,
-        60
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 6,
-      "keyword": "원태인",
-      "category": "야구",
-      "score": 56,
-      "mentions": 2,
-      "sources": [
-        "clien",
+        "bobaedream",
         "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        56
+        40
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "원태인 삼성 잔류 결정",
-          "url": "https://www.clien.net/service/board/park/19302987",
-          "source": "clien"
+          "title": "대한민국 속보근황",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052582",
+          "source": "bobaedream"
+        },
+        {
+          "title": "싱글벙글 대한민국 과적 차량들",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484051",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 38,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        38
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 5,
+      "keyword": "소설",
+      "category": "기타",
+      "score": 34,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        34
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "Q:제 소설에 자꾸 악플이 달리는데 어쩌면 좋을까요?",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77637705",
+          "source": "ruliweb"
+        },
+        {
+          "title": "념글 프레스기 소설 읽어봄",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484212",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "keyword": "소방관",
+      "category": "기타",
+      "score": 33,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        33
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "몸에 불붙은 상태에서 화재진압한 소방관 ㄷㄷ",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052576",
+          "source": "bobaedream"
+        },
+        {
+          "title": "어제 소방관 삼촌 인방 하는거 봤는데",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77620465",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "버튜버",
+      "category": "연예",
+      "score": 30,
+      "mentions": 8,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        30
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "버튜버)미술관에서 명화 감상하는 덴동지.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77635683",
+          "source": "ruliweb"
+        },
+        {
+          "title": "버튜버)와이셔츠 안을 보여주는 이나",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77622427",
+          "source": "ruliweb"
+        },
+        {
+          "title": "버튜버) AGF 홀로도리 부스에서 부채는 정말 열심히 주시더라",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77633625",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "AGF",
+      "category": "기타",
+      "score": 24,
+      "mentions": 4,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        21,
+        65,
+        43,
+        69,
+        46,
+        35,
+        100,
+        0,
+        24
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "버튜버) AGF 홀로도리 부스에서 부채는 정말 열심히 주시더라",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77633625",
+          "source": "ruliweb"
+        },
+        {
+          "title": "파레이돌리, 페그오) agf 공식 코스어분들 사진 3장",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77623709",
+          "source": "ruliweb"
+        },
+        {
+          "title": "AGF,장문)아싸의 첫 AGF 후기",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77637102",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "원태인",
+      "category": "야구",
+      "score": 23,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -3,
+      "streak": 2,
+      "spark": [
+        56,
+        23
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "요약하면 원태인은",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484113",
+          "source": "dcinside"
         },
         {
           "title": "원태인 30억 포기한 이유 떴냐?",
@@ -232,304 +332,103 @@
       ]
     },
     {
-      "rank": 7,
-      "keyword": "영등포",
-      "category": "시사",
-      "score": 51,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        51
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 8,
-      "keyword": "워해머",
-      "category": "게임",
-      "score": 41,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        41
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[워해머] 출시 이틀차 던오브워4 상황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77635150",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "창팝",
-      "category": "게임",
-      "score": 39,
-      "mentions": 6,
-      "sources": [
-        "inven"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        24,
-        39
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "창팝은 메이플을 안 해버리니까 노잼된 게 팩트임",
-          "url": "https://www.inven.co.kr/board/maple/5974/7491871",
-          "source": "inven"
-        },
-        {
-          "title": "창팝 좋아하는 애들중에",
-          "url": "https://www.inven.co.kr/board/maple/5974/7491755",
-          "source": "inven"
-        },
-        {
-          "title": "창팝 소신발언",
-          "url": "https://www.inven.co.kr/board/maple/5974/7492195",
-          "source": "inven"
-        }
-      ]
-    },
-    {
       "rank": 10,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 35,
-      "mentions": 3,
+      "keyword": "박준용",
+      "category": "격투기",
+      "score": 16,
+      "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": -2,
-      "streak": 14,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        29,
-        100,
-        100,
-        38,
-        24,
-        30,
-        100,
-        58,
-        82,
-        61,
-        27,
-        35
+        16
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "ai 때문에 완전히 망한 직종",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483912",
-          "source": "dcinside"
-        },
-        {
-          "title": "싱글벙글 AI로 노동해방 절대 못 하는 이유",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483953",
+          "title": "박준용 해외에서 왜 인기있는거냐 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484200",
           "source": "dcinside"
         }
       ]
     },
     {
       "rank": 11,
-      "keyword": "메이플스토리",
-      "category": "게임",
-      "score": 32,
-      "mentions": 3,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 16,
+      "mentions": 2,
       "sources": [
-        "inven"
+        "clien",
+        "dcinside"
       ],
-      "delta": -1,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        27,
+        47,
+        29,
+        46,
+        17,
         0,
-        20,
-        42,
-        0,
-        26,
-        0,
+        11,
+        9,
+        8,
         0,
         0,
         0,
-        22,
-        32
+        16
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "ㅇㅂ) 12명의 메이플 방송인들 근황",
-          "url": "https://www.inven.co.kr/board/maple/5974/7490554",
-          "source": "inven"
+          "title": "너무 심한 일본 디즈니랜드 인파",
+          "url": "https://www.clien.net/service/board/park/19303065",
+          "source": "clien"
         },
         {
-          "title": "창팝은 메이플을 안 해버리니까 노잼된 게 팩트임",
-          "url": "https://www.inven.co.kr/board/maple/5974/7491871",
-          "source": "inven"
-        },
-        {
-          "title": "창팝제작자는 요즘메이플을 안하니까 긁는맛이 별로임",
-          "url": "https://www.inven.co.kr/board/maple/5974/7491693",
-          "source": "inven"
+          "title": "싱글벙글 2026 일본의 하찮은 코스프레 대회",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484156",
+          "source": "dcinside"
         }
       ]
     },
     {
       "rank": 12,
-      "keyword": "그랜저",
-      "category": "자동차",
-      "score": 26,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": -1,
-      "streak": 5,
-      "spark": [
-        25,
-        16,
-        30,
-        19,
-        26
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "환경미화원이 그랜저 탄다고 민원 넣은 사람",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052495",
-          "source": "bobaedream"
-        },
-        {
-          "title": "드디어 그랜저 GN7 페이스리프트에 USB음악이 재생되는군요",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052552",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "keyword": "원신",
+      "keyword": "트릭컬",
       "category": "게임",
-      "score": 26,
-      "mentions": 3,
+      "score": 14,
+      "mentions": 2,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        15,
+        47,
         0,
-        26
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "원신)아 위대하신 령도자께서!",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77634908",
-          "source": "ruliweb"
-        },
-        {
-          "title": "원신) 7.3 PV에서 행자가 제3 강림자의 기억을 봤다고 하던데",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77633784",
-          "source": "ruliweb"
-        },
-        {
-          "title": "원신) 권태기 직전 부부의 대화",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77634772",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "keyword": "리센느",
-      "category": "연예",
-      "score": 25,
-      "mentions": 3,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": -8,
-      "streak": 11,
-      "spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         13,
-        21,
-        21,
-        11,
-        11,
-        18,
-        19,
-        11,
-        18,
-        39,
-        25
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "리센느 aaa 무대 움짤",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484045",
-          "source": "dcinside"
-        },
-        {
-          "title": "리센느 aaa2026 러브어택",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484050",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 22,
-      "mentions": 2,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": -3,
-      "streak": 3,
-      "spark": [
-        100,
-        16,
-        17,
-        69,
-        35,
-        45,
-        61,
-        64,
         0,
-        29,
-        17,
-        22
+        14
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "블루아카] 순간적으로 흘러 들어오는 존재할 리가 없는 기억",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77634996",
+          "title": "트릭컬)스포)역시 방화의 마녀!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77632863",
           "source": "ruliweb"
         },
         {
-          "title": "블루아카) 날 치나츠 사랑꾼이라고 불러줄래요?",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77634175",
+          "title": "트릭컬) 뭐가 그리 뿌듯하니",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77636925",
           "source": "ruliweb"
         }
       ]
