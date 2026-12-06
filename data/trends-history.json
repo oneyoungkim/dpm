@@ -1,215 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-01T09:32:06.971Z",
-      "keywords": [
-        {
-          "keyword": "GTA6",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 69,
-          "sensitive": false
-        },
-        {
-          "keyword": "림버스",
-          "rank": 3,
-          "score": 64,
-          "sensitive": false
-        },
-        {
-          "keyword": "리트냥이",
-          "rank": 4,
-          "score": 56,
-          "sensitive": false
-        },
-        {
-          "keyword": "콜라보",
-          "rank": 5,
-          "score": 51,
-          "sensitive": false
-        },
-        {
-          "keyword": "전소연",
-          "rank": 6,
-          "score": 51,
-          "sensitive": false
-        },
-        {
-          "keyword": "스팀",
-          "rank": 7,
-          "score": 48,
-          "sensitive": false
-        },
-        {
-          "keyword": "남경주",
-          "rank": 8,
-          "score": 45,
-          "sensitive": true
-        },
-        {
-          "keyword": "마운자로",
-          "rank": 9,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "디렉터",
-          "rank": 10,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 11,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 12,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "치이카와",
-          "rank": 13,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "지방 매매혼",
-          "rank": 14,
-          "score": 34,
-          "sensitive": true
-        },
-        {
-          "keyword": "성폭행",
-          "rank": 15,
-          "score": 32,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 16,
-          "score": 32,
-          "sensitive": true
-        },
-        {
-          "keyword": "다나",
-          "rank": 17,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "김창섭",
-          "rank": 18,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "여고생",
-          "rank": 19,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국인",
-          "rank": 20,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "신창섭",
-          "rank": 21,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "NC",
-          "rank": 22,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "AGF",
-          "rank": 23,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 24,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본인",
-          "rank": 25,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "아이돌",
-          "rank": 26,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 27,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "집값",
-          "rank": 28,
-          "score": 18,
-          "sensitive": true
-        },
-        {
-          "keyword": "장원영",
-          "rank": 29,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "넥슨",
-          "rank": 30,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "쵸비",
-          "rank": 31,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "아스널",
-          "rank": 32,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "베트남",
-          "rank": 33,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "프랑스",
-          "rank": 34,
-          "score": 4,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-01T11:31:44.157Z",
       "keywords": [
         {
@@ -6909,6 +6700,137 @@
           "rank": 26,
           "score": 5,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-06T19:31:45.818Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 2,
+          "score": 47,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 3,
+          "score": 43,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 4,
+          "score": 37,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 5,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "김장훈",
+          "rank": 6,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "아시아인",
+          "rank": 7,
+          "score": 26,
+          "sensitive": true
+        },
+        {
+          "keyword": "AGF",
+          "rank": 8,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "김수현",
+          "rank": 9,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "스키장",
+          "rank": 10,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "림버스",
+          "rank": 11,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 12,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "기데온",
+          "rank": 13,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 14,
+          "score": 13,
+          "sensitive": true
+        },
+        {
+          "keyword": "아란",
+          "rank": 15,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "제주도",
+          "rank": 16,
+          "score": 13,
+          "sensitive": true
+        },
+        {
+          "keyword": "김민석",
+          "rank": 17,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본",
+          "rank": 18,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "서울",
+          "rank": 19,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "유재석",
+          "rank": 20,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "aaa",
+          "rank": 21,
+          "score": 6,
+          "sensitive": false
         }
       ]
     }
