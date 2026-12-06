@@ -1,191 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-01T11:31:44.157Z",
-      "keywords": [
-        {
-          "keyword": "유시민",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 92,
-          "sensitive": false
-        },
-        {
-          "keyword": "스타벅스 코리아",
-          "rank": 3,
-          "score": 87,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 4,
-          "score": 66,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 5,
-          "score": 61,
-          "sensitive": false
-        },
-        {
-          "keyword": "림버스",
-          "rank": 6,
-          "score": 58,
-          "sensitive": false
-        },
-        {
-          "keyword": "남경주",
-          "rank": 7,
-          "score": 52,
-          "sensitive": true
-        },
-        {
-          "keyword": "스팀",
-          "rank": 8,
-          "score": 48,
-          "sensitive": false
-        },
-        {
-          "keyword": "지방 매매혼",
-          "rank": 9,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "군대",
-          "rank": 10,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "파업",
-          "rank": 11,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "한국여자",
-          "rank": 12,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "성폭행",
-          "rank": 13,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "대통령",
-          "rank": 14,
-          "score": 33,
-          "sensitive": true
-        },
-        {
-          "keyword": "대한민국",
-          "rank": 15,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "치이카와",
-          "rank": 16,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "마라톤",
-          "rank": 17,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "디렉터",
-          "rank": 18,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "다나얼굴",
-          "rank": 19,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "김창섭",
-          "rank": 20,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "신창섭",
-          "rank": 21,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "사보타주",
-          "rank": 22,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "라이브루리",
-          "rank": 23,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 24,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "장원영",
-          "rank": 25,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "쵸비",
-          "rank": 26,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 27,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "BMW",
-          "rank": 28,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 29,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "아스널",
-          "rank": 30,
-          "score": 10,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-01T13:31:47.085Z",
       "keywords": [
         {
@@ -6831,6 +6646,197 @@
           "rank": 21,
           "score": 6,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-06T21:31:50.467Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 97,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 3,
+          "score": 48,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 4,
+          "score": 45,
+          "sensitive": true
+        },
+        {
+          "keyword": "아시아인",
+          "rank": 5,
+          "score": 44,
+          "sensitive": true
+        },
+        {
+          "keyword": "스키장",
+          "rank": 6,
+          "score": 43,
+          "sensitive": false
+        },
+        {
+          "keyword": "김장훈",
+          "rank": 7,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 8,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "제주도",
+          "rank": 9,
+          "score": 27,
+          "sensitive": true
+        },
+        {
+          "keyword": "오토바이",
+          "rank": 10,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "자영업자",
+          "rank": 11,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "김수현",
+          "rank": 12,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 13,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "오버워치",
+          "rank": 14,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "허드슨",
+          "rank": 15,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "AGF",
+          "rank": 16,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "공무원",
+          "rank": 17,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "미국",
+          "rank": 18,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 19,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "아란",
+          "rank": 20,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "무적기",
+          "rank": 21,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "김민석",
+          "rank": 22,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "기데온",
+          "rank": 23,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "시위",
+          "rank": 24,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "소전2",
+          "rank": 25,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 26,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 27,
+          "score": 9,
+          "sensitive": true
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 28,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 29,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "유재석",
+          "rank": 30,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국인",
+          "rank": 31,
+          "score": 6,
+          "sensitive": true
         }
       ]
     }
