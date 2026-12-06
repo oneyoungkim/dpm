@@ -1,161 +1,6 @@
 {
-  "generatedAt": "2026-12-05T02:44:00.456Z",
+  "generatedAt": "2026-12-06T01:58:36.154Z",
   "events": [
-    {
-      "id": "4d48fa2d99eb37fbe365",
-      "title": "2026 MAMA AWARDS CHAPTER 2 (Samsung TV Plus 라이브 스트리밍)",
-      "category": "e스포츠",
-      "tags": [
-        "Samsung TV Plus",
-        "MAMA AWARDS",
-        "livestream",
-        "K-pop"
-      ],
-      "series": "2026 MAMA AWARDS",
-      "startsAt": "2026-11-21T00:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "live-trigger",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "Samsung Global Newsroom",
-      "sourceUrl": "https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world",
-      "reason": "원문에서 2026 MAMA AWARDS의 CHAPTER 2가 11월 21일에 진행된다고 명시되어 있습니다."
-    },
-    {
-      "id": "951baa9c511232ff36a0",
-      "title": "FORMULA 1® HEINEKEN LAS VEGAS GRAND PRIX™ 2026 생중계(Apple TV)",
-      "category": "테크",
-      "tags": [
-        "Apple TV",
-        "스트리밍",
-        "Formula 1",
-        "Las Vegas Grand Prix"
-      ],
-      "series": "FORMULA 1® HEINEKEN LAS VEGAS GRAND PRIX™ 2026",
-      "startsAt": "2026-11-21T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "expected",
-      "source": "Apple Newsroom",
-      "sourceUrl": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/",
-      "reason": "공식 뉴스에서 이번 주말에 Apple TV로 생중계된다고 안내합니다."
-    },
-    {
-      "id": "3d4e103a516ac1eebc60",
-      "title": "블랙컴뱃 17 (11/21) 고척스카이돔",
-      "category": "격투기",
-      "tags": [
-        "BLACK COMBAT",
-        "블랙컴뱃",
-        "고척스카이돔"
-      ],
-      "series": "블랙컴뱃 번호 시리즈",
-      "startsAt": "2026-11-21T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "BLACK COMBAT",
-      "sourceUrl": "https://www.blackcombat-official.com/event.php?page=4",
-      "reason": "BLACKCOMBAT 공식 이벤트 목록에서 ‘블랙컴뱃 17’의 날짜(2026년 11월 21일)와 장소가 명시됨."
-    },
-    {
-      "id": "803c6d4f989aa1ac712c",
-      "title": "블랙컴뱃 17: 11/21 고척스카이돔",
-      "category": "격투기",
-      "tags": [
-        "블랙컴뱃",
-        "미래 일정",
-        "한국 개최"
-      ],
-      "series": "블랙컴뱃",
-      "startsAt": "2026-11-21T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "BLACK COMBAT",
-      "sourceUrl": "https://www.blackcombat-official.com/event.php?page=10",
-      "reason": "공식 이벤트 목록에서 ‘블랙컴뱃 17’의 날짜(2026년 11월 21일)가 명시되어 있음."
-    },
-    {
-      "id": "1144342c0e351190993e",
-      "title": "블랙컴뱃 17: VANTABLACK (11/21)",
-      "category": "격투기",
-      "tags": [
-        "BLACK COMBAT",
-        "MMA"
-      ],
-      "series": "블랙컴뱃",
-      "startsAt": "2026-11-21T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "BLACK COMBAT",
-      "sourceUrl": "https://www.blackcombat-official.com/event.php",
-      "reason": "공식 이벤트 목록에서 ‘2026년 11월 21일’로 명시되어 있음. 시간은 미기재로 12:00:00+09:00 처리."
-    },
-    {
-      "id": "3b6e801caf54d99cf8e7",
-      "title": "블랙컴뱃 17: VANTABLACK (11/21)",
-      "category": "격투기",
-      "tags": [
-        "BLACK COMBAT",
-        "MMA",
-        "서울 고척돔",
-        "넘버링 대회"
-      ],
-      "series": "블랙컴뱃",
-      "startsAt": "2026-11-21T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "BLACK COMBAT",
-      "sourceUrl": "https://www.blackcombat-official.com/eventDetail.php?eventSeq=294",
-      "reason": "공식 이벤트 상세 페이지에서 ‘2026 NOVEMBER 21’ 개최를 명시."
-    },
-    {
-      "id": "6495ec86b9088f4c1b02",
-      "title": "블랙컴뱃 17: VANTABLACK 2026년 11월 21일",
-      "category": "격투기",
-      "tags": [
-        "BLACKCOMBAT",
-        "VANTABLACK",
-        "2026"
-      ],
-      "series": "BLACK COMBAT",
-      "startsAt": "2026-11-21T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "BLACK COMBAT",
-      "sourceUrl": "https://www.blackcombat-official.com/event.php?page=2",
-      "reason": "BLACKCOMBAT 공식 이벤트 목록에서 블랙컴뱃 17: VANTABLACK의 날짜(2026년 11월 21일)가 명시됨. (시간 미정)"
-    },
-    {
-      "id": "e8d137be28d39e5a1a23",
-      "title": "UFC 파이트 나이트: Prochazka vs Stirling",
-      "category": "격투기",
-      "tags": [
-        "UFC",
-        "MMA",
-        "Fight Night",
-        "UFC Fight Pass/Paramount+"
-      ],
-      "series": "UFC Fight Night",
-      "startsAt": "2026-11-21T13:00:00+09:00",
-      "timeTbd": false,
-      "eventMode": "scheduled",
-      "datePrecision": "time",
-      "confidence": "confirmed",
-      "source": "UFC",
-      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-november-21-2026",
-      "reason": "주최사 UFC 공식 이벤트 페이지에 2026-11-21(현지표기: Sat, Nov 21) 일정이 명시돼 있음."
-    },
     {
       "id": "51327de00256e2f364e5",
       "title": "Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend",
@@ -353,12 +198,11 @@
     {
       "id": "0c19b97ab822d6986baf",
       "title": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
-      "titleKo": "Invincible VS Agent Spider 12/8 데뷔 예고",
+      "titleKo": "Invincible VS Agent Spider 12월 8일 공개",
       "category": "게임",
       "tags": [
         "Invincible VS",
-        "Agent Spider",
-        "Xbox"
+        "Agent Spider"
       ],
       "series": "Invincible VS",
       "startsAt": "2026-12-08T12:00:00+09:00",
@@ -368,7 +212,7 @@
       "confidence": "confirmed",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/04/invincible-vs-agent-spider/",
-      "reason": "Agent Spider가 12월 8일에 데뷔한다고 안내합니다."
+      "reason": "Agent Spider가 12월 8일 데뷔한다고 안내한다."
     },
     {
       "id": "00b412a0a43c3ef5de69",
@@ -523,13 +367,11 @@
     {
       "id": "ec15e8cbcf5fc02f3310",
       "title": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
-      "titleKo": "Where Winds Meet 신규 확장 Jiangnan 12/25",
+      "titleKo": "Where Winds Meet 장난(Jiangnan) 12월 25일 출시",
       "category": "게임",
       "tags": [
         "Where Winds Meet",
-        "Jiangnan",
-        "Expansion",
-        "Xbox"
+        "Jiangnan"
       ],
       "series": "Where Winds Meet",
       "startsAt": "2026-12-25T12:00:00+09:00",
@@ -539,7 +381,7 @@
       "confidence": "confirmed",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
-      "reason": "Where Winds Meet의 최대 확장 Jiangnan이 12월 25일 출시된다고 합니다."
+      "reason": "Where Winds Meet의 최대 확장팩 Jiangnan이 12월 25일 글로벌 무료 출시된다고 명시한다."
     },
     {
       "id": "8aa5ff8952a0d4e5f7d8",
@@ -564,7 +406,7 @@
     {
       "id": "52a66552fc763a31ed44",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "titleKo": "Apple TV, F1 ACADEMY™ 미국 스트리밍 시작",
+      "titleKo": "F1 ACADEMY 애플TV 미국 스트리밍 개시",
       "category": "테크",
       "tags": [
         "Apple TV",
@@ -579,7 +421,7 @@
       "confidence": "expected",
       "source": "Apple Newsroom",
       "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
-      "reason": "Apple TV에서 F1 ACADEMY™가 2027년부터 미국에서 스트리밍된다고 발표했다."
+      "reason": "F1 ACADEMY 시리즈가 2027년부터 미국에서 Apple TV로 스트리밍된다고 발표했다."
     },
     {
       "id": "8ca112b4eaebf59e92a6",
@@ -758,12 +600,10 @@
     {
       "id": "62dd928fafab9ba5b124",
       "title": "Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania",
-      "titleKo": "Elta: Defy All Gods 2027/2/2 출시",
+      "titleKo": "Elta: Defy All Gods 2월 2일 출시",
       "category": "게임",
       "tags": [
-        "Elta: Defy All Gods",
-        "action-platformer",
-        "Xbox"
+        "Elta: Defy All Gods"
       ],
       "series": "Elta: Defy All Gods",
       "startsAt": "2027-02-02T12:00:00+09:00",
@@ -773,7 +613,7 @@
       "confidence": "confirmed",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/04/elta-defy-all-gods-brings-companion-action-to-metroidvania/",
-      "reason": "Elta: Defy All Gods가 2월 2일 출시 예정이라고 명시합니다."
+      "reason": "Elta: Defy All Gods가 2월 2일 출시 예정이라고 밝힌다."
     },
     {
       "id": "d8d60ea69f51adc8f3ef",
