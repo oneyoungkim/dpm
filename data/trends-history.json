@@ -1,173 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-01T13:31:47.085Z",
-      "keywords": [
-        {
-          "keyword": "유시민",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 2,
-          "score": 84,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 3,
-          "score": 71,
-          "sensitive": false
-        },
-        {
-          "keyword": "림버스",
-          "rank": 4,
-          "score": 47,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 5,
-          "score": 42,
-          "sensitive": false
-        },
-        {
-          "keyword": "지방 매매혼",
-          "rank": 6,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "디렉터",
-          "rank": 7,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "대한민국",
-          "rank": 8,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "넥슨",
-          "rank": 9,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "아이돌",
-          "rank": 10,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "한국여자",
-          "rank": 11,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 12,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "치이카와",
-          "rank": 13,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "넥슨게임즈",
-          "rank": 14,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "사보타주",
-          "rank": 15,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "김창섭",
-          "rank": 16,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "신창섭",
-          "rank": 17,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "다나얼굴",
-          "rank": 18,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "장원영",
-          "rank": 19,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "문재인",
-          "rank": 20,
-          "score": 13,
-          "sensitive": true
-        },
-        {
-          "keyword": "AGF",
-          "rank": 21,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 22,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 23,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "쵸비",
-          "rank": 24,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 25,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 26,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "카리나",
-          "rank": 27,
-          "score": 8,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-01T15:32:08.482Z",
       "keywords": [
         {
@@ -6837,6 +6670,167 @@
           "rank": 31,
           "score": 6,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-06T23:31:43.982Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "자영업자",
+          "rank": 2,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 3,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 4,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "김장훈",
+          "rank": 5,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "혐오",
+          "rank": 6,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본 스키장",
+          "rank": 7,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "오토바이",
+          "rank": 8,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 9,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "하천",
+          "rank": 10,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "김수현",
+          "rank": 11,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "CNN",
+          "rank": 12,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "무슬림",
+          "rank": 13,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "AGF",
+          "rank": 14,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "아시아인",
+          "rank": 15,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "미국",
+          "rank": 16,
+          "score": 16,
+          "sensitive": true
+        },
+        {
+          "keyword": "기데온",
+          "rank": 17,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 18,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "아란",
+          "rank": 19,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "소전2",
+          "rank": 20,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 21,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 22,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국인",
+          "rank": 23,
+          "score": 7,
+          "sensitive": true
+        },
+        {
+          "keyword": "유재석",
+          "rank": 24,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 25,
+          "score": 7,
+          "sensitive": true
+        },
+        {
+          "keyword": "-E.355",
+          "rank": 26,
+          "score": 5,
+          "sensitive": false
         }
       ]
     }
