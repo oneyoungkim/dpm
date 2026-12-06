@@ -1,95 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-11-30T17:32:08.987Z",
-      "keywords": [
-        {
-          "keyword": "AI",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "반도체",
-          "rank": 2,
-          "score": 99,
-          "sensitive": false
-        },
-        {
-          "keyword": "김준표",
-          "rank": 3,
-          "score": 85,
-          "sensitive": false
-        },
-        {
-          "keyword": "여초",
-          "rank": 4,
-          "score": 84,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 5,
-          "score": 64,
-          "sensitive": true
-        },
-        {
-          "keyword": "여직원",
-          "rank": 6,
-          "score": 62,
-          "sensitive": false
-        },
-        {
-          "keyword": "외국인 노동자",
-          "rank": 7,
-          "score": 58,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 8,
-          "score": 55,
-          "sensitive": false
-        },
-        {
-          "keyword": "금손어워즈",
-          "rank": 9,
-          "score": 52,
-          "sensitive": false
-        },
-        {
-          "keyword": "노가다",
-          "rank": 10,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "사냥터",
-          "rank": 11,
-          "score": 43,
-          "sensitive": false
-        },
-        {
-          "keyword": "금손",
-          "rank": 12,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "헤카테",
-          "rank": 13,
-          "score": 37,
-          "sensitive": false
-        },
-        {
-          "keyword": "최민희",
-          "rank": 14,
-          "score": 28,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-11-30T19:31:43.771Z",
       "keywords": [
         {
@@ -6824,6 +6735,143 @@
           "keyword": "일본인",
           "rank": 15,
           "score": 12,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-06T03:31:48.888Z",
+      "keywords": [
+        {
+          "keyword": "민주당",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 72,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 3,
+          "score": 63,
+          "sensitive": true
+        },
+        {
+          "keyword": "정청래",
+          "rank": 4,
+          "score": 54,
+          "sensitive": true
+        },
+        {
+          "keyword": "간호사",
+          "rank": 5,
+          "score": 51,
+          "sensitive": true
+        },
+        {
+          "keyword": "신혼이혼",
+          "rank": 6,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "종교인",
+          "rank": 7,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "아파트",
+          "rank": 8,
+          "score": 39,
+          "sensitive": false
+        },
+        {
+          "keyword": "Agf",
+          "rank": 9,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "제주",
+          "rank": 10,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "창팝",
+          "rank": 11,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 12,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "원태인",
+          "rank": 13,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "포켓몬",
+          "rank": 14,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "대통령",
+          "rank": 15,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "내란",
+          "rank": 16,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "투사",
+          "rank": 17,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 18,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 19,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "비트코인",
+          "rank": 20,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "박준용",
+          "rank": 21,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "엔씨",
+          "rank": 22,
+          "score": 13,
           "sensitive": false
         }
       ]
