@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:31:45.154Z",
+  "generatedAt": "2026-12-06T15:31:54.615Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 64,
+      "posts": 62,
       "ok": true
     },
     {
@@ -47,27 +47,76 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 25,
+      "posts": 23,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
+      "keyword": "한준호",
+      "category": "시사",
+      "score": 100,
+      "mentions": 7,
+      "sources": [
+        "bobaedream",
+        "clien",
+        "dcinside"
+      ],
+      "delta": 3,
+      "streak": 6,
+      "spark": [
+        100,
+        55,
+        100,
+        100,
+        100,
+        0,
+        90,
+        49,
+        65,
+        100,
+        70,
+        100
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 2,
+      "keyword": "제주도",
+      "category": "시사",
+      "score": 79,
+      "mentions": 5,
+      "sources": [
+        "bobaedream",
+        "clien",
+        "inven"
+      ],
+      "delta": 12,
+      "streak": 3,
+      "spark": [
+        24,
+        31,
+        79
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 3,
       "keyword": "AI",
       "category": "테크",
-      "score": 100,
+      "score": 67,
       "mentions": 4,
       "sources": [
         "bobaedream",
         "clien",
-        "dcinside",
-        "ruliweb"
+        "dogdrip"
       ],
-      "delta": 1,
-      "streak": 6,
+      "delta": 0,
+      "streak": 7,
       "spark": [
-        82,
         61,
         27,
         35,
@@ -78,14 +127,15 @@
         100,
         66,
         59,
-        100
+        100,
+        67
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "ai 수익화 차단해버리는 흐름으로 가고잇네",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484275",
-          "source": "dcinside"
+          "title": "교육부, 대학생 유료 AI 구독료 지원...3월부터 시행",
+          "url": "https://www.clien.net/service/board/park/19303382",
+          "source": "clien"
         },
         {
           "title": "AI 클로드한테 일시켰더니 벌어진 일 ㄷㄷㄷ",
@@ -93,28 +143,29 @@
           "source": "bobaedream"
         },
         {
-          "title": "AI 위험에 대해 알리는 뉴스가 점점 많아지기 시작했네요",
-          "url": "https://www.clien.net/service/board/park/19303350",
-          "source": "clien"
+          "title": "AI로 한글패치 만들어서 뿌렸더니 욕먹은 이유",
+          "url": "https://www.dogdrip.net/738367268",
+          "source": "dogdrip"
         }
       ]
     },
     {
-      "rank": 2,
+      "rank": 4,
       "keyword": "김장훈",
       "category": "연예",
-      "score": 81,
+      "score": 63,
       "mentions": 3,
       "sources": [
         "bobaedream",
         "dcinside",
         "dogdrip"
       ],
-      "delta": -1,
-      "streak": 2,
+      "delta": 0,
+      "streak": 3,
       "spark": [
         72,
-        81
+        81,
+        63
       ],
       "sensitive": false,
       "samples": [
@@ -131,62 +182,29 @@
       ]
     },
     {
-      "rank": 3,
-      "keyword": "정청래",
+      "rank": 5,
+      "keyword": "흑인",
       "category": "시사",
-      "score": 75,
-      "mentions": 5,
+      "score": 59,
+      "mentions": 6,
       "sources": [
         "bobaedream",
-        "clien"
+        "dogdrip"
       ],
-      "delta": 8,
-      "streak": 6,
+      "delta": 5,
+      "streak": 2,
       "spark": [
-        54,
-        100,
-        83,
-        100,
-        31,
-        75
+        37,
+        59
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 4,
-      "keyword": "한준호",
-      "category": "시사",
-      "score": 70,
-      "mentions": 5,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": -3,
-      "streak": 5,
-      "spark": [
-        100,
-        100,
-        55,
-        100,
-        100,
-        100,
-        0,
-        90,
-        49,
-        65,
-        100,
-        70
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 5,
-      "keyword": "자영업자",
+      "rank": 6,
+      "keyword": "스키장",
       "category": "기타",
-      "score": 66,
+      "score": 54,
       "mentions": 3,
       "sources": [
         "bobaedream",
@@ -196,7 +214,27 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        66
+        54
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 7,
+      "keyword": "자영업자",
+      "category": "기타",
+      "score": 52,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 0,
+      "streak": 2,
+      "spark": [
+        66,
+        52
       ],
       "sensitive": false,
       "samples": [
@@ -218,63 +256,17 @@
       ]
     },
     {
-      "rank": 6,
-      "keyword": "AGF",
-      "category": "게임",
-      "score": 64,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "inven",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        46,
-        35,
-        100,
-        0,
-        24,
-        0,
-        0,
-        31,
-        0,
-        22,
-        0,
-        64
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "트릭컬) AGF가 끝나서 결국 퇴근한 스피키.MP4",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77647286",
-          "source": "ruliweb"
-        },
-        {
-          "title": "AGF 왔는데 도로롱 지쳤어 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4360295",
-          "source": "inven"
-        },
-        {
-          "title": "2026 AGF",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052781",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "keyword": "블루아카이브",
       "category": "게임",
-      "score": 43,
-      "mentions": 5,
+      "score": 50,
+      "mentions": 13,
       "sources": [
         "inven",
         "ruliweb"
       ],
-      "delta": -2,
-      "streak": 4,
+      "delta": 1,
+      "streak": 5,
       "spark": [
         29,
         17,
@@ -286,297 +278,195 @@
         51,
         54,
         57,
-        43
+        43,
+        50
       ],
       "sensitive": false,
       "samples": [
+        {
+          "title": "[블루아카] 바니걸 히죽히죽 교수",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77648456",
+          "source": "ruliweb"
+        },
         {
           "title": "블아 이벤 이분꺼 보고 해라",
           "url": "https://www.inven.co.kr/board/maple/5974/7493224",
           "source": "inven"
         },
         {
-          "title": "블루아카)ai) 해비캘리버 복각이라고",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77647323",
+          "title": "블루아카) 아야메보다 나은게 없는 자신을 골라줘서 우는 나구사",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77648571",
           "source": "ruliweb"
-        },
-        {
-          "title": "블루아카] 네코호] 키쿄 VS 자애의 괴도 2",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77646914",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "구자욱",
-      "category": "야구",
-      "score": 41,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        41
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이제는 구자욱 죄수 취급하는 삼성라이온즈 팬들.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484304",
-          "source": "dcinside"
-        },
-        {
-          "title": "이제는 구자욱 범죄자 취급하는 삼성팬들",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052848",
-          "source": "bobaedream"
         }
       ]
     },
     {
       "rank": 9,
-      "keyword": "아시아인",
-      "category": "시사",
-      "score": 39,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": -3,
-      "streak": 2,
-      "spark": [
-        50,
-        39
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "흑인",
+      "keyword": "이재명",
       "category": "시사",
       "score": 37,
-      "mentions": 5,
+      "mentions": 4,
       "sources": [
-        "dogdrip"
+        "bobaedream",
+        "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 12,
+      "streak": 7,
       "spark": [
+        57,
+        0,
+        0,
+        0,
+        0,
+        63,
+        57,
+        60,
+        80,
+        22,
+        19,
         37
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 11,
-      "keyword": "조국당",
-      "category": "시사",
-      "score": 33,
+      "rank": 10,
+      "keyword": "아파트",
+      "category": "돈",
+      "score": 32,
       "mentions": 2,
       "sources": [
-        "bobaedream",
+        "clien",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        39,
+        0,
+        0,
+        88,
+        0,
+        0,
+        32
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "아파트 차량댓수에 따라 유료화가 왔군요",
+          "url": "https://www.clien.net/service/board/park/19303399",
+          "source": "clien"
+        },
+        {
+          "title": "아파트와 43억원을 환생한 자신에게 물려주고싶었던 중국부자",
+          "url": "https://www.dogdrip.net/738313747",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 22,
+      "mentions": 2,
+      "sources": [
         "clien"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        33
+        38,
+        61,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 12,
-      "keyword": "김혜윤",
-      "category": "연예",
-      "score": 32,
-      "mentions": 3,
+      "keyword": "AGF",
+      "category": "게임",
+      "score": 22,
+      "mentions": 2,
       "sources": [
-        "clien",
-        "dcinside"
+        "inven",
+        "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -2,
+      "streak": 2,
       "spark": [
-        32
+        35,
+        100,
+        0,
+        24,
+        0,
+        0,
+        31,
+        0,
+        22,
+        0,
+        64,
+        22
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "굳파트너보는데 김혜윤보다 장나라",
-          "url": "https://www.clien.net/service/board/park/19303374",
-          "source": "clien"
+          "title": "AGF) 약간의 일반 코스어 사진과 후기",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77648510",
+          "source": "ruliweb"
         },
         {
-          "title": "김혜윤 괜찮은데 왜",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484412",
-          "source": "dcinside"
-        },
-        {
-          "title": "오늘자 김유정 혜리 김혜윤",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484402",
-          "source": "dcinside"
+          "title": "AGF 왔는데 도로롱 지쳤어 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4360295",
+          "source": "inven"
         }
       ]
     },
     {
       "rank": 13,
-      "keyword": "합당",
+      "keyword": "정청래",
       "category": "시사",
-      "score": 31,
-      "mentions": 2,
+      "score": 17,
+      "mentions": 6,
       "sources": [
-        "bobaedream",
-        "clien"
+        "bobaedream"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -10,
+      "streak": 7,
       "spark": [
-        31
+        54,
+        100,
+        83,
+        100,
+        31,
+        75,
+        17
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 14,
-      "keyword": "제주도",
-      "category": "게임",
-      "score": 31,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "inven"
-      ],
-      "delta": 1,
-      "streak": 2,
-      "spark": [
-        24,
-        31
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 15,
-      "keyword": "뉴욕",
-      "category": "시사",
-      "score": 30,
-      "mentions": 3,
-      "sources": [
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        25,
-        0,
-        0,
-        30
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 16,
-      "keyword": "버튜버",
-      "category": "연예",
-      "score": 25,
-      "mentions": 7,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        30,
-        0,
-        0,
-        31,
-        0,
-        0,
-        0,
-        25
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "버튜버) 올해 그렸던 도키 찌찌들",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77647392",
-          "source": "ruliweb"
-        },
-        {
-          "title": "버튜버)시청자를 제물로 바치는 우이",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77647259",
-          "source": "ruliweb"
-        },
-        {
-          "title": "버튜버)스우의 홀로행복연구소 의상 키 비주얼",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77647272",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "keyword": "트릭컬",
-      "category": "게임",
-      "score": 23,
-      "mentions": 5,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        13,
-        0,
-        14,
-        0,
-        0,
-        0,
-        22,
-        0,
-        0,
-        23
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "트릭컬) 도대체 이건 어떻게 만들 생각을 한거야",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77647271",
-          "source": "ruliweb"
-        },
-        {
-          "title": "트릭컬) AGF가 끝나서 결국 퇴근한 스피키.MP4",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77647286",
-          "source": "ruliweb"
-        },
-        {
-          "title": "트릭컬) 무시무시한 진화 과정.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77638300",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 18,
       "keyword": "아란",
       "category": "게임",
-      "score": 22,
+      "score": 17,
       "mentions": 4,
       "sources": [
         "inven"
       ],
-      "delta": -4,
-      "streak": 2,
+      "delta": 3,
+      "streak": 3,
       "spark": [
         27,
-        22
+        22,
+        17
       ],
       "sensitive": false,
       "samples": [
@@ -598,59 +488,30 @@
       ]
     },
     {
-      "rank": 19,
-      "keyword": "리센느",
-      "category": "게임",
-      "score": 21,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        11,
-        18,
-        39,
-        25,
-        0,
-        0,
-        0,
-        33,
-        0,
-        0,
-        0,
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "고윤정+리센느, 진짜 즐겁게 만나넼ㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484300",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 20,
+      "rank": 15,
       "keyword": "기데온",
       "category": "게임",
-      "score": 19,
-      "mentions": 3,
+      "score": 17,
+      "mentions": 4,
       "sources": [
         "inven"
       ],
-      "delta": -5,
-      "streak": 4,
+      "delta": 4,
+      "streak": 5,
       "spark": [
         21,
         32,
         27,
-        19
+        19,
+        17
       ],
       "sensitive": false,
       "samples": [
+        {
+          "title": "안녕하세요 기데온 제작자입니다.",
+          "url": "https://www.inven.co.kr/board/maple/5974/7493703",
+          "source": "inven"
+        },
         {
           "title": "기데온이 인기 많은 이유는 ㅈㄴ 단순함",
           "url": "https://www.inven.co.kr/board/maple/5974/7493878",
@@ -664,44 +525,75 @@
       ]
     },
     {
-      "rank": 21,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 19,
+      "rank": 16,
+      "keyword": "리센느",
+      "category": "게임",
+      "score": 16,
       "mentions": 2,
       "sources": [
-        "bobaedream"
+        "dcinside",
+        "inven"
       ],
-      "delta": -5,
-      "streak": 6,
+      "delta": 2,
+      "streak": 2,
       "spark": [
+        18,
         39,
-        57,
+        25,
         0,
         0,
         0,
+        33,
         0,
-        63,
-        57,
-        60,
-        80,
-        22,
-        19
+        0,
+        0,
+        21,
+        16
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "고윤정+리센느, 진짜 즐겁게 만나넼ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484300",
+          "source": "dcinside"
+        }
+      ]
     },
     {
-      "rank": 22,
+      "rank": 17,
+      "keyword": "구자욱",
+      "category": "야구",
+      "score": 15,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -4,
+      "streak": 2,
+      "spark": [
+        41,
+        15
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "이제는 구자욱 죄수 취급하는 삼성라이온즈 팬들.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484304",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 18,
       "keyword": "원태인",
       "category": "야구",
-      "score": 17,
+      "score": 13,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": -9,
-      "streak": 9,
+      "delta": 2,
+      "streak": 10,
       "spark": [
         56,
         23,
@@ -711,7 +603,8 @@
         25,
         32,
         49,
-        17
+        17,
+        13
       ],
       "sensitive": false,
       "samples": [
@@ -728,79 +621,105 @@
       ]
     },
     {
-      "rank": 23,
-      "keyword": "MCU",
-      "category": "연예",
-      "score": 17,
-      "mentions": 2,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        17
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "MCU) 혈청 부작용 가진 슈퍼 솔져가 덜 보이는 이유",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77647369",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU)취향이 한결 같은 캐릭터",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77647390",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 24,
+      "rank": 19,
       "keyword": "김민석",
       "category": "시사",
-      "score": 15,
+      "score": 11,
       "mentions": 2,
       "sources": [
         "bobaedream"
       ],
-      "delta": -19,
-      "streak": 2,
+      "delta": 5,
+      "streak": 3,
       "spark": [
         29,
         0,
         0,
         52,
-        15
+        15,
+        11
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 25,
-      "keyword": "중국",
+      "rank": 20,
+      "keyword": "신천지",
       "category": "시사",
-      "score": 6,
-      "mentions": 2,
+      "score": 11,
+      "mentions": 3,
       "sources": [
-        "dogdrip"
+        "bobaedream"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        11,
+        25,
+        20,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        6
+        11
       ],
       "sensitive": true,
       "samples": []
+    },
+    {
+      "rank": 21,
+      "keyword": "MCU",
+      "category": "연예",
+      "score": 10,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": 2,
+      "streak": 2,
+      "spark": [
+        17,
+        10
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "MCU) 14년만에 재성사된 대결구도",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77648601",
+          "source": "ruliweb"
+        },
+        {
+          "title": "MCU) 이번 둠스데이 흥행이 얼마나 간절하면..!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77648126",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "keyword": "유재석",
+      "category": "연예",
+      "score": 7,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        7
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "유재석 : 아니... 서울에서는 운동회 하는데 민원넣고 진짜...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484500",
+          "source": "dcinside"
+        },
+        {
+          "title": "유재석 방송하면서 연예인한테 이렇게 혼나는 거 처음 봄.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484519",
+          "source": "dcinside"
+        }
+      ]
     }
   ],
   "fmkoreaSearch": null
