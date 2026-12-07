@@ -1,167 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-03T11:31:56.641Z",
-      "keywords": [
-        {
-          "keyword": "이경규TV",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 2,
-          "score": 99,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 3,
-          "score": 92,
-          "sensitive": false
-        },
-        {
-          "keyword": "주식",
-          "rank": 4,
-          "score": 79,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 5,
-          "score": 72,
-          "sensitive": false
-        },
-        {
-          "keyword": "성추행",
-          "rank": 6,
-          "score": 70,
-          "sensitive": true
-        },
-        {
-          "keyword": "LG",
-          "rank": 7,
-          "score": 65,
-          "sensitive": false
-        },
-        {
-          "keyword": "대구",
-          "rank": 8,
-          "score": 61,
-          "sensitive": false
-        },
-        {
-          "keyword": "자율주행",
-          "rank": 9,
-          "score": 58,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 10,
-          "score": 53,
-          "sensitive": true
-        },
-        {
-          "keyword": "기업",
-          "rank": 11,
-          "score": 53,
-          "sensitive": false
-        },
-        {
-          "keyword": "법원",
-          "rank": 12,
-          "score": 52,
-          "sensitive": true
-        },
-        {
-          "keyword": "카리나",
-          "rank": 13,
-          "score": 51,
-          "sensitive": false
-        },
-        {
-          "keyword": "커뮤니티",
-          "rank": 14,
-          "score": 49,
-          "sensitive": false
-        },
-        {
-          "keyword": "도서관",
-          "rank": 15,
-          "score": 49,
-          "sensitive": false
-        },
-        {
-          "keyword": "군대",
-          "rank": 16,
-          "score": 49,
-          "sensitive": true
-        },
-        {
-          "keyword": "신천지",
-          "rank": 17,
-          "score": 48,
-          "sensitive": true
-        },
-        {
-          "keyword": "집값",
-          "rank": 18,
-          "score": 47,
-          "sensitive": false
-        },
-        {
-          "keyword": "LG전자",
-          "rank": 19,
-          "score": 47,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 20,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "구자욱",
-          "rank": 21,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "아동학대",
-          "rank": 22,
-          "score": 33,
-          "sensitive": true
-        },
-        {
-          "keyword": "유시민",
-          "rank": 23,
-          "score": 31,
-          "sensitive": true
-        },
-        {
-          "keyword": "림버스",
-          "rank": 24,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 25,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 26,
-          "score": 22,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-03T13:31:54.297Z",
       "keywords": [
         {
@@ -6417,6 +6256,125 @@
           "rank": 14,
           "score": 8,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-07T19:34:39.556Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 2,
+          "score": 88,
+          "sensitive": true
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 3,
+          "score": 52,
+          "sensitive": true
+        },
+        {
+          "keyword": "토르",
+          "rank": 4,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "조선족",
+          "rank": 5,
+          "score": 26,
+          "sensitive": true
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 6,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 7,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "정청래",
+          "rank": 8,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "AGF",
+          "rank": 9,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 10,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "다나",
+          "rank": 11,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "흉성",
+          "rank": 12,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "챗GPT",
+          "rank": 13,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "중국",
+          "rank": 14,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "구자욱",
+          "rank": 15,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 16,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "코스피",
+          "rank": 17,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "인스타",
+          "rank": 18,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 19,
+          "score": 8,
+          "sensitive": true
         }
       ]
     }
