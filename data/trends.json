@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:32:15.339Z",
+  "generatedAt": "2026-12-07T03:32:13.109Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 18,
+      "posts": 16,
       "ok": true
     }
   ],
@@ -57,20 +57,21 @@
       "keyword": "한준호",
       "category": "시사",
       "score": 100,
-      "mentions": 8,
+      "mentions": 6,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
       "delta": 0,
-      "streak": 11,
+      "streak": 12,
       "spark": [
         90,
         49,
         65,
         100,
         70,
+        100,
         100,
         100,
         100,
@@ -83,122 +84,18 @@
     },
     {
       "rank": 2,
-      "keyword": "자동차",
-      "category": "자동차",
-      "score": 29,
-      "mentions": 2,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 49,
+      "mentions": 3,
       "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        29
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "자동차가 수동차였던 시절",
-          "url": "https://www.clien.net/service/board/park/19303526",
-          "source": "clien"
-        },
-        {
-          "title": "샘 알트만이 탄다는.. 자동차 ..jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484525",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "김장훈",
-      "category": "연예",
-      "score": 29,
-      "mentions": 2,
-      "sources": [
+        "bobaedream",
         "dcinside",
         "dogdrip"
       ],
       "delta": 2,
-      "streak": 8,
+      "streak": 13,
       "spark": [
-        72,
-        81,
-        63,
-        26,
-        26,
-        27,
-        27,
-        29
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "김장훈 근황.jpg",
-          "url": "https://www.dogdrip.net/738347538",
-          "source": "dogdrip"
-        },
-        {
-          "title": "싱글벙글 가수 김장훈 근황",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484463",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "keyword": "지지율",
-      "category": "시사",
-      "score": 27,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        27
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 5,
-      "keyword": "무슬림",
-      "category": "시사",
-      "score": 25,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": 8,
-      "streak": 2,
-      "spark": [
-        20,
-        0,
-        0,
-        21,
-        25
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 6,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 25,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -1,
-      "streak": 12,
-      "spark": [
-        72,
         75,
         100,
         66,
@@ -209,7 +106,8 @@
         43,
         97,
         44,
-        25
+        25,
+        49
       ],
       "sensitive": false,
       "samples": [
@@ -222,23 +120,152 @@
           "title": "AI가 닷컴버블 보다 더 말이 안됨 ㅋㅋㅋ",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484563",
           "source": "dcinside"
+        },
+        {
+          "title": "2027년 R&D 예산 역대급 규모, AI에 4조",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052971",
+          "source": "bobaedream"
         }
       ]
     },
     {
-      "rank": 7,
-      "keyword": "CNN",
+      "rank": 3,
+      "keyword": "서울대",
       "category": "시사",
-      "score": 25,
+      "score": 42,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        42
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "“서울대가 날조한 위안부 영상”이라는 일본 누리꾼들...미군 원본 기록 확인해보니",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052969",
+          "source": "bobaedream"
+        },
+        {
+          "title": "이게 서울대가 원하는 인재상임...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484518",
+          "source": "dcinside"
+        },
+        {
+          "title": "서울대 동아리에서 필즈상 수상자를 찾아가서 인터뷰",
+          "url": "https://www.dogdrip.net/738405243",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "keyword": "미군",
+      "category": "시사",
+      "score": 30,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dogdrip"
       ],
-      "delta": 5,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        22,
+        30
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "미군 야간투시경 기술 레전드",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052889",
+          "source": "bobaedream"
+        },
+        {
+          "title": "미군 야간투시경 기술 레전드.jpg",
+          "url": "https://www.dogdrip.net/738392936",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "김장훈",
+      "category": "시사",
+      "score": 27,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": -2,
+      "streak": 9,
+      "spark": [
+        72,
+        81,
+        63,
+        26,
+        26,
+        27,
+        27,
+        29,
+        27
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 6,
+      "keyword": "무슬림",
+      "category": "시사",
+      "score": 26,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": -1,
+      "streak": 3,
+      "spark": [
+        20,
+        0,
+        0,
+        21,
+        25,
+        26
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 7,
+      "keyword": "미국",
+      "category": "시사",
+      "score": 25,
+      "mentions": 6,
+      "sources": [
+        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 4,
+      "streak": 6,
+      "spark": [
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        13,
+        14,
+        16,
+        18,
         25
       ],
       "sensitive": true,
@@ -246,62 +273,16 @@
     },
     {
       "rank": 8,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 24,
-      "mentions": 5,
-      "sources": [
-        "bobaedream",
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 3,
-      "streak": 5,
-      "spark": [
-        15,
-        95,
-        35,
-        23,
-        0,
-        0,
-        0,
-        11,
-        12,
-        27,
-        23,
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "나라빚 삭제하려는 일본 근황",
-          "url": "https://www.dogdrip.net/738390336",
-          "source": "dogdrip"
-        },
-        {
-          "title": "충격적인 쪽국 스시집",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052846",
-          "source": "bobaedream"
-        },
-        {
-          "title": "싱글벙글 한국 아파트 단지에 흥분한 일본 덕후.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484554",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "keyword": "AGF",
       "category": "게임",
-      "score": 22,
+      "score": 24,
       "mentions": 2,
       "sources": [
         "dogdrip",
         "inven"
       ],
-      "delta": 5,
-      "streak": 7,
+      "delta": 1,
+      "streak": 8,
       "spark": [
         31,
         0,
@@ -313,7 +294,8 @@
         22,
         18,
         18,
-        22
+        22,
+        24
       ],
       "sensitive": false,
       "samples": [
@@ -330,141 +312,107 @@
       ]
     },
     {
-      "rank": 10,
-      "keyword": "아시아인",
-      "category": "시사",
+      "rank": 9,
+      "keyword": "인스타",
+      "category": "테크",
       "score": 20,
-      "mentions": 3,
+      "mentions": 2,
       "sources": [
-        "dogdrip"
+        "bobaedream",
+        "dcinside"
       ],
-      "delta": 5,
-      "streak": 5,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        50,
-        39,
-        0,
-        37,
-        26,
-        44,
-        17,
         20
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 11,
-      "keyword": "미국",
-      "category": "시사",
-      "score": 18,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 5,
-      "streak": 5,
-      "spark": [
-        19,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
-        13,
-        14,
-        16,
-        18
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
-      "keyword": "기데온",
+      "rank": 10,
+      "keyword": "아란",
       "category": "게임",
       "score": 14,
-      "mentions": 4,
+      "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": 5,
-      "streak": 10,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        21,
-        32,
         27,
-        19,
+        22,
         17,
+        14,
         13,
-        14,
-        12,
-        14,
+        13,
+        13,
+        0,
         14
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "기데온이 인기 많은 이유는 ㅈㄴ 단순함",
-          "url": "https://www.inven.co.kr/board/maple/5974/7493878",
+          "title": "아란 단점얘기한다는게 평딜열심히 쳐야됨 ㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/maple/5974/7494818",
           "source": "inven"
         },
         {
-          "title": "안녕하세요 기데온 제작자입니다.",
-          "url": "https://www.inven.co.kr/board/maple/5974/7493703",
+          "title": "10추 연계 꺼드럭 드립치는 아란 유챔 명단",
+          "url": "https://www.inven.co.kr/board/maple/5974/7494404",
           "source": "inven"
         },
         {
-          "title": "기데온 민심 돌리는방법",
-          "url": "https://www.inven.co.kr/board/maple/5974/7493682",
+          "title": "아란 극딜 3초 인식은 언제 바뀌냐",
+          "url": "https://www.inven.co.kr/board/maple/5974/7494130",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 13,
-      "keyword": "정청래",
-      "category": "시사",
-      "score": 13,
-      "mentions": 3,
+      "rank": 11,
+      "keyword": "연예인",
+      "category": "연예",
+      "score": 14,
+      "mentions": 2,
       "sources": [
-        "bobaedream"
+        "dcinside",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        54,
-        100,
-        83,
-        100,
-        31,
-        75,
-        17,
-        13,
-        14,
-        9,
-        0,
-        13
+        14
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "연예인 열애설 대응 레전드.jpg",
+          "url": "https://www.dogdrip.net/738392606",
+          "source": "dogdrip"
+        },
+        {
+          "title": "유재석 방송하면서 연예인한테 이렇게 혼나는 거 처음 봄.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484519",
+          "source": "dcinside"
+        }
+      ]
     },
     {
-      "rank": 14,
+      "rank": 12,
       "keyword": "캐선창",
       "category": "게임",
-      "score": 11,
+      "score": 13,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
-        11
+        11,
+        13
       ],
       "sensitive": false,
       "samples": [
@@ -486,16 +434,89 @@
       ]
     },
     {
+      "rank": 13,
+      "keyword": "기사클체",
+      "category": "게임",
+      "score": 12,
+      "mentions": 3,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "안녕하세요 광전사 → 기사 클체 했습니다",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/774419",
+          "source": "inven"
+        },
+        {
+          "title": "기사클체후 대실망이다",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/774410",
+          "source": "inven"
+        },
+        {
+          "title": "기사 클체 후기 개죡망",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/774382",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 11,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": -5,
+      "streak": 6,
+      "spark": [
+        95,
+        35,
+        23,
+        0,
+        0,
+        0,
+        11,
+        12,
+        27,
+        23,
+        24,
+        11
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "나라빚 삭제하려는 일본 근황",
+          "url": "https://www.dogdrip.net/738390336",
+          "source": "dogdrip"
+        },
+        {
+          "title": "나라빚 삭제하려는 일본 근황",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1052891",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
       "rank": 15,
       "keyword": "신천지",
       "category": "시사",
-      "score": 10,
+      "score": 11,
       "mentions": 2,
       "sources": [
         "bobaedream"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
         25,
         20,
@@ -507,13 +528,109 @@
         0,
         0,
         0,
-        10
+        10,
+        11
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 16,
+      "keyword": "정청래",
+      "category": "시사",
+      "score": 10,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": -3,
+      "streak": 2,
+      "spark": [
+        100,
+        83,
+        100,
+        31,
+        75,
+        17,
+        13,
+        14,
+        9,
+        0,
+        13,
+        10
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 17,
+      "keyword": "머스크",
+      "category": "테크",
+      "score": 10,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        10
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "일론 머스크 曰 : 빌 게이츠는 쓰레기 같은 놈",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484426",
+          "source": "dcinside"
+        },
+        {
+          "title": "일론머스크 poe2가 세계최고의 게임이다",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484591",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "keyword": "메이플스토리",
+      "category": "게임",
+      "score": 9,
+      "mentions": 2,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        22,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "메이플고사 듣기 및 국어영역 시험지",
+          "url": "https://www.inven.co.kr/board/maple/5974/7495497",
+          "source": "inven"
+        },
+        {
+          "title": "메이플 가장 이해안되는거 top1",
+          "url": "https://www.inven.co.kr/board/maple/5974/7495668",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 19,
       "keyword": "블루아카이브",
       "category": "게임",
       "score": 9,
@@ -521,11 +638,9 @@
       "sources": [
         "inven"
       ],
-      "delta": -5,
-      "streak": 10,
+      "delta": -4,
+      "streak": 11,
       "spark": [
-        27,
-        0,
         51,
         54,
         57,
@@ -535,6 +650,7 @@
         30,
         14,
         31,
+        9,
         9
       ],
       "sensitive": false,
@@ -552,7 +668,7 @@
       ]
     },
     {
-      "rank": 17,
+      "rank": 20,
       "keyword": "유재석",
       "category": "연예",
       "score": 7,
@@ -560,11 +676,12 @@
       "sources": [
         "dcinside"
       ],
-      "delta": 8,
-      "streak": 6,
+      "delta": -4,
+      "streak": 7,
       "spark": [
         7,
         6,
+        7,
         7,
         7,
         7,
@@ -583,64 +700,6 @@
           "source": "dcinside"
         }
       ]
-    },
-    {
-      "rank": 18,
-      "keyword": "aaa",
-      "category": "연예",
-      "score": 7,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        6,
-        0,
-        0,
-        7
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "임영웅 AAA 남자솔로가수 인기상 수상 2관왕 ㅊㅋㅊㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484514",
-          "source": "dcinside"
-        },
-        {
-          "title": "연말있지 aaa무대 100만 돌파",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484548",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 19,
-      "keyword": "일본인",
-      "category": "시사",
-      "score": 5,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        11,
-        19,
-        15,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5
-      ],
-      "sensitive": true,
-      "samples": []
     }
   ],
   "fmkoreaSearch": null

@@ -1,89 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-02T05:20:42.888Z",
-      "keywords": [
-        {
-          "keyword": "워렌버핏",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 2,
-          "score": 53,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 3,
-          "score": 51,
-          "sensitive": true
-        },
-        {
-          "keyword": "유시민",
-          "rank": 4,
-          "score": 49,
-          "sensitive": true
-        },
-        {
-          "keyword": "림버스",
-          "rank": 5,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 6,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 7,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "넥슨",
-          "rank": 8,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "정치",
-          "rank": 9,
-          "score": 13,
-          "sensitive": true
-        },
-        {
-          "keyword": "카리나",
-          "rank": 10,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "반명808",
-          "rank": 11,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "장원영",
-          "rank": 12,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 13,
-          "score": 3,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-02T07:31:49.135Z",
       "keywords": [
         {
@@ -6777,6 +6694,131 @@
           "rank": 19,
           "score": 5,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-07T03:32:13.109Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 49,
+          "sensitive": false
+        },
+        {
+          "keyword": "서울대",
+          "rank": 3,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "미군",
+          "rank": 4,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "김장훈",
+          "rank": 5,
+          "score": 27,
+          "sensitive": true
+        },
+        {
+          "keyword": "무슬림",
+          "rank": 6,
+          "score": 26,
+          "sensitive": true
+        },
+        {
+          "keyword": "미국",
+          "rank": 7,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "AGF",
+          "rank": 8,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "인스타",
+          "rank": 9,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "아란",
+          "rank": 10,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "연예인",
+          "rank": 11,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "캐선창",
+          "rank": 12,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "기사클체",
+          "rank": 13,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 14,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "신천지",
+          "rank": 15,
+          "score": 11,
+          "sensitive": true
+        },
+        {
+          "keyword": "정청래",
+          "rank": 16,
+          "score": 10,
+          "sensitive": true
+        },
+        {
+          "keyword": "머스크",
+          "rank": 17,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 18,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 19,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "유재석",
+          "rank": 20,
+          "score": 7,
+          "sensitive": false
         }
       ]
     }
