@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:32:09.580Z",
+  "generatedAt": "2026-12-07T13:32:21.849Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,100 +47,53 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 21,
+      "posts": 20,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "category": "테크",
+      "keyword": "한준호",
+      "category": "시사",
       "score": 100,
-      "mentions": 6,
+      "mentions": 8,
       "sources": [
         "bobaedream",
-        "clien",
-        "dcinside"
+        "clien"
       ],
       "delta": 1,
       "streak": 17,
       "spark": [
         100,
-        67,
-        67,
-        43,
-        97,
-        44,
-        25,
-        49,
         100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        97,
+        97,
         52,
-        47,
+        87,
         100
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "가수라는 직업도 AI가 대체하는군요.",
-          "url": "https://www.clien.net/service/board/park/19303845",
-          "source": "clien"
-        },
-        {
-          "title": "요즘 AI 장난아니네요 ㄷㄷㄷ",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053029",
-          "source": "bobaedream"
-        },
-        {
-          "title": "AI가 닷컴버블 보다 더 말이 안됨 ㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484563",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "keyword": "한준호",
-      "category": "시사",
-      "score": 87,
-      "mentions": 6,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 1,
-      "streak": 16,
-      "spark": [
-        70,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        97,
-        97,
-        52,
-        87
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 3,
+      "rank": 2,
       "keyword": "정청래",
       "category": "시사",
-      "score": 53,
+      "score": 58,
       "mentions": 3,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 1,
+      "streak": 2,
       "spark": [
-        75,
         17,
         13,
         14,
@@ -151,47 +104,18 @@
         0,
         0,
         0,
-        53
+        53,
+        58
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 4,
-      "keyword": "대한민국",
+      "rank": 3,
+      "keyword": "노무현",
       "category": "시사",
-      "score": 39,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 7,
-      "streak": 2,
-      "spark": [
-        32,
-        39
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "현재 대한민국 근황.jpg",
-          "url": "https://www.dogdrip.net/738432816",
-          "source": "dogdrip"
-        },
-        {
-          "title": "요즘 대한민국 근황",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484588",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "대통령",
-      "category": "시사",
-      "score": 39,
-      "mentions": 2,
+      "score": 57,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien"
@@ -199,90 +123,150 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        39
+        57
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 6,
-      "keyword": "김세의",
+      "rank": 4,
+      "keyword": "청와대",
       "category": "시사",
-      "score": 35,
-      "mentions": 2,
+      "score": 43,
+      "mentions": 3,
       "sources": [
         "bobaedream",
-        "dogdrip"
+        "clien"
       ],
-      "delta": -5,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        100,
-        35
+        43
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 7,
-      "keyword": "GTA6",
-      "category": "게임",
-      "score": 31,
+      "rank": 5,
+      "keyword": "한복",
+      "category": "테크",
+      "score": 43,
       "mentions": 3,
       "sources": [
         "dcinside",
-        "inven"
+        "dogdrip"
       ],
-      "delta": 2,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        20,
+        44,
+        40,
         0,
         0,
-        0,
-        0,
-        0,
-        36,
-        31
+        43
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "GTA6 개발자들 반응",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484552",
+          "title": "한복은 어디나라 거야?",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484570",
           "source": "dcinside"
         },
         {
-          "title": "싱글벙글 GTA6가 극찬 받은 이유",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484666",
+          "title": "중국산 ai 5개 한테 한복 물어봄",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484601",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 8,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 23,
-      "mentions": 6,
+      "rank": 6,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 38,
+      "mentions": 3,
       "sources": [
-        "bobaedream"
+        "bobaedream",
+        "dcinside"
       ],
-      "delta": 6,
-      "streak": 4,
+      "delta": -1,
+      "streak": 18,
       "spark": [
-        19,
-        37,
-        33,
-        37,
-        45,
-        0,
-        0,
-        0,
-        54,
-        100,
+        67,
+        67,
+        43,
+        97,
+        44,
         25,
-        23
+        49,
+        100,
+        52,
+        47,
+        100,
+        38
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "요즘 AI 장난아니네요 ㄷㄷㄷ",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053029",
+          "source": "bobaedream"
+        },
+        {
+          "title": "아도도 ai에 대해 한 마디 했네",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484661",
+          "source": "dcinside"
+        },
+        {
+          "title": "아모데이 \"중국 참여시 전 세계 ai개발 일시중단 검토해야\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484706",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "이삭토스트",
+      "category": "돈",
+      "score": 37,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        37
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "이삭토스트 영상 보셨나요?",
+          "url": "https://www.clien.net/service/board/park/19303903",
+          "source": "clien"
+        },
+        {
+          "title": "500만원 받은 이삭토스트 알바 근황",
+          "url": "https://www.dogdrip.net/738516209",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "우크라이나",
+      "category": "시사",
+      "score": 24,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        24
       ],
       "sensitive": true,
       "samples": []
@@ -291,18 +275,19 @@
       "rank": 9,
       "keyword": "흉성",
       "category": "게임",
-      "score": 21,
+      "score": 22,
       "mentions": 4,
       "sources": [
         "inven"
       ],
-      "delta": 4,
-      "streak": 4,
+      "delta": 0,
+      "streak": 5,
       "spark": [
         24,
         25,
         26,
-        21
+        21,
+        22
       ],
       "sensitive": false,
       "samples": [
@@ -315,20 +300,82 @@
     },
     {
       "rank": 10,
+      "keyword": "토르",
+      "category": "연예",
+      "score": 21,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        21
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "해외에서 반응 미쳤다는 토르 근황..jpg",
+          "url": "https://www.dogdrip.net/738493330",
+          "source": "dogdrip"
+        },
+        {
+          "title": "kbs 아나운서 금발 토르 크리스 햄스워스",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484734",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 21,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "inven"
+      ],
+      "delta": -3,
+      "streak": 3,
+      "spark": [
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        31,
+        21
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "싱글벙글 GTA6가 극찬 받은 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484666",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 12,
       "keyword": "로스트아크",
       "category": "게임",
-      "score": 16,
-      "mentions": 3,
+      "score": 20,
+      "mentions": 4,
       "sources": [
         "inven"
       ],
-      "delta": 6,
-      "streak": 4,
+      "delta": -2,
+      "streak": 5,
       "spark": [
         18,
         21,
         18,
-        16
+        16,
+        20
       ],
       "sensitive": false,
       "samples": [
@@ -350,18 +397,19 @@
       ]
     },
     {
-      "rank": 11,
+      "rank": 13,
       "keyword": "비트코인",
       "category": "돈",
-      "score": 13,
+      "score": 15,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -2,
+      "streak": 2,
       "spark": [
-        13
+        13,
+        15
       ],
       "sensitive": false,
       "samples": [
@@ -378,7 +426,73 @@
       ]
     },
     {
-      "rank": 12,
+      "rank": 14,
+      "keyword": "기사 클체",
+      "category": "게임",
+      "score": 14,
+      "mentions": 3,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        14
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "기사클체후 대실망이다",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/774410",
+          "source": "inven"
+        },
+        {
+          "title": "리세캐릭 기사클체했는데",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/774412",
+          "source": "inven"
+        },
+        {
+          "title": "기사 클체 후기 개죡망",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/774382",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "서울대",
+      "category": "시사",
+      "score": 12,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        42,
+        16,
+        0,
+        0,
+        0,
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "서울대 정시 폐지 ㅈ도 상관 없음",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484609",
+          "source": "dcinside"
+        },
+        {
+          "title": "서울대가 정시 버리는 이유 찾았다",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484723",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 16,
       "keyword": "메이플스토리",
       "category": "게임",
       "score": 12,
@@ -386,13 +500,14 @@
       "sources": [
         "inven"
       ],
-      "delta": 6,
-      "streak": 3,
+      "delta": -4,
+      "streak": 4,
       "spark": [
         9,
         0,
         18,
         15,
+        12,
         12
       ],
       "sensitive": false,
@@ -406,6 +521,38 @@
           "title": "메이플 가장 이해안되는거 top1",
           "url": "https://www.inven.co.kr/board/maple/5974/7495668",
           "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "중국",
+      "category": "시사",
+      "score": 7,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        7,
+        7,
+        0,
+        0,
+        0,
+        22,
+        0,
+        0,
+        7
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "아모데이 \"중국 참여시 전 세계 ai개발 일시중단 검토해야\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484706",
+          "source": "dcinside"
         }
       ]
     }
