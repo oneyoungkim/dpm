@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:32:21.539Z",
+  "generatedAt": "2026-12-07T17:32:07.003Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,8 +19,8 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 0,
-      "ok": false
+      "posts": 63,
+      "ok": true
     },
     {
       "id": "bobaedream",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 19,
+      "posts": 24,
       "ok": true
     }
   ],
@@ -55,17 +55,16 @@
     {
       "rank": 1,
       "keyword": "한준호",
-      "category": "기타",
+      "category": "시사",
       "score": 100,
-      "mentions": 7,
+      "mentions": 9,
       "sources": [
         "bobaedream",
         "clien"
       ],
       "delta": 0,
-      "streak": 18,
+      "streak": 19,
       "spark": [
-        100,
         100,
         100,
         100,
@@ -76,6 +75,7 @@
         52,
         87,
         100,
+        100,
         100
       ],
       "sensitive": true,
@@ -83,66 +83,66 @@
     },
     {
       "rank": 2,
-      "keyword": "당대표",
+      "keyword": "정청래",
       "category": "시사",
-      "score": 46,
-      "mentions": 2,
+      "score": 47,
+      "mentions": 3,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 9,
+      "streak": 4,
       "spark": [
-        41,
+        14,
+        9,
+        0,
+        13,
+        10,
         0,
         0,
-        46
+        0,
+        53,
+        58,
+        18,
+        47
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 3,
-      "keyword": "아나운서",
+      "keyword": "이삭토스트",
       "category": "연예",
-      "score": 41,
-      "mentions": 2,
+      "score": 38,
+      "mentions": 3,
       "sources": [
         "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        41
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 4,
-      "keyword": "김세의",
-      "category": "시사",
-      "score": 38,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
         "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        100,
-        35,
+        37,
         0,
         38
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "이삭 토스트 새 영상 댓글 근황",
+          "url": "https://www.dogdrip.net/738546898",
+          "source": "dogdrip"
+        },
+        {
+          "title": "500만원 받은 이삭토스트 알바 근황",
+          "url": "https://www.dogdrip.net/738516209",
+          "source": "dogdrip"
+        }
+      ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "keyword": "한복",
       "category": "테크",
       "score": 35,
@@ -151,70 +151,131 @@
         "dcinside",
         "dogdrip"
       ],
-      "delta": 0,
-      "streak": 2,
+      "delta": 1,
+      "streak": 3,
       "spark": [
         44,
         40,
         0,
         0,
         43,
+        35,
         35
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 6,
-      "keyword": "대통령",
-      "category": "시사",
-      "score": 31,
-      "mentions": 2,
+      "rank": 5,
+      "keyword": "버튜버",
+      "category": "연예",
+      "score": 32,
+      "mentions": 3,
       "sources": [
-        "clien"
+        "inven",
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        39,
+        32
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "그 버튜버는 얻은게 뭐임?",
+          "url": "https://www.inven.co.kr/board/maple/5974/7498220",
+          "source": "inven"
+        },
+        {
+          "title": "버튜버)리즈와 사랑의 도피를 하려는 네리사",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77661070",
+          "source": "ruliweb"
+        },
+        {
+          "title": "버튜버)오죠의 볼을 잡으면",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77661030",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "keyword": "넥슨",
+      "category": "게임",
+      "score": 30,
+      "mentions": 2,
+      "sources": [
+        "inven",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        30
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "지금 넥슨 이미지 개선 공신 1황은 얘지",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77657950",
+          "source": "ruliweb"
+        },
+        {
+          "title": "하.... 다나누나가 정성들여 만든 작품인데 너무하다 넥슨",
+          "url": "https://www.inven.co.kr/board/maple/5974/7498133",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 24,
+      "mentions": 4,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": 2,
+      "streak": 2,
+      "spark": [
+        37,
+        45,
         0,
-        31
+        0,
+        0,
+        54,
+        100,
+        25,
+        23,
+        0,
+        21,
+        24
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 7,
-      "keyword": "토르",
-      "category": "연예",
-      "score": 23,
+      "rank": 8,
+      "keyword": "총살형",
+      "category": "시사",
+      "score": 24,
       "mentions": 2,
       "sources": [
-        "dcinside",
-        "dogdrip"
+        "dogdrip",
+        "ruliweb"
       ],
-      "delta": 4,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        21,
-        23
+        24
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "해외에서 반응 미쳤다는 토르 근황..jpg",
-          "url": "https://www.dogdrip.net/738493330",
-          "source": "dogdrip"
-        },
-        {
-          "title": "kbs 아나운서 금발 토르 크리스 햄스워스",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484734",
-          "source": "dcinside"
-        }
-      ]
+      "sensitive": true,
+      "samples": []
     },
     {
-      "rank": 8,
+      "rank": 9,
       "keyword": "GTA6",
       "category": "게임",
       "score": 21,
@@ -223,8 +284,8 @@
         "dcinside",
         "inven"
       ],
-      "delta": 4,
-      "streak": 4,
+      "delta": -2,
+      "streak": 5,
       "spark": [
         20,
         0,
@@ -234,6 +295,7 @@
         0,
         36,
         31,
+        21,
         21,
         21
       ],
@@ -247,46 +309,19 @@
       ]
     },
     {
-      "rank": 9,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 21,
-      "mentions": 3,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        33,
-        37,
-        45,
-        0,
-        0,
-        0,
-        54,
-        100,
-        25,
-        23,
-        0,
-        21
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
       "rank": 10,
       "keyword": "다나",
       "category": "게임",
-      "score": 21,
+      "score": 20,
       "mentions": 6,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -2,
+      "streak": 2,
       "spark": [
-        21
+        21,
+        20
       ],
       "sensitive": false,
       "samples": [
@@ -309,50 +344,23 @@
     },
     {
       "rank": 11,
-      "keyword": "정청래",
-      "category": "시사",
-      "score": 18,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": -9,
-      "streak": 3,
-      "spark": [
-        13,
-        14,
-        9,
-        0,
-        13,
-        10,
-        0,
-        0,
-        0,
-        53,
-        58,
-        18
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
       "keyword": "흉성",
       "category": "게임",
-      "score": 18,
-      "mentions": 3,
+      "score": 20,
+      "mentions": 5,
       "sources": [
         "inven"
       ],
-      "delta": 0,
-      "streak": 6,
+      "delta": -2,
+      "streak": 7,
       "spark": [
         24,
         25,
         26,
         21,
         22,
-        18
+        18,
+        20
       ],
       "sensitive": false,
       "samples": [
@@ -360,97 +368,122 @@
           "title": "흉성 문제 없다고 생각하는 이유",
           "url": "https://www.inven.co.kr/board/maple/5974/7496329",
           "source": "inven"
+        },
+        {
+          "title": "흉성 얘기나오는거 보니",
+          "url": "https://www.inven.co.kr/board/maple/5974/7496873",
+          "source": "inven"
+        },
+        {
+          "title": "난 흉성 제일 ㅈ같은거 그거던데",
+          "url": "https://www.inven.co.kr/board/maple/5974/7496212",
+          "source": "inven"
         }
       ]
     },
     {
-      "rank": 13,
-      "keyword": "비트코인",
-      "category": "돈",
+      "rank": 12,
+      "keyword": "블루아카이브",
+      "category": "게임",
       "score": 15,
-      "mentions": 2,
+      "mentions": 4,
       "sources": [
-        "dcinside"
+        "ruliweb"
       ],
-      "delta": 3,
-      "streak": 3,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        13,
-        15,
+        30,
+        14,
+        31,
+        9,
+        9,
+        43,
+        18,
+        63,
+        0,
+        0,
+        0,
         15
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "비트코인 내가 오른다 했제?.jpg ㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484594",
-          "source": "dcinside"
+          "title": "블루아카) 전체인원 25%가 퇴사하는 와중에, 저희 게임을 지켜주셔서 감사합니다.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77654132",
+          "source": "ruliweb"
         },
         {
-          "title": "지금 비트코인 상황....jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484696",
-          "source": "dcinside"
+          "title": "블루아카)으아아악 고추가 안빠져 미야코",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77604724",
+          "source": "ruliweb"
+        },
+        {
+          "title": "블루아카)와 시미코 어흐.....",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77657136",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "keyword": "로스트아크",
+      "category": "게임",
+      "score": 13,
+      "mentions": 2,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        18,
+        21,
+        18,
+        16,
+        20,
+        0,
+        13
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "피가되고 살이되는 로아 조언",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4361445",
+          "source": "inven"
         }
       ]
     },
     {
       "rank": 14,
-      "keyword": "서울대",
+      "keyword": "중국",
       "category": "시사",
-      "score": 14,
+      "score": 8,
       "mentions": 2,
       "sources": [
-        "dcinside"
-      ],
-      "delta": 4,
-      "streak": 2,
-      "spark": [
-        42,
-        16,
-        0,
-        0,
-        0,
-        12,
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "서울대가 정시 버리는 이유 찾았다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484723",
-          "source": "dcinside"
-        },
-        {
-          "title": "서울대 정시 폐지 ㅈ도 상관 없음",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484609",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "keyword": "코스피",
-      "category": "돈",
-      "score": 10,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
+        "dcinside",
+        "inven"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        29,
+        7,
+        7,
         0,
         0,
         0,
+        22,
         0,
-        10
+        0,
+        7,
+        0,
+        8
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "코스피 망한기념 퍼리짤 달린다 ㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484745",
+          "title": "아모데이 \"중국 참여시 전 세계 ai개발 일시중단 검토해야\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484706",
           "source": "dcinside"
         }
       ]
