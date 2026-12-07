@@ -1,131 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-02T11:31:44.185Z",
-      "keywords": [
-        {
-          "keyword": "AI",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 2,
-          "score": 85,
-          "sensitive": false
-        },
-        {
-          "keyword": "호남반도체",
-          "rank": 3,
-          "score": 66,
-          "sensitive": false
-        },
-        {
-          "keyword": "유시민",
-          "rank": 4,
-          "score": 60,
-          "sensitive": true
-        },
-        {
-          "keyword": "조국",
-          "rank": 5,
-          "score": 47,
-          "sensitive": true
-        },
-        {
-          "keyword": "그럼 죽어",
-          "rank": 6,
-          "score": 45,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 7,
-          "score": 40,
-          "sensitive": true
-        },
-        {
-          "keyword": "양홍원",
-          "rank": 8,
-          "score": 38,
-          "sensitive": true
-        },
-        {
-          "keyword": "워렌버핏",
-          "rank": 9,
-          "score": 31,
-          "sensitive": true
-        },
-        {
-          "keyword": "CNN",
-          "rank": 10,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "OECD",
-          "rank": 11,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "암컷아저씨",
-          "rank": 12,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "카리나",
-          "rank": 13,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "버닝썬",
-          "rank": 14,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "넷플릭스",
-          "rank": 15,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "X",
-          "rank": 16,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "장원영",
-          "rank": 17,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 18,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 19,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 20,
-          "score": 9,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-03T03:32:06.784Z",
       "keywords": [
         {
@@ -6777,6 +6652,143 @@
           "rank": 15,
           "score": 15,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-07T09:31:53.153Z",
+      "keywords": [
+        {
+          "keyword": "김세의",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 2,
+          "score": 63,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 3,
+          "score": 52,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 4,
+          "score": 47,
+          "sensitive": false
+        },
+        {
+          "keyword": "김용하",
+          "rank": 5,
+          "score": 45,
+          "sensitive": false
+        },
+        {
+          "keyword": "브루클린",
+          "rank": 6,
+          "score": 44,
+          "sensitive": true
+        },
+        {
+          "keyword": "성심당",
+          "rank": 7,
+          "score": 43,
+          "sensitive": false
+        },
+        {
+          "keyword": "당대표",
+          "rank": 8,
+          "score": 41,
+          "sensitive": true
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 9,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "지구온난화",
+          "rank": 10,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "대한민국",
+          "rank": 11,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "리센느",
+          "rank": 12,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "흉성",
+          "rank": 13,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 14,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "캐선창",
+          "rank": 15,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "원신",
+          "rank": 16,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 17,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "소전2",
+          "rank": 18,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 19,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 20,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국인",
+          "rank": 21,
+          "score": 13,
+          "sensitive": true
+        },
+        {
+          "keyword": "미국",
+          "rank": 22,
+          "score": 11,
+          "sensitive": true
         }
       ]
     }
