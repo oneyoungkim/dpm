@@ -1,25 +1,6 @@
 {
-  "generatedAt": "2026-12-06T01:58:36.154Z",
+  "generatedAt": "2026-12-07T02:10:21.244Z",
   "events": [
-    {
-      "id": "51327de00256e2f364e5",
-      "title": "Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend",
-      "category": "테크",
-      "tags": [
-        "Formula 1",
-        "Apple TV",
-        "스트리밍"
-      ],
-      "series": "FORMULA 1® HEINEKEN LAS VEGAS GRAND PRIX™ 2026",
-      "startsAt": "2026-11-22T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "Apple Newsroom",
-      "sourceUrl": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/",
-      "reason": "공식 기사에서 11월 '이번 주말'에 열리는 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026을 Apple TV로 생중계한다고 안내했다."
-    },
     {
       "id": "cf1a91059c0a49159dde",
       "title": "Next Week on XBOX: New Games for November 23 to 27",
@@ -212,7 +193,7 @@
       "confidence": "confirmed",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/04/invincible-vs-agent-spider/",
-      "reason": "Agent Spider가 12월 8일 데뷔한다고 안내한다."
+      "reason": "Invincible VS의 Agent Spider가 12월 8일 데뷔한다고 안내한다."
     },
     {
       "id": "00b412a0a43c3ef5de69",
@@ -367,7 +348,7 @@
     {
       "id": "ec15e8cbcf5fc02f3310",
       "title": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
-      "titleKo": "Where Winds Meet 장난(Jiangnan) 12월 25일 출시",
+      "titleKo": "Where Winds Meet ‘Jiangnan’ 12월 25일 대형 확장팩 출시",
       "category": "게임",
       "tags": [
         "Where Winds Meet",
@@ -381,7 +362,7 @@
       "confidence": "confirmed",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
-      "reason": "Where Winds Meet의 최대 확장팩 Jiangnan이 12월 25일 글로벌 무료 출시된다고 명시한다."
+      "reason": "Where Winds Meet의 최대 규모 확장팩 Jiangnan이 12월 25일 글로벌 무료로 출시된다고 안내한다."
     },
     {
       "id": "8aa5ff8952a0d4e5f7d8",
@@ -406,7 +387,7 @@
     {
       "id": "52a66552fc763a31ed44",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "titleKo": "F1 ACADEMY 애플TV 미국 스트리밍 개시",
+      "titleKo": "F1 ACADEMY 애플TV 미국 방영",
       "category": "테크",
       "tags": [
         "Apple TV",
@@ -416,12 +397,12 @@
       "series": "F1 ACADEMY",
       "startsAt": "2027-01-01T12:00:00+09:00",
       "timeTbd": true,
-      "eventMode": "release-window",
+      "eventMode": "scheduled",
       "datePrecision": "date",
       "confidence": "expected",
       "source": "Apple Newsroom",
       "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
-      "reason": "F1 ACADEMY 시리즈가 2027년부터 미국에서 Apple TV로 스트리밍된다고 발표했다."
+      "reason": "F1 ACADEMY가 2027년부터 미국에서 Apple TV로 스트리밍된다고 발표했다."
     },
     {
       "id": "8ca112b4eaebf59e92a6",
@@ -608,12 +589,12 @@
       "series": "Elta: Defy All Gods",
       "startsAt": "2027-02-02T12:00:00+09:00",
       "timeTbd": true,
-      "eventMode": "release-window",
+      "eventMode": "scheduled",
       "datePrecision": "date",
       "confidence": "confirmed",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/04/elta-defy-all-gods-brings-companion-action-to-metroidvania/",
-      "reason": "Elta: Defy All Gods가 2월 2일 출시 예정이라고 밝힌다."
+      "reason": "Elta: Defy All Gods가 2027년 2월 2일 출시 예정이라고 명시한다."
     },
     {
       "id": "d8d60ea69f51adc8f3ef",
