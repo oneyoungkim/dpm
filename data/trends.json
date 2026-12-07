@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:32:21.849Z",
+  "generatedAt": "2026-12-07T15:32:21.539Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 20,
+      "posts": 19,
       "ok": true
     }
   ],
@@ -55,17 +55,16 @@
     {
       "rank": 1,
       "keyword": "한준호",
-      "category": "시사",
+      "category": "기타",
       "score": 100,
-      "mentions": 8,
+      "mentions": 7,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": 1,
-      "streak": 17,
+      "delta": 0,
+      "streak": 18,
       "spark": [
-        100,
         100,
         100,
         100,
@@ -76,6 +75,7 @@
         97,
         52,
         87,
+        100,
         100
       ],
       "sensitive": true,
@@ -83,65 +83,60 @@
     },
     {
       "rank": 2,
-      "keyword": "정청래",
+      "keyword": "당대표",
       "category": "시사",
-      "score": 58,
-      "mentions": 3,
+      "score": 46,
+      "mentions": 2,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": 1,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        17,
-        13,
-        14,
-        9,
-        0,
-        13,
-        10,
+        41,
         0,
         0,
-        0,
-        53,
-        58
+        46
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 3,
-      "keyword": "노무현",
-      "category": "시사",
-      "score": 57,
-      "mentions": 4,
+      "keyword": "아나운서",
+      "category": "연예",
+      "score": 41,
+      "mentions": 2,
       "sources": [
-        "bobaedream",
-        "clien"
+        "clien",
+        "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        57
+        41
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 4,
-      "keyword": "청와대",
+      "keyword": "김세의",
       "category": "시사",
-      "score": 43,
-      "mentions": 3,
+      "score": 38,
+      "mentions": 2,
       "sources": [
         "bobaedream",
-        "clien"
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        43
+        100,
+        35,
+        0,
+        38
       ],
       "sensitive": true,
       "samples": []
@@ -150,168 +145,59 @@
       "rank": 5,
       "keyword": "한복",
       "category": "테크",
-      "score": 43,
-      "mentions": 3,
+      "score": 35,
+      "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
         44,
         40,
         0,
         0,
-        43
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "한복은 어디나라 거야?",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484570",
-          "source": "dcinside"
-        },
-        {
-          "title": "중국산 ai 5개 한테 한복 물어봄",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484601",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 38,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -1,
-      "streak": 18,
-      "spark": [
-        67,
-        67,
         43,
-        97,
-        44,
-        25,
-        49,
-        100,
-        52,
-        47,
-        100,
-        38
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "요즘 AI 장난아니네요 ㄷㄷㄷ",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053029",
-          "source": "bobaedream"
-        },
-        {
-          "title": "아도도 ai에 대해 한 마디 했네",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484661",
-          "source": "dcinside"
-        },
-        {
-          "title": "아모데이 \"중국 참여시 전 세계 ai개발 일시중단 검토해야\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484706",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "이삭토스트",
-      "category": "돈",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        37
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이삭토스트 영상 보셨나요?",
-          "url": "https://www.clien.net/service/board/park/19303903",
-          "source": "clien"
-        },
-        {
-          "title": "500만원 받은 이삭토스트 알바 근황",
-          "url": "https://www.dogdrip.net/738516209",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "우크라이나",
-      "category": "시사",
-      "score": 24,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        24
+        35
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 9,
-      "keyword": "흉성",
-      "category": "게임",
-      "score": 22,
-      "mentions": 4,
+      "rank": 6,
+      "keyword": "대통령",
+      "category": "시사",
+      "score": 31,
+      "mentions": 2,
       "sources": [
-        "inven"
+        "clien"
       ],
-      "delta": 0,
-      "streak": 5,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        24,
-        25,
-        26,
-        21,
-        22
+        39,
+        0,
+        31
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "난 흉성 제일 ㅈ같은거 그거던데",
-          "url": "https://www.inven.co.kr/board/maple/5974/7496212",
-          "source": "inven"
-        }
-      ]
+      "sensitive": true,
+      "samples": []
     },
     {
-      "rank": 10,
+      "rank": 7,
       "keyword": "토르",
       "category": "연예",
-      "score": 21,
+      "score": 23,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 4,
+      "streak": 2,
       "spark": [
-        21
+        21,
+        23
       ],
       "sensitive": false,
       "samples": [
@@ -328,7 +214,7 @@
       ]
     },
     {
-      "rank": 11,
+      "rank": 8,
       "keyword": "GTA6",
       "category": "게임",
       "score": 21,
@@ -337,8 +223,8 @@
         "dcinside",
         "inven"
       ],
-      "delta": -3,
-      "streak": 3,
+      "delta": 4,
+      "streak": 4,
       "spark": [
         20,
         0,
@@ -348,6 +234,7 @@
         0,
         36,
         31,
+        21,
         21
       ],
       "sensitive": false,
@@ -360,38 +247,118 @@
       ]
     },
     {
-      "rank": 12,
-      "keyword": "로스트아크",
+      "rank": 9,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 21,
+      "mentions": 3,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        33,
+        37,
+        45,
+        0,
+        0,
+        0,
+        54,
+        100,
+        25,
+        23,
+        0,
+        21
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 10,
+      "keyword": "다나",
       "category": "게임",
-      "score": 20,
-      "mentions": 4,
+      "score": 21,
+      "mentions": 6,
       "sources": [
         "inven"
       ],
-      "delta": -2,
-      "streak": 5,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        18,
-        21,
-        18,
-        16,
-        20
+        21
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "아 로아 재미없다 이런 보스 안나오나",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4360885",
+          "title": "다나 트레이싱 사건 정리",
+          "url": "https://www.inven.co.kr/board/maple/5974/7498635",
           "source": "inven"
         },
         {
-          "title": "할 사람들은 다 했겠지만 로아온 예매용 멤버십 발급 오늘까지다..",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4361162",
+          "title": "다나누나 입장문 메모장..txt",
+          "url": "https://www.inven.co.kr/board/maple/5974/7498312",
           "source": "inven"
         },
         {
-          "title": "피가되고 살이되는 로아 조언",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4361445",
+          "title": "논란 많던 다나 얼굴 최종투표에서 제외",
+          "url": "https://www.inven.co.kr/board/maple/5974/7498116",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "정청래",
+      "category": "시사",
+      "score": 18,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": -9,
+      "streak": 3,
+      "spark": [
+        13,
+        14,
+        9,
+        0,
+        13,
+        10,
+        0,
+        0,
+        0,
+        53,
+        58,
+        18
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 12,
+      "keyword": "흉성",
+      "category": "게임",
+      "score": 18,
+      "mentions": 3,
+      "sources": [
+        "inven"
+      ],
+      "delta": 0,
+      "streak": 6,
+      "spark": [
+        24,
+        25,
+        26,
+        21,
+        22,
+        18
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "흉성 문제 없다고 생각하는 이유",
+          "url": "https://www.inven.co.kr/board/maple/5974/7496329",
           "source": "inven"
         }
       ]
@@ -405,10 +372,11 @@
       "sources": [
         "dcinside"
       ],
-      "delta": -2,
-      "streak": 2,
+      "delta": 3,
+      "streak": 3,
       "spark": [
         13,
+        15,
         15
       ],
       "sensitive": false,
@@ -427,42 +395,43 @@
     },
     {
       "rank": 14,
-      "keyword": "기사 클체",
-      "category": "게임",
+      "keyword": "서울대",
+      "category": "시사",
       "score": 14,
-      "mentions": 3,
+      "mentions": 2,
       "sources": [
-        "inven"
+        "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 4,
+      "streak": 2,
       "spark": [
+        42,
+        16,
+        0,
+        0,
+        0,
+        12,
         14
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "기사클체후 대실망이다",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/774410",
-          "source": "inven"
+          "title": "서울대가 정시 버리는 이유 찾았다",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484723",
+          "source": "dcinside"
         },
         {
-          "title": "리세캐릭 기사클체했는데",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/774412",
-          "source": "inven"
-        },
-        {
-          "title": "기사 클체 후기 개죡망",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/774382",
-          "source": "inven"
+          "title": "서울대 정시 폐지 ㅈ도 상관 없음",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484609",
+          "source": "dcinside"
         }
       ]
     },
     {
       "rank": 15,
-      "keyword": "서울대",
-      "category": "시사",
-      "score": 12,
+      "keyword": "코스피",
+      "category": "돈",
+      "score": 10,
       "mentions": 2,
       "sources": [
         "dcinside"
@@ -470,88 +439,18 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        42,
-        16,
+        29,
         0,
         0,
         0,
-        12
+        0,
+        10
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "서울대 정시 폐지 ㅈ도 상관 없음",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484609",
-          "source": "dcinside"
-        },
-        {
-          "title": "서울대가 정시 버리는 이유 찾았다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484723",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "keyword": "메이플스토리",
-      "category": "게임",
-      "score": 12,
-      "mentions": 2,
-      "sources": [
-        "inven"
-      ],
-      "delta": -4,
-      "streak": 4,
-      "spark": [
-        9,
-        0,
-        18,
-        15,
-        12,
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "메이플고사 듣기 및 국어영역 시험지",
-          "url": "https://www.inven.co.kr/board/maple/5974/7495497",
-          "source": "inven"
-        },
-        {
-          "title": "메이플 가장 이해안되는거 top1",
-          "url": "https://www.inven.co.kr/board/maple/5974/7495668",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "keyword": "중국",
-      "category": "시사",
-      "score": 7,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        7,
-        7,
-        0,
-        0,
-        0,
-        22,
-        0,
-        0,
-        7
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "아모데이 \"중국 참여시 전 세계 ai개발 일시중단 검토해야\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484706",
+          "title": "코스피 망한기념 퍼리짤 달린다 ㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484745",
           "source": "dcinside"
         }
       ]
