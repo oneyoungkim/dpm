@@ -1,149 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-03T23:31:50.131Z",
-      "keywords": [
-        {
-          "keyword": "젠슨황",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 83,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 3,
-          "score": 66,
-          "sensitive": true
-        },
-        {
-          "keyword": "유시민",
-          "rank": 4,
-          "score": 64,
-          "sensitive": true
-        },
-        {
-          "keyword": "종교",
-          "rank": 5,
-          "score": 60,
-          "sensitive": false
-        },
-        {
-          "keyword": "노무현",
-          "rank": 6,
-          "score": 58,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 7,
-          "score": 57,
-          "sensitive": false
-        },
-        {
-          "keyword": "비트코인",
-          "rank": 8,
-          "score": 57,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 9,
-          "score": 45,
-          "sensitive": true
-        },
-        {
-          "keyword": "카리나",
-          "rank": 10,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "가세연",
-          "rank": 11,
-          "score": 44,
-          "sensitive": true
-        },
-        {
-          "keyword": "AGF",
-          "rank": 12,
-          "score": 37,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 13,
-          "score": 36,
-          "sensitive": true
-        },
-        {
-          "keyword": "중국",
-          "rank": 14,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "버튜버",
-          "rank": 15,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "전원주택",
-          "rank": 16,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "반명은나의것",
-          "rank": 17,
-          "score": 24,
-          "sensitive": true
-        },
-        {
-          "keyword": "MCU",
-          "rank": 18,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "윤석열",
-          "rank": 19,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 20,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "성추행",
-          "rank": 21,
-          "score": 19,
-          "sensitive": true
-        },
-        {
-          "keyword": "원신",
-          "rank": 22,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "유럽",
-          "rank": 23,
-          "score": 13,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-04T01:31:57.032Z",
       "keywords": [
         {
@@ -6086,6 +5943,179 @@
           "keyword": "일본",
           "rank": 18,
           "score": 17,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-08T07:31:47.646Z",
+      "keywords": [
+        {
+          "keyword": "이재명",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "뉴욕",
+          "rank": 2,
+          "score": 66,
+          "sensitive": true
+        },
+        {
+          "keyword": "한준호",
+          "rank": 3,
+          "score": 56,
+          "sensitive": true
+        },
+        {
+          "keyword": "버튜버",
+          "rank": 4,
+          "score": 56,
+          "sensitive": false
+        },
+        {
+          "keyword": "김민석",
+          "rank": 5,
+          "score": 46,
+          "sensitive": true
+        },
+        {
+          "keyword": "월200만원",
+          "rank": 6,
+          "score": 43,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 7,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "공식 사과문",
+          "rank": 8,
+          "score": 41,
+          "sensitive": false
+        },
+        {
+          "keyword": "삼성",
+          "rank": 9,
+          "score": 40,
+          "sensitive": true
+        },
+        {
+          "keyword": "머스크",
+          "rank": 10,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "manwha",
+          "rank": 11,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 12,
+          "score": 31,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 13,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "한국계 아기",
+          "rank": 14,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "하지원",
+          "rank": 15,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "다나",
+          "rank": 16,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "후지산",
+          "rank": 17,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "로제타",
+          "rank": 18,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "군단",
+          "rank": 19,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "폭행",
+          "rank": 20,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "샤방",
+          "rank": 21,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "Yongki",
+          "rank": 22,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 23,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "원태인",
+          "rank": 24,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 25,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "신화",
+          "rank": 26,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 27,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 28,
+          "score": 12,
           "sensitive": false
         }
       ]
