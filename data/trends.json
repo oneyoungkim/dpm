@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:31:56.602Z",
+  "generatedAt": "2026-12-08T01:31:45.877Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 64,
+      "posts": 63,
       "ok": true
     },
     {
@@ -47,198 +47,25 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 26,
+      "posts": 23,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "이삭토스트",
-      "category": "연예",
+      "keyword": "AI",
+      "category": "테크",
       "score": 100,
-      "mentions": 5,
-      "sources": [
-        "clien",
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": 2,
-      "streak": 4,
-      "spark": [
-        37,
-        0,
-        38,
-        52,
-        47,
-        100
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이삭 토스트 새 영상 댓글 근황",
-          "url": "https://www.dogdrip.net/738546898",
-          "source": "dogdrip"
-        },
-        {
-          "title": "이삭토스트 창업도 사업성공시켜 돈 많이 벌자 이런거 아녔음",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662157",
-          "source": "ruliweb"
-        },
-        {
-          "title": "500만원 받은 이삭토스트 알바 근황",
-          "url": "https://www.dogdrip.net/738516209",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "keyword": "한준호",
-      "category": "시사",
-      "score": 66,
-      "mentions": 5,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 0,
-      "streak": 22,
-      "spark": [
-        100,
-        100,
-        97,
-        97,
-        52,
-        87,
-        100,
-        100,
-        100,
-        88,
-        71,
-        66
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 3,
-      "keyword": "토르",
-      "category": "연예",
-      "score": 45,
-      "mentions": 3,
+      "mentions": 4,
       "sources": [
         "dcinside",
         "dogdrip",
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 4,
+      "streak": 4,
       "spark": [
-        21,
-        23,
-        0,
-        29,
-        0,
-        45
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "토르 햄식이형 현재 한국에서 즐기시는 것들.jpg",
-          "url": "https://www.dogdrip.net/738532664",
-          "source": "dogdrip"
-        },
-        {
-          "title": "KBS 9시 뉴스에 토르 나옴 ㅎㅎ.mp4",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77661993",
-          "source": "ruliweb"
-        },
-        {
-          "title": "kbs 아나운서 금발 토르 크리스 햄스워스",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484734",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "keyword": "이순채",
-      "category": "연예",
-      "score": 39,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        39
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이삭이순채 새 영상 배달기사 썰 ㅋㅋㅋㅋㅋㅋ.jpg",
-          "url": "https://www.dogdrip.net/738506892",
-          "source": "dogdrip"
-        },
-        {
-          "title": "이삭이순채 알바생이 바이럴되는게 화가 났다는 배달 기사ㅋㅋㅋㅋ.jpg",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053231",
-          "source": "bobaedream"
-        },
-        {
-          "title": "이삭 이순채 신작 뜸",
-          "url": "https://www.dogdrip.net/738511262",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "차선",
-      "category": "자동차",
-      "score": 36,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": -1,
-      "streak": 2,
-      "spark": [
-        30,
-        36
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "비올때 차선 잘 안보이는 이유",
-          "url": "https://www.dogdrip.net/738511816",
-          "source": "dogdrip"
-        },
-        {
-          "title": "비올때 차선 잘 안보이는 이유",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053168",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 34,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": -4,
-      "streak": 3,
-      "spark": [
-        25,
         49,
         100,
         52,
@@ -249,7 +76,8 @@
         0,
         100,
         100,
-        34
+        34,
+        100
       ],
       "sensitive": false,
       "samples": [
@@ -259,108 +87,217 @@
           "source": "dogdrip"
         },
         {
-          "title": "슬더스) AI의 고승률 플레이가 딱 이거에 정확하게 부합하는듯",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662058",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "둠스데이",
-      "category": "연예",
-      "score": 33,
-      "mentions": 4,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        23,
-        0,
-        33
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "둠스데이)이번 내한때 아이템 가지고 부부만담",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662164",
+          "title": "ai주의) 당근서 사이비 만난 경험담.manwha",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662973",
           "source": "ruliweb"
         },
         {
-          "title": "솔직히 둠스데이 포스터 이게 더 나은것 같으면 개추 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484649",
+          "title": "아모데이 \"중국 참여시 전 세계 ai개발 일시중단 검토해야\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484706",
           "source": "dcinside"
-        },
-        {
-          "title": "어벤져스: 둠스데이 출연진들 서울-런던 홍보 행사 참석",
-          "url": "https://bbs.ruliweb.com/best/board/300013/read/3834746",
-          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 8,
-      "keyword": "알바생",
-      "category": "연예",
-      "score": 33,
-      "mentions": 2,
+      "rank": 2,
+      "keyword": "배달 오토바이",
+      "category": "자동차",
+      "score": 93,
+      "mentions": 3,
       "sources": [
         "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        33
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 9,
-      "keyword": "부산시",
-      "category": "시사",
-      "score": 30,
-      "mentions": 2,
-      "sources": [
         "dogdrip",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        30
+        93
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "부산시 기독교 편향 논란.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77661896",
+          "title": "청담동 배달 오토바이 금지 아파트 근황",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77661636",
           "source": "ruliweb"
         },
         {
-          "title": "민폐 논란터진 부산시 대규모 마라톤.jpg",
-          "url": "https://www.dogdrip.net/738516391",
+          "title": "청담동 배달 오토바이 출입 금지 아파트 근황",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053202",
+          "source": "bobaedream"
+        },
+        {
+          "title": "청담동 배달 오토바이 금지 아파트 근황",
+          "url": "https://www.dogdrip.net/738571668",
           "source": "dogdrip"
         }
       ]
     },
     {
-      "rank": 10,
-      "keyword": "정청래",
+      "rank": 3,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 82,
+      "mentions": 5,
+      "sources": [
+        "dcinside",
+        "inven",
+        "ruliweb"
+      ],
+      "delta": 11,
+      "streak": 9,
+      "spark": [
+        36,
+        31,
+        21,
+        21,
+        21,
+        19,
+        46,
+        19,
+        82
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "내가 GTA6 이미 구매해서 100시간째 하는중이지만 PC판도 기다리는 이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77663038",
+          "source": "ruliweb"
+        },
+        {
+          "title": "싱글벙글 GTA6가 극찬 받은 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484666",
+          "source": "dcinside"
+        },
+        {
+          "title": "GTA6",
+          "url": "https://bbs.ruliweb.com/best/board/300496/read/352541",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "keyword": "육휴직원",
+      "category": "기타",
+      "score": 55,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        55
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "육휴직원 업무 인수 거부..",
+          "url": "https://www.dogdrip.net/738517609",
+          "source": "dogdrip"
+        },
+        {
+          "title": "육휴직원 업무 인수 거부",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053169",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "법무부",
       "category": "시사",
-      "score": 30,
-      "mentions": 3,
+      "score": 54,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        54
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 6,
+      "keyword": "한준호",
+      "category": "시사",
+      "score": 52,
+      "mentions": 5,
       "sources": [
         "clien"
       ],
       "delta": -4,
-      "streak": 7,
+      "streak": 23,
       "spark": [
-        13,
+        100,
+        97,
+        97,
+        52,
+        87,
+        100,
+        100,
+        100,
+        88,
+        71,
+        66,
+        52
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 7,
+      "keyword": "토르",
+      "category": "연예",
+      "score": 36,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": -3,
+      "streak": 2,
+      "spark": [
+        21,
+        23,
+        0,
+        29,
+        0,
+        45,
+        36
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "토르 햄식이형 현재 한국에서 즐기시는 것들.jpg",
+          "url": "https://www.dogdrip.net/738532664",
+          "source": "dogdrip"
+        },
+        {
+          "title": "kbs 아나운서 금발 토르 크리스 햄스워스",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484734",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "정청래",
+      "category": "시사",
+      "score": 35,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": 2,
+      "streak": 8,
+      "spark": [
         10,
         0,
         0,
@@ -371,339 +308,103 @@
         47,
         21,
         23,
-        30
+        30,
+        35
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 9,
+      "keyword": "이순채",
+      "category": "게임",
+      "score": 34,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "inven"
+      ],
+      "delta": -3,
+      "streak": 2,
+      "spark": [
+        39,
+        34
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "이순채 이삭 조회수가 미쳤다고 말나오는 이유 ㄷ",
+          "url": "https://www.dogdrip.net/738559450",
+          "source": "dogdrip"
+        },
+        {
+          "title": "1시간 전에 올라온 이순채 영상 근황.jpg",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4362298",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "SM",
+      "category": "연예",
+      "score": 29,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        29
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 11,
-      "keyword": "한복",
-      "category": "테크",
-      "score": 30,
-      "mentions": 2,
+      "keyword": "트럼프",
+      "category": "시사",
+      "score": 29,
+      "mentions": 3,
       "sources": [
-        "dogdrip",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        44,
-        40,
-        0,
-        0,
-        43,
-        35,
-        35,
-        0,
-        0,
-        30
+        29
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 12,
-      "keyword": "조선족",
-      "category": "시사",
-      "score": 30,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        26,
-        0,
-        30
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 13,
-      "keyword": "크리스 햄스워스",
-      "category": "연예",
-      "score": 24,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "KBS 9시 뉴스 기상 캐스터 크리스 햄스워스",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662167",
-          "source": "ruliweb"
-        },
-        {
-          "title": "kbs 아나운서 금발 토르 크리스 햄스워스",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484734",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "keyword": "엔비디아",
-      "category": "테크",
-      "score": 24,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이야 엔비디아는 저가 매수의 기회가 왔군요",
-          "url": "https://www.clien.net/service/board/park/19304028",
-          "source": "clien"
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "keyword": "슬더스",
-      "category": "게임",
-      "score": 23,
-      "mentions": 7,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": -6,
-      "streak": 2,
-      "spark": [
-        20,
-        23
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "슬더스) 진짜 인간의 플레이",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662162",
-          "source": "ruliweb"
-        },
-        {
-          "title": "슬더스) AI의 고승률 플레이가 딱 이거에 정확하게 부합하는듯",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662058",
-          "source": "ruliweb"
-        },
-        {
-          "title": "슬더스) 이런 반응 예전에 본거 같은데",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662198",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "keyword": "장관",
-      "category": "시사",
-      "score": 22,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": -6,
-      "streak": 2,
-      "spark": [
-        17,
-        22
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 17,
-      "keyword": "AGF",
-      "category": "게임",
-      "score": 21,
-      "mentions": 2,
-      "sources": [
-        "inven",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        22,
-        24,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        20,
-        0,
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "토요일 AGF 줄ㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77661977",
-          "source": "ruliweb"
-        },
-        {
-          "title": "AGF 간 사람들 이거 왜 안 올려줌",
-          "url": "https://www.inven.co.kr/board/maple/5974/7496938",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 18,
-      "keyword": "이삭",
-      "category": "연예",
-      "score": 21,
-      "mentions": 3,
-      "sources": [
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이삭 토스트 새 영상 댓글 근황",
-          "url": "https://www.dogdrip.net/738546898",
-          "source": "dogdrip"
-        },
-        {
-          "title": "이삭 이순채 신작 뜸",
-          "url": "https://www.dogdrip.net/738511262",
-          "source": "dogdrip"
-        },
-        {
-          "title": "이순채 이삭 조회수가 미쳤다고 말나오는 이유 ㄷ",
-          "url": "https://www.dogdrip.net/738559450",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 19,
-      "keyword": "챗GPT",
-      "category": "테크",
-      "score": 21,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "inven"
-      ],
-      "delta": -7,
-      "streak": 3,
-      "spark": [
-        17,
-        14,
-        21
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 20,
-      "keyword": "버튜버",
-      "category": "게임",
-      "score": 20,
-      "mentions": 2,
-      "sources": [
-        "inven",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        32,
-        0,
-        0,
-        20
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "그 버튜버는 얻은게 뭐임?",
-          "url": "https://www.inven.co.kr/board/maple/5974/7498220",
-          "source": "inven"
-        },
-        {
-          "title": "버튜버) 도라대장 스케쥴 표 (26.12.07.~12.13.)",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77661633",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 21,
-      "keyword": "GTA6",
-      "category": "게임",
-      "score": 19,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "inven"
-      ],
-      "delta": -12,
-      "streak": 8,
-      "spark": [
-        36,
-        31,
-        21,
-        21,
-        21,
-        19,
-        46,
-        19
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "싱글벙글 GTA6가 극찬 받은 이유",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484666",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 22,
       "keyword": "다나",
       "category": "게임",
-      "score": 18,
+      "score": 28,
       "mentions": 6,
       "sources": [
         "inven"
       ],
-      "delta": -9,
-      "streak": 5,
+      "delta": 8,
+      "streak": 6,
       "spark": [
         21,
         20,
         19,
         16,
-        18
+        18,
+        28
       ],
       "sensitive": false,
       "samples": [
+        {
+          "title": "다나 트레이싱 사건 정리",
+          "url": "https://www.inven.co.kr/board/maple/5974/7498635",
+          "source": "inven"
+        },
         {
           "title": "다나누나 입장문 메모장..txt",
           "url": "https://www.inven.co.kr/board/maple/5974/7498312",
@@ -713,55 +414,55 @@
           "title": "논란 많던 다나 얼굴 최종투표에서 제외",
           "url": "https://www.inven.co.kr/board/maple/5974/7498116",
           "source": "inven"
-        },
-        {
-          "title": "다나 개추하긴하네",
-          "url": "https://www.inven.co.kr/board/maple/5974/7498759",
-          "source": "inven"
         }
       ]
     },
     {
-      "rank": 23,
-      "keyword": "명조",
-      "category": "게임",
-      "score": 15,
-      "mentions": 2,
+      "rank": 13,
+      "keyword": "미국",
+      "category": "시사",
+      "score": 27,
+      "mentions": 3,
       "sources": [
-        "ruliweb"
+        "bobaedream",
+        "dcinside",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        14,
+        25,
+        0,
+        0,
+        11,
         0,
         0,
         0,
         0,
+        8,
         0,
         0,
-        0,
-        0,
-        15
+        27
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 24,
+      "rank": 14,
       "keyword": "구자욱",
       "category": "야구",
-      "score": 14,
+      "score": 21,
       "mentions": 3,
       "sources": [
         "dcinside"
       ],
-      "delta": -7,
-      "streak": 3,
+      "delta": 8,
+      "streak": 4,
       "spark": [
         14,
         12,
-        14
+        14,
+        21
       ],
       "sensitive": false,
       "samples": [
@@ -771,67 +472,123 @@
           "source": "dcinside"
         },
         {
-          "title": "구자욱 첫만남전에 이미 ssg행 마음 굳혔다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484750",
-          "source": "dcinside"
-        },
-        {
           "title": "구자욱은 벌써부터 내년 지타입갤하노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484777",
           "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 25,
-      "keyword": "흉성",
-      "category": "게임",
-      "score": 14,
-      "mentions": 3,
-      "sources": [
-        "inven"
-      ],
-      "delta": -10,
-      "streak": 10,
-      "spark": [
-        24,
-        25,
-        26,
-        21,
-        22,
-        18,
-        20,
-        17,
-        14,
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "흉성 문제 없다고 생각하는 이유",
-          "url": "https://www.inven.co.kr/board/maple/5974/7496329",
-          "source": "inven"
         },
         {
-          "title": "난 흉성 제일 ㅈ같은거 그거던데",
-          "url": "https://www.inven.co.kr/board/maple/5974/7496212",
-          "source": "inven"
+          "title": "구자욱 첫만남전에 이미 ssg행 마음 굳혔다",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484750",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 26,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 14,
+      "rank": 15,
+      "keyword": "MCU",
+      "category": "연예",
+      "score": 20,
       "mentions": 2,
       "sources": [
         "ruliweb"
       ],
-      "delta": -12,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        9,
+        20
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "MCU) 썬더볼츠에 관해 오해가 있는 거",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662955",
+          "source": "ruliweb"
+        },
+        {
+          "title": "MCU)배우들이 가져간 소품들",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77663114",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "keyword": "젠레스",
+      "category": "게임",
+      "score": 18,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        18
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "젠레스) 엘드레다의 지퍼가 터졌다!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662994",
+          "source": "ruliweb"
+        },
+        {
+          "title": "젠레스) 초대 공허사냥꾼 IF 애니",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662760",
+          "source": "ruliweb"
+        },
+        {
+          "title": "젠레스) 이 게임의 최종 목표",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662832",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "로스트아크",
+      "category": "게임",
+      "score": 18,
+      "mentions": 2,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        18,
+        21,
+        18,
+        16,
+        20,
+        0,
+        13,
+        12,
+        0,
+        0,
+        18
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "피가되고 살이되는 로아 조언",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4361445",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "keyword": "블루아카이브",
+      "category": "게임",
+      "score": 18,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": 8,
+      "streak": 3,
+      "spark": [
         9,
         43,
         18,
@@ -842,10 +599,90 @@
         15,
         0,
         12,
-        14
+        14,
+        18
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "블루아카) 밝고 건전한 사츠키",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77662999",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "keyword": "둠스데이",
+      "category": "게임",
+      "score": 16,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -7,
+      "streak": 2,
+      "spark": [
+        23,
+        0,
+        33,
+        16
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "솔직히 둠스데이 포스터 이게 더 나은것 같으면 개추 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484649",
+          "source": "dcinside"
+        },
+        {
+          "title": "싱글벙글 둠스데이 출연진 내한 선물 만들어준 제작자",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484775",
+          "source": "dcinside"
+        },
+        {
+          "title": "둠스데이 예매 60만명 돌파",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484813",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "keyword": "중국인",
+      "category": "기타",
+      "score": 10,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "중국인이 자꾸 영상 불펌해서 빡친 대만인의 선택",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053270",
+          "source": "bobaedream"
+        },
+        {
+          "title": "\"나는 중국인이라고오오!!!!\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484628",
+          "source": "dcinside"
+        }
+      ]
     }
   ],
   "fmkoreaSearch": null
