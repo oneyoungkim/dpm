@@ -1,137 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-04T03:31:55.958Z",
-      "keywords": [
-        {
-          "keyword": "김세의",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "부동산",
-          "rank": 2,
-          "score": 60,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 3,
-          "score": 59,
-          "sensitive": true
-        },
-        {
-          "keyword": "AGF",
-          "rank": 4,
-          "score": 52,
-          "sensitive": false
-        },
-        {
-          "keyword": "대전",
-          "rank": 5,
-          "score": 51,
-          "sensitive": true
-        },
-        {
-          "keyword": "마블",
-          "rank": 6,
-          "score": 49,
-          "sensitive": false
-        },
-        {
-          "keyword": "비트코인",
-          "rank": 7,
-          "score": 49,
-          "sensitive": false
-        },
-        {
-          "keyword": "전원주택",
-          "rank": 8,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 9,
-          "score": 42,
-          "sensitive": false
-        },
-        {
-          "keyword": "윤석열",
-          "rank": 10,
-          "score": 40,
-          "sensitive": true
-        },
-        {
-          "keyword": "코스피",
-          "rank": 11,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "장관",
-          "rank": 12,
-          "score": 36,
-          "sensitive": true
-        },
-        {
-          "keyword": "외국인 여성",
-          "rank": 13,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "주식",
-          "rank": 14,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "라오",
-          "rank": 15,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 16,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "그랜저",
-          "rank": 17,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "문재인",
-          "rank": 18,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "명조",
-          "rank": 19,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "젠슨황",
-          "rank": 20,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 21,
-          "score": 13,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-04T05:31:46.642Z",
       "keywords": [
         {
@@ -6122,6 +5991,209 @@
           "keyword": "북한",
           "rank": 23,
           "score": 13,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-08T11:32:01.895Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "정청래",
+          "rank": 2,
+          "score": 57,
+          "sensitive": true
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 3,
+          "score": 48,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 4,
+          "score": 41,
+          "sensitive": false
+        },
+        {
+          "keyword": "입양",
+          "rank": 5,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "산타 카리나",
+          "rank": 6,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "김민석",
+          "rank": 7,
+          "score": 31,
+          "sensitive": true
+        },
+        {
+          "keyword": "해킹",
+          "rank": 8,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본 여대생",
+          "rank": 9,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 10,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 11,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 12,
+          "score": 27,
+          "sensitive": true
+        },
+        {
+          "keyword": "용접",
+          "rank": 13,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 14,
+          "score": 26,
+          "sensitive": true
+        },
+        {
+          "keyword": "이혼유형",
+          "rank": 15,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "뉴진스",
+          "rank": 16,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "뉴욕",
+          "rank": 17,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "아시아인",
+          "rank": 18,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "폭행",
+          "rank": 19,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "한국계 아기",
+          "rank": 20,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "미국",
+          "rank": 21,
+          "score": 19,
+          "sensitive": true
+        },
+        {
+          "keyword": "로키",
+          "rank": 22,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "다나",
+          "rank": 23,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "소전2",
+          "rank": 24,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 25,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 26,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "샤방",
+          "rank": 27,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 28,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "원태인",
+          "rank": 29,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "신화문장",
+          "rank": 30,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "Yongki",
+          "rank": 31,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "명조",
+          "rank": 32,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 33,
+          "score": 9,
           "sensitive": false
         }
       ]
