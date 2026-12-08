@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:32:01.347Z",
+  "generatedAt": "2026-12-08T05:31:46.419Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 23,
+      "posts": 20,
       "ok": true
     }
   ],
@@ -55,17 +55,16 @@
     {
       "rank": 1,
       "keyword": "한준호",
-      "category": "시사",
+      "category": "연예",
       "score": 100,
-      "mentions": 6,
+      "mentions": 3,
       "sources": [
         "clien",
         "dcinside"
       ],
-      "delta": 5,
-      "streak": 24,
+      "delta": 0,
+      "streak": 25,
       "spark": [
-        97,
         97,
         52,
         87,
@@ -76,6 +75,7 @@
         71,
         66,
         52,
+        100,
         100
       ],
       "sensitive": true,
@@ -83,55 +83,10 @@
     },
     {
       "rank": 2,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 96,
-      "mentions": 5,
-      "sources": [
-        "clien",
-        "dogdrip"
-      ],
-      "delta": 0,
-      "streak": 5,
-      "spark": [
-        100,
-        52,
-        47,
-        100,
-        38,
-        0,
-        0,
-        100,
-        100,
-        34,
-        100,
-        96
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "영화 듄의 배경과 현재 AI",
-          "url": "https://www.clien.net/service/board/park/19304114",
-          "source": "clien"
-        },
-        {
-          "title": "AI로 난리난 슬레이 더 스파이어 갤러리",
-          "url": "https://www.dogdrip.net/738563211",
-          "source": "dogdrip"
-        },
-        {
-          "title": "인공지능 기업 하나빼고 다 망한다는 예측",
-          "url": "https://www.clien.net/service/board/park/19304105",
-          "source": "clien"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "대통령",
+      "keyword": "민주당",
       "category": "시사",
-      "score": 56,
-      "mentions": 2,
+      "score": 100,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien"
@@ -139,24 +94,107 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        39,
-        0,
-        31,
-        0,
-        0,
-        0,
-        0,
-        0,
-        56
+        100
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 3,
+      "keyword": "정청래",
+      "category": "시사",
+      "score": 94,
+      "mentions": 5,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": 12,
+      "streak": 10,
+      "spark": [
+        53,
+        58,
+        18,
+        47,
+        21,
+        23,
+        30,
+        35,
+        23,
+        94
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 4,
-      "keyword": "겉치레",
+      "keyword": "남자친구",
       "category": "기타",
-      "score": 47,
+      "score": 91,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        91
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "남자친구 생일에 개빡친 언냐",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053343",
+          "source": "bobaedream"
+        },
+        {
+          "title": "남자친구가 여사친이랑 여행 간다는데 허락한 이유..jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484730",
+          "source": "dcinside"
+        },
+        {
+          "title": "남자친구 순진한줄알았는데 실망함",
+          "url": "https://www.dogdrip.net/738611462",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 74,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": 12,
+      "streak": 2,
+      "spark": [
+        100,
+        25,
+        23,
+        0,
+        21,
+        24,
+        22,
+        18,
+        0,
+        0,
+        17,
+        74
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 6,
+      "keyword": "뉴욕",
+      "category": "시사",
+      "score": 62,
       "mentions": 2,
       "sources": [
         "bobaedream",
@@ -165,205 +203,26 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        47
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "요즘 늘어나는 '겉치레'에 에너지 쓰지 않는 사람들",
-          "url": "https://www.dogdrip.net/738575632",
-          "source": "dogdrip"
-        },
-        {
-          "title": "요즘 늘어나는 '겉치레'에 에너지 쓰지 않는 사람들",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053305",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "인사팀장",
-      "category": "게임",
-      "score": 46,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        46
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "능지 개박살난 인사팀장",
-          "url": "https://www.dogdrip.net/738534572",
-          "source": "dogdrip"
-        },
-        {
-          "title": "장례식 빌런 좃소 인사팀장됐나",
-          "url": "https://www.inven.co.kr/board/maple/5974/7499401",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "트럼프",
-      "category": "시사",
-      "score": 40,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dogdrip"
-      ],
-      "delta": 5,
-      "streak": 2,
-      "spark": [
-        29,
-        40
+        62
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 7,
-      "keyword": "이순채",
-      "category": "게임",
-      "score": 40,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "inven"
-      ],
-      "delta": 2,
-      "streak": 3,
-      "spark": [
-        39,
-        34,
-        40
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이순채 이삭 조회수가 미쳤다고 말나오는 이유 ㄷ",
-          "url": "https://www.dogdrip.net/738559450",
-          "source": "dogdrip"
-        },
-        {
-          "title": "1시간 전에 올라온 이순채 영상 근황.jpg",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4362298",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "토르",
-      "category": "연예",
-      "score": 39,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 0,
-      "streak": 3,
-      "spark": [
-        21,
-        23,
-        0,
-        29,
-        0,
-        45,
-        36,
-        39
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "토르 햄식이형 현재 한국에서 즐기시는 것들.jpg",
-          "url": "https://www.dogdrip.net/738532664",
-          "source": "dogdrip"
-        },
-        {
-          "title": "kbs 아나운서 금발 토르 크리스 햄스워스",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484734",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "피해자",
-      "category": "시사",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        37
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "고향사랑기부금",
-      "category": "시사",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        37
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 11,
-      "keyword": "일녀",
-      "category": "시사",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        37
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
       "keyword": "부산 브릿지 마라톤",
       "category": "기타",
-      "score": 36,
+      "score": 58,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 4,
+      "streak": 2,
       "spark": [
-        36
+        36,
+        58
       ],
       "sensitive": false,
       "samples": [
@@ -380,39 +239,189 @@
       ]
     },
     {
-      "rank": 13,
-      "keyword": "GTA6",
-      "category": "게임",
-      "score": 33,
-      "mentions": 3,
+      "rank": 8,
+      "keyword": "이순채",
+      "category": "연예",
+      "score": 55,
+      "mentions": 2,
       "sources": [
-        "dcinside",
+        "dogdrip",
         "inven"
       ],
-      "delta": -4,
-      "streak": 10,
+      "delta": 1,
+      "streak": 4,
       "spark": [
-        36,
-        31,
-        21,
-        21,
-        21,
-        19,
-        46,
-        19,
-        82,
-        33
+        39,
+        34,
+        40,
+        55
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "싱글벙글 gta6에서 번 돈을 진짜로 준다고?",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484809",
-          "source": "dcinside"
+          "title": "이순채 이삭 조회수가 미쳤다고 말나오는 이유 ㄷ",
+          "url": "https://www.dogdrip.net/738559450",
+          "source": "dogdrip"
         },
         {
-          "title": "GTA 6 고티 못받았다 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484847",
+          "title": "1시간 전에 올라온 이순채 영상 근황.jpg",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4362298",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "고향사랑기부금",
+      "category": "시사",
+      "score": 55,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": 1,
+      "streak": 2,
+      "spark": [
+        37,
+        55
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 10,
+      "keyword": "빌런",
+      "category": "게임",
+      "score": 54,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        54
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "주차 빌런 참교육 중",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053322",
+          "source": "bobaedream"
+        },
+        {
+          "title": "장례식 빌런 좃소 인사팀장됐나",
+          "url": "https://www.inven.co.kr/board/maple/5974/7499401",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 47,
+      "mentions": 3,
+      "sources": [
+        "dogdrip"
+      ],
+      "delta": -4,
+      "streak": 6,
+      "spark": [
+        52,
+        47,
+        100,
+        38,
+        0,
+        0,
+        100,
+        100,
+        34,
+        100,
+        96,
+        47
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "AI로 난리난 슬레이 더 스파이어 갤러리",
+          "url": "https://www.dogdrip.net/738563211",
+          "source": "dogdrip"
+        },
+        {
+          "title": "Ai가 로그라이크 덱빌딩 겜에 미치는 영향",
+          "url": "https://www.dogdrip.net/738581578",
+          "source": "dogdrip"
+        },
+        {
+          "title": "ai로 대가리가 깨져버린 슬더스 유저들..",
+          "url": "https://www.dogdrip.net/738578965",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "로스트아크",
+      "category": "게임",
+      "score": 41,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        21,
+        18,
+        16,
+        20,
+        0,
+        13,
+        12,
+        0,
+        0,
+        18,
+        0,
+        41
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "결국 뱅크런 \"로아 파산수순\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484907",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "keyword": "제주도",
+      "category": "시사",
+      "score": 39,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        39
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "제주도 렌터카 알바 경험담. jpg",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053338",
+          "source": "bobaedream"
+        },
+        {
+          "title": "중국인 '바글바글'한 제주도... '무사증' 폐지론에 현지선 \"능사 아냐\", 왜?",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484903",
           "source": "dcinside"
         }
       ]
@@ -421,13 +430,13 @@
       "rank": 14,
       "keyword": "다나",
       "category": "게임",
-      "score": 29,
+      "score": 38,
       "mentions": 7,
       "sources": [
         "inven"
       ],
-      "delta": -1,
-      "streak": 7,
+      "delta": 0,
+      "streak": 8,
       "spark": [
         21,
         20,
@@ -435,7 +444,8 @@
         16,
         18,
         28,
-        29
+        29,
+        38
       ],
       "sensitive": false,
       "samples": [
@@ -458,161 +468,117 @@
     },
     {
       "rank": 15,
-      "keyword": "정청래",
-      "category": "시사",
-      "score": 23,
+      "keyword": "소유무소유",
+      "category": "기타",
+      "score": 27,
       "mentions": 3,
       "sources": [
         "bobaedream"
       ],
-      "delta": -7,
-      "streak": 9,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        53,
-        58,
-        18,
-        47,
-        21,
-        23,
-        30,
-        35,
-        23
+        27
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "소유무소유 지능이 얼마나 낮나 알아보자",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053306",
+          "source": "bobaedream"
+        },
+        {
+          "title": "소유무소유가 역겨운 이유",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053355",
+          "source": "bobaedream"
+        },
+        {
+          "title": "친목질 자백하는 소유무소유",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053360",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "keyword": "털천지",
+      "category": "시사",
+      "score": 20,
+      "mentions": 3,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        20
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 16,
-      "keyword": "구자욱",
-      "category": "야구",
-      "score": 22,
-      "mentions": 3,
+      "rank": 17,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 19,
+      "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": -1,
-      "streak": 5,
+      "delta": -3,
+      "streak": 11,
       "spark": [
-        14,
-        12,
-        14,
+        36,
+        31,
         21,
-        22
+        21,
+        21,
+        19,
+        46,
+        19,
+        82,
+        33,
+        19
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "크보라이브) 삼성 구자욱 4년 200억 / 6년 250억 제시",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484819",
+          "title": "GTA 6 고티 못받았다 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484847",
           "source": "dcinside"
         },
         {
-          "title": "구자욱은 벌써부터 내년 지타입갤하노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484777",
-          "source": "dcinside"
-        },
-        {
-          "title": "구자욱 첫만남전에 이미 ssg행 마음 굳혔다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484750",
+          "title": "싱글벙글 gta6에서 번 돈을 진짜로 준다고?",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484809",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 17,
-      "keyword": "이재명",
+      "rank": 18,
+      "keyword": "일본",
       "category": "시사",
       "score": 17,
       "mentions": 2,
       "sources": [
-        "bobaedream"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        54,
-        100,
-        25,
-        23,
-        0,
-        21,
-        24,
-        22,
-        18,
-        0,
-        0,
-        17
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 18,
-      "keyword": "중국",
-      "category": "시사",
-      "score": 11,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        22,
-        0,
-        0,
-        7,
-        0,
-        8,
-        16,
-        0,
-        0,
-        0,
-        11
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "아모데이 \"중국 참여시 전 세계 ai개발 일시중단 검토해야\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484706",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 19,
-      "keyword": "미국",
-      "category": "시사",
-      "score": 7,
-      "mentions": 2,
-      "sources": [
+        "clien",
         "dcinside"
       ],
-      "delta": -6,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        11,
-        0,
-        0,
-        0,
-        0,
-        8,
-        0,
-        0,
-        27,
-        7
+        17
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "미국 빽보이피자영상 수상한점",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484759",
-          "source": "dcinside"
+          "title": "일본 경제가 심상치 않네요. (GDP -0.8%)",
+          "url": "https://www.clien.net/service/board/park/19304196",
+          "source": "clien"
         },
         {
-          "title": "싱글벙글 미국이 사람이 죽어가도 안 도와주는 이유..",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484833",
+          "title": "백반 (Japan)",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484855",
           "source": "dcinside"
         }
       ]
