@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-12-07T02:10:21.244Z",
+  "generatedAt": "2026-12-08T06:56:51.761Z",
   "events": [
-    {
-      "id": "cf1a91059c0a49159dde",
-      "title": "Next Week on XBOX: New Games for November 23 to 27",
-      "category": "게임",
-      "tags": [
-        "주간 코너",
-        "예정작"
-      ],
-      "series": "Next Week on XBOX",
-      "startsAt": "2026-11-23T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "release-window",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/11/20/next-week-on-xbox-new-games-for-november-23-to-27/",
-      "reason": "공식 게시물에서 11월 23일부터 27일까지의 XBOX 신규 게임 일정을 언급한다."
-    },
     {
       "id": "11f59bcbc041d14e10b2",
       "title": "Next Week on XBOX: New Games for November 30 to December 4",
@@ -387,17 +369,13 @@
     {
       "id": "52a66552fc763a31ed44",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "titleKo": "F1 ACADEMY 애플TV 미국 방영",
+      "titleKo": "Apple TV, F1 ACADEMY 스트리밍 시작",
       "category": "테크",
-      "tags": [
-        "Apple TV",
-        "F1 ACADEMY",
-        "스트리밍"
-      ],
+      "tags": [],
       "series": "F1 ACADEMY",
       "startsAt": "2027-01-01T12:00:00+09:00",
       "timeTbd": true,
-      "eventMode": "scheduled",
+      "eventMode": "release-window",
       "datePrecision": "date",
       "confidence": "expected",
       "source": "Apple Newsroom",
@@ -444,6 +422,26 @@
       "reason": "Vindictus: Defying Fate가 내년에 PS5로 온다고 발표했다."
     },
     {
+      "id": "18911932d4d1f6aac7fc",
+      "title": "UFC Fight Night: Rodriguez vs Garcia (1월 16일)",
+      "titleKo": "UFC Fight Night: Rodriguez vs Garcia",
+      "category": "격투기",
+      "tags": [
+        "UFC",
+        "MMA",
+        "Fight Night"
+      ],
+      "series": "UFC Fight Night",
+      "startsAt": "2027-01-16T00:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "UFC",
+      "sourceUrl": "https://www.ufc.com/index.php/news/action-packed-main-event-yair-rodriguez-vs-steve-garcia-headlines-ufc-return-to-dallas-texas",
+      "reason": "UFC 공식 기사에 ‘Saturday, January 16, 2027’ 개최 날짜가 명시되어 있음."
+    },
+    {
       "id": "d3c75719c0c3d5707c8a",
       "title": "UFC 파이트 나이트: 로드리게즈 vs 가르시아(댈러스)",
       "category": "격투기",
@@ -465,24 +463,24 @@
       "reason": "UFC 공식 뉴스에서 해당 대회가 ‘Saturday, January 16, 2027’(댈러스)로 명시됨."
     },
     {
-      "id": "f5dd9e9f651c5566c39f",
-      "title": "UFC Fight Night: Brady vs Bonfim — 1/23/2027",
+      "id": "8d35765a03179b0441e4",
+      "title": "UFC Fight Night: Brady vs Bonfim (1월 23일)",
       "titleKo": "UFC Fight Night: Brady vs Bonfim",
       "category": "격투기",
       "tags": [
-        "UFC Fight Night",
-        "Meta APEX",
-        "Las Vegas"
+        "UFC",
+        "MMA",
+        "Fight Night"
       ],
-      "series": "UFC",
-      "startsAt": "2027-01-23T12:00:00+09:00",
+      "series": "UFC Fight Night",
+      "startsAt": "2027-01-23T00:00:00+09:00",
       "timeTbd": true,
       "eventMode": "scheduled",
       "datePrecision": "date",
       "confidence": "confirmed",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/news/exciting-welterweight-tilt-between-5-sean-brady-and-6-gabriel-bonfim-headlines-first-meta-apex",
-      "reason": "UFC 공식 기사에 UFC Fight Night: Brady vs Bonfim 개최일이 2027년 1월 23일(토)로 명시되어 있음(시간 미공개)."
+      "reason": "UFC 공식 기사에 ‘Saturday, January 23’(2027) 개최 날짜가 명시되어 있음."
     },
     {
       "id": "ad0f5ccbfd2279dbae69",
@@ -616,24 +614,24 @@
       "reason": "원문에서 Muramasa: Revenant Blades가 2027년 2월 4일 출시된다고 명시합니다."
     },
     {
-      "id": "e592158e96263bd448da",
-      "title": "UFC 파이트 나이트 시드니: Salkilld vs Saint Denis",
+      "id": "347e7b24d0523c89f234",
+      "title": "UFC Fight Night Sydney (2월 7일)",
+      "titleKo": "UFC Fight Night Sydney",
       "category": "격투기",
       "tags": [
         "UFC",
         "MMA",
-        "Fight Night",
-        "호주 시드니"
+        "Fight Night"
       ],
       "series": "UFC Fight Night",
-      "startsAt": "2027-02-07T14:00:00+09:00",
-      "timeTbd": false,
+      "startsAt": "2027-02-07T00:00:00+09:00",
+      "timeTbd": true,
       "eventMode": "scheduled",
-      "datePrecision": "time",
+      "datePrecision": "date",
       "confidence": "confirmed",
       "source": "UFC",
-      "sourceUrl": "https://www.ufc.com/sydney",
-      "reason": "주최사 UFC 공식 지역 페이지에 2027-02-07(일요일 7 February 2027) 개최가 명시돼 있음."
+      "sourceUrl": "https://jp.ufc.com/news/octagon-returns-down-under-ufc-fight-night-sydney-sunday-february-7",
+      "reason": "UFC 공식(일본 UFC) 기사에 ‘Sunday 7 February 2027’ 개최 날짜가 명시되어 있음."
     },
     {
       "id": "8f702cd428b923ad7a08",
@@ -695,48 +693,45 @@
       "reason": "ONE 공식 기사에 ‘March 20’ 개최일이 명시됨."
     },
     {
-      "id": "e04364a857fecf2e9455",
-      "title": "ROAD FC 2027 Opener — March 21, 2027",
-      "titleKo": "ROAD FC 2027 개막전",
+      "id": "8b81c38ad38b3cb33537",
+      "title": "Goobne ROAD FC 080 (3월 21일)",
+      "titleKo": "Goobne ROAD FC 080",
       "category": "격투기",
       "tags": [
         "ROAD FC",
-        "한국",
-        "세울",
-        "Jangchung Arena",
-        "MMA"
+        "MMA",
+        "ROAD FC 080"
       ],
       "series": "ROAD FC",
-      "startsAt": "2027-03-21T12:00:00+09:00",
+      "startsAt": "2027-03-21T00:00:00+09:00",
       "timeTbd": true,
       "eventMode": "scheduled",
       "datePrecision": "date",
       "confidence": "confirmed",
       "source": "ROAD FC",
       "sourceUrl": "https://www.roadfc.com/main/news/news_view.php?key=JTI1MjUzRFVqTnhBVE0%3D",
-      "reason": "공식 뉴스에서 ROAD FC 2027 스케줄을 2027년 3월 21일(일) 서울 장충체육관에서 연다고 명시됨."
+      "reason": "ROAD FC 공식 뉴스에 ‘Sunday, March 21, 2027’(Seoul, Jangchung Arena) 일정이 명시되어 있음."
     },
     {
-      "id": "719c9ff2811df1782da1",
-      "title": "ONE: Qatar (도하)",
-      "titleKo": "ONE: Qatar (도하)",
+      "id": "2615aede72d5dfb5679a",
+      "title": "ONE: Qatar (3월 26일)",
+      "titleKo": "ONE: Qatar",
       "category": "격투기",
       "tags": [
         "ONE Championship",
         "MMA",
         "Muay Thai",
-        "킥복싱",
-        "서브미션 그래플링"
+        "Kickboxing"
       ],
       "series": "ONE Championship",
-      "startsAt": "2027-03-26T12:00:00+09:00",
+      "startsAt": "2027-03-26T00:00:00+09:00",
       "timeTbd": true,
       "eventMode": "scheduled",
       "datePrecision": "date",
       "confidence": "confirmed",
       "source": "ONE Championship",
       "sourceUrl": "https://www.onefc.com/events/one-qatar",
-      "reason": "공식 ONE Championship 이벤트 페이지에 ‘Friday, March 26, 2027’로 날짜가 명시됨(시간은 미정)."
+      "reason": "ONE 공식 이벤트 페이지에 ‘Friday, March 26, 2027’ 개최 날짜가 명시되어 있음."
     },
     {
       "id": "dd0a32b34a26cd8a6a9b",
