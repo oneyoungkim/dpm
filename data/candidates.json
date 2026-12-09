@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:56:51.761Z",
+  "generatedAt": "2026-12-09T05:13:22.029Z",
   "events": [
     {
       "id": "11f59bcbc041d14e10b2",
@@ -214,6 +214,26 @@
       "reason": "Timeless Treasures Collector’s Pack과 1.1 업데이트가 12월 8일 출시된다고 안내한다."
     },
     {
+      "id": "7630e7d78dd5555db742",
+      "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+      "titleKo": "삼성, Modexus 인수로 데이터센터 냉각 확대",
+      "category": "테크",
+      "tags": [
+        "인수합병",
+        "Modexus",
+        "데이터센터 냉각"
+      ],
+      "series": "Samsung Global Newsroom",
+      "startsAt": "2026-12-09T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Samsung Global Newsroom",
+      "sourceUrl": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "reason": "삼성이 데이터센터 냉각 사업 확장을 위해 Modexus 인수 합의 소식을 발표했다."
+    },
+    {
       "id": "c51e1138c80bc4d34a95",
       "title": "지능형 아이웨어(Intelligent Eyewear) 라인업 출시",
       "category": "테크",
@@ -287,6 +307,26 @@
       "source": "ONE Championship",
       "sourceUrl": "https://www.onefc.com/news/one-championship-returns-to-china-with-one-174-shanghai-on-december-12",
       "reason": "공식 ONE 기사에 ‘Saturday, December 12’로 개최 날짜가 명시됨(시간은 미정)."
+    },
+    {
+      "id": "b08f59ff33ffc9816859",
+      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+      "titleKo": "Sneaky Sasquatch 연말 업데이트 공개",
+      "category": "게임",
+      "tags": [
+        "Apple Arcade",
+        "Sneaky Sasquatch",
+        "업데이트"
+      ],
+      "series": "Apple Arcade",
+      "startsAt": "2026-12-15T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "Apple Newsroom",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+      "reason": "Apple Arcade의 Sneaky Sasquatch 연말 업데이트가 12월 15일 공개된다고 밝혔다."
     },
     {
       "id": "c6f47e7520af0c6a03b6",
