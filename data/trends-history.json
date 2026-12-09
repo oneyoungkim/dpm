@@ -1,143 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-04T05:31:46.642Z",
-      "keywords": [
-        {
-          "keyword": "젠슨황",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "코스프레",
-          "rank": 2,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 3,
-          "score": 41,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 4,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "이슬람 청년",
-          "rank": 5,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "세무냥이",
-          "rank": 6,
-          "score": 32,
-          "sensitive": true
-        },
-        {
-          "keyword": "김세의",
-          "rank": 7,
-          "score": 30,
-          "sensitive": true
-        },
-        {
-          "keyword": "조은혜",
-          "rank": 8,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "윤석열",
-          "rank": 9,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "고양이",
-          "rank": 10,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "지하철",
-          "rank": 11,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "K팝",
-          "rank": 12,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "AGF",
-          "rank": 13,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "한중일",
-          "rank": 14,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "명조",
-          "rank": 15,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "라오",
-          "rank": 16,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "100일의 거짓말",
-          "rank": 17,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "림버스",
-          "rank": 18,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "반명",
-          "rank": 19,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 20,
-          "score": 11,
-          "sensitive": true
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 21,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "니케",
-          "rank": 22,
-          "score": 9,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-04T07:31:54.784Z",
       "keywords": [
         {
@@ -6194,6 +6057,77 @@
           "keyword": "중국",
           "rank": 33,
           "score": 9,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-09T00:32:22.520Z",
+      "keywords": [
+        {
+          "keyword": "민주당",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "한준호",
+          "rank": 2,
+          "score": 85,
+          "sensitive": true
+        },
+        {
+          "keyword": "파혼",
+          "rank": 3,
+          "score": 80,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 4,
+          "score": 77,
+          "sensitive": false
+        },
+        {
+          "keyword": "흑백요리사",
+          "rank": 5,
+          "score": 72,
+          "sensitive": false
+        },
+        {
+          "keyword": "원태인",
+          "rank": 6,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 7,
+          "score": 37,
+          "sensitive": true
+        },
+        {
+          "keyword": "정국",
+          "rank": 8,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 9,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 10,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "오버워치",
+          "rank": 11,
+          "score": 21,
           "sensitive": false
         }
       ]
