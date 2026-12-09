@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:32:05.043Z",
+  "generatedAt": "2026-12-09T09:32:01.559Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 64,
+      "posts": 60,
       "ok": true
     },
     {
@@ -40,14 +40,14 @@
       "id": "dogdrip",
       "name": "개드립",
       "url": "https://www.dogdrip.net/dogdrip?sort_index=popular",
-      "posts": 39,
+      "posts": 40,
       "ok": true
     },
     {
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 18,
+      "posts": 26,
       "ok": true
     }
   ],
@@ -57,16 +57,15 @@
       "keyword": "한준호",
       "category": "시사",
       "score": 100,
-      "mentions": 10,
+      "mentions": 9,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
       "delta": 0,
-      "streak": 31,
+      "streak": 32,
       "spark": [
-        88,
         71,
         66,
         52,
@@ -77,6 +76,7 @@
         100,
         85,
         100,
+        100,
         100
       ],
       "sensitive": true,
@@ -84,66 +84,129 @@
     },
     {
       "rank": 2,
-      "keyword": "조두순",
-      "category": "기타",
-      "score": 36,
-      "mentions": 3,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 40,
+      "mentions": 7,
       "sources": [
         "bobaedream",
         "dcinside",
+        "inven",
+        "ruliweb"
+      ],
+      "delta": 5,
+      "streak": 8,
+      "spark": [
+        17,
+        12,
+        25,
+        27,
+        26,
+        11,
+        23,
+        40
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "일본 ㅈ 된 근황",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053708",
+          "source": "bobaedream"
+        },
+        {
+          "title": "싱글벙글 한일 공모전에서 한국인이 1등하자 제외시킨 일본",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485347",
+          "source": "dcinside"
+        },
+        {
+          "title": "의외로 일본에 수출한 것.mp4",
+          "url": "https://www.inven.co.kr/board/maple/5974/7502182",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "keyword": "김종민",
+      "category": "연예",
+      "score": 38,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
         "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        36
+        38
       ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 3,
-      "keyword": "정청래",
-      "category": "시사",
-      "score": 35,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        21,
-        23,
-        30,
-        35,
-        23,
-        94,
-        31,
-        49,
-        57,
-        0,
-        57,
-        35
-      ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "김종민 논란이 이해 안 간다는 X유저",
+          "url": "https://www.dogdrip.net/738813757",
+          "source": "dogdrip"
+        },
+        {
+          "title": "김종민 논란이 이해 안 간다는 X유저",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053754",
+          "source": "bobaedream"
+        },
+        {
+          "title": "임신한 아내 우유 사와달란 부탁을 거절한 김종민 논란..jpg",
+          "url": "https://www.dogdrip.net/738816667",
+          "source": "dogdrip"
+        }
+      ]
     },
     {
       "rank": 4,
-      "keyword": "AI",
-      "category": "테크",
+      "keyword": "마라톤",
+      "category": "게임",
       "score": 34,
-      "mentions": 7,
+      "mentions": 3,
       "sources": [
-        "clien",
+        "dcinside",
+        "inven",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        100,
+        34
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "마라톤 - 신규 PVE / 데스매치 모드",
+          "url": "https://bbs.ruliweb.com/best/board/300001/read/2367929",
+          "source": "ruliweb"
+        },
+        {
+          "title": "욕먹어도 마라톤 왜 개최하는지알겠네 ㅋㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4365010",
+          "source": "inven"
+        },
+        {
+          "title": "마라톤 대규모 업뎃 후기.hugi",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485508",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 31,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": -3,
+      "streak": 2,
+      "spark": [
         100,
         34,
         100,
@@ -154,7 +217,8 @@
         41,
         77,
         0,
-        34
+        34,
+        31
       ],
       "sensitive": false,
       "samples": [
@@ -164,67 +228,30 @@
           "source": "ruliweb"
         },
         {
-          "title": "AI와 창작에 대한 생각",
-          "url": "https://www.clien.net/service/board/park/19304789",
-          "source": "clien"
-        },
-        {
-          "title": "슬더스 AI가 먹인 빨간약 요약하면",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77677008",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "김유정",
-      "category": "연예",
-      "score": 28,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 4,
-      "streak": 2,
-      "spark": [
-        28,
-        28
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "대한독립 외치고 일본 간 김유정",
-          "url": "https://www.dogdrip.net/738761099",
-          "source": "dogdrip"
-        },
-        {
-          "title": "\"대한독립만세\" 외쳤던 김유정, 일본 여행 즐겼나...'100일의 거짓말' 종영 직후 뜻밖의 업로드",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485404",
+          "title": "존 카맥 : AI 반대의 동기가 진심으로 궁금하다.",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485343",
           "source": "dcinside"
         },
         {
-          "title": "김유정 의외의 문신 ㄷㄷ.jpg",
-          "url": "https://www.dogdrip.net/738766389",
-          "source": "dogdrip"
+          "title": "마비m)ai) 셀카프롬프트 잘 먹혀서 계속 우리는 중",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77674584",
+          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 6,
       "keyword": "둠스데이",
-      "category": "연예",
-      "score": 27,
+      "category": "게임",
+      "score": 30,
       "mentions": 2,
       "sources": [
-        "clien",
-        "dogdrip"
+        "dogdrip",
+        "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -2,
+      "streak": 2,
       "spark": [
-        23,
-        0,
         33,
         16,
         0,
@@ -234,7 +261,8 @@
         0,
         0,
         0,
-        27
+        27,
+        30
       ],
       "sensitive": false,
       "samples": [
@@ -244,189 +272,25 @@
           "source": "dogdrip"
         },
         {
-          "title": "둠스데이가 마블 명예 회복의 신호탄이 될까요?",
-          "url": "https://www.clien.net/service/board/park/19304773",
-          "source": "clien"
+          "title": "이번 둠스데이를 안볼 수 없는 개인적인 이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77678280",
+          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 7,
-      "keyword": "GTA6",
-      "category": "게임",
-      "score": 25,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        19,
-        46,
-        19,
-        82,
-        33,
-        19,
-        14,
-        45,
-        28,
-        0,
-        0,
-        25
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "GTA6)몸은 아저씨라도 두뇌는 어린이!",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77676986",
-          "source": "ruliweb"
-        },
-        {
-          "title": "진지하게 gta6보다 구토겜이 더 재밌음",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485463",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "커피",
-      "category": "기타",
-      "score": 24,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "어제부터 계속되는 커피 맛알못 논쟁",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77673577",
-          "source": "ruliweb"
-        },
-        {
-          "title": "쿠폰 주며 \"커피 줘\", 직원 몰래 도장 꾹꾹.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485492",
-          "source": "dcinside"
-        },
-        {
-          "title": "커피 산미 때문에 싸우는 사람들.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77673802",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 23,
-      "mentions": 5,
-      "sources": [
-        "bobaedream",
-        "dcinside",
-        "inven",
-        "ruliweb"
-      ],
-      "delta": 3,
-      "streak": 7,
-      "spark": [
-        17,
-        12,
-        25,
-        27,
-        26,
-        11,
-        23
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "일본 ㅈ 된 근황",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053708",
-          "source": "bobaedream"
-        },
-        {
-          "title": "\"일본 국민들이 가짜뉴스 만큼이나 싫어하는거.\"",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77677139",
-          "source": "ruliweb"
-        },
-        {
-          "title": "한국경제 무시하던 일본... \"이제는 일본이 각오해야\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485486",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "keyword": "러닝",
-      "category": "게임",
-      "score": 22,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        22
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 11,
-      "keyword": "중딩",
-      "category": "기타",
-      "score": 22,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        22
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "부모님 인생 난이도 상승 시켜버린 중딩",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053692",
-          "source": "bobaedream"
-        },
-        {
-          "title": "5호선 중딩 레전드 영상",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77677024",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 12,
       "keyword": "이삭토스트",
       "category": "기타",
-      "score": 21,
+      "score": 30,
       "mentions": 3,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": -7,
-      "streak": 2,
+      "delta": 2,
+      "streak": 3,
       "spark": [
-        52,
         47,
         100,
         0,
@@ -437,7 +301,8 @@
         48,
         0,
         44,
-        21
+        21,
+        30
       ],
       "sensitive": false,
       "samples": [
@@ -459,142 +324,130 @@
       ]
     },
     {
-      "rank": 13,
-      "keyword": "조희대",
+      "rank": 8,
+      "keyword": "총격전",
       "category": "시사",
-      "score": 21,
+      "score": 28,
       "mentions": 2,
       "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        37,
-        0,
-        21
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 14,
-      "keyword": "존 카맥",
-      "category": "테크",
-      "score": 20,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
+        "dogdrip",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        20
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "존 카맥: AI에 반대하는 사람들의 동기가 궁금하다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77675829",
-          "source": "ruliweb"
-        },
-        {
-          "title": "존 카맥 : AI 반대의 동기가 진심으로 궁금하다.",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485343",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "keyword": "슬더스",
-      "category": "게임",
-      "score": 19,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        20,
-        23,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        19
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "슬더스 AI가 먹인 빨간약 요약하면",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77677008",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "keyword": "대전 강도살인",
-      "category": "시사",
-      "score": 18,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        18
+        28
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 17,
-      "keyword": "한동훈",
-      "category": "시사",
-      "score": 16,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        32,
-        0,
-        0,
-        16,
-        16
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 18,
-      "keyword": "구자욱",
-      "category": "야구",
-      "score": 14,
+      "rank": 9,
+      "keyword": "김유정",
+      "category": "연예",
+      "score": 26,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
+      "delta": -5,
+      "streak": 3,
+      "spark": [
+        28,
+        28,
+        26
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "김유정 의외의 문신 ㄷㄷ.jpg",
+          "url": "https://www.dogdrip.net/738766389",
+          "source": "dogdrip"
+        },
+        {
+          "title": "\"대한독립만세\" 외쳤던 김유정, 일본 여행 즐겼나...'100일의 거짓말' 종영 직후 뜻밖의 업로드",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485404",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 25,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": -4,
+      "streak": 2,
+      "spark": [
+        46,
+        19,
+        82,
+        33,
+        19,
+        14,
+        45,
+        28,
+        0,
+        0,
+        25,
+        25
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "진지하게 gta6보다 구토겜이 더 재밌음",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485463",
+          "source": "dcinside"
+        },
+        {
+          "title": "GTA6 수능냥이 버젼",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77677764",
+          "source": "ruliweb"
+        },
+        {
+          "title": "GTA6 수능냥이 ver",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77676349",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "이마트",
+      "category": "시사",
+      "score": 24,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
       "delta": null,
       "streak": 1,
       "spark": [
-        14,
+        24
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 12,
+      "keyword": "구자욱",
+      "category": "야구",
+      "score": 23,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 2,
+      "streak": 2,
+      "spark": [
         12,
         14,
         21,
@@ -605,7 +458,8 @@
         0,
         0,
         0,
-        14
+        14,
+        23
       ],
       "sensitive": false,
       "samples": [
@@ -618,49 +472,68 @@
           "title": "칩)그냥 구자욱 설명서 쓰고 가겠음",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485371",
           "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 19,
-      "keyword": "부부",
-      "category": "시사",
-      "score": 14,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "도로 중앙을 걷고 있던 부부",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053706",
-          "source": "bobaedream"
         },
         {
-          "title": "취향은 정반대인 이효리 부부가 잘 맞는 이유.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485349",
+          "title": "사실 구자욱 뉴스 나왔어",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485512",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 20,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 11,
-      "mentions": 4,
+      "rank": 13,
+      "keyword": "박지원",
+      "category": "연예",
+      "score": 23,
+      "mentions": 2,
       "sources": [
-        "ruliweb"
+        "clien",
+        "dcinside"
       ],
       "delta": null,
       "streak": 1,
+      "spark": [
+        23
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 14,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 22,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": 10,
+      "streak": 2,
+      "spark": [
+        100,
+        28,
+        28,
+        0,
+        100,
+        0,
+        6,
+        22
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 15,
+      "keyword": "블루아카이브",
+      "category": "게임",
+      "score": 20,
+      "mentions": 8,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": 3,
+      "streak": 2,
       "spark": [
         12,
         14,
@@ -672,124 +545,236 @@
         12,
         0,
         0,
-        11
+        11,
+        20
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "블루아카)칸나는....야하지....",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77677028",
+          "title": "블루아카)이격받은 시미코 근황 ㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77678200",
           "source": "ruliweb"
         },
         {
-          "title": "블루아카] 밀레니엄에 간 칸나",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77676935",
+          "title": "블루아카) 시미코 근황 .magical",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77678140",
           "source": "ruliweb"
         },
         {
-          "title": "블루아카,ai,kv) 칙칙폭폭",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77664028",
+          "title": "블루아카) 코코로의 위험 농도가 너무 짙다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77678214",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 21,
-      "keyword": "조국",
-      "category": "시사",
-      "score": 11,
-      "mentions": 4,
+      "rank": 16,
+      "keyword": "오토바이",
+      "category": "자동차",
+      "score": 17,
+      "mentions": 2,
       "sources": [
-        "bobaedream"
+        "bobaedream",
+        "dcinside"
       ],
-      "delta": -6,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        18,
-        11
+        17
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 22,
-      "keyword": "메이플스토리",
-      "category": "게임",
-      "score": 8,
+      "rank": 17,
+      "keyword": "김장훈",
+      "category": "연예",
+      "score": 17,
       "mentions": 2,
       "sources": [
-        "inven"
-      ],
-      "delta": -3,
-      "streak": 4,
-      "spark": [
-        11,
-        29,
-        10,
-        8
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "메이플 -완-",
-          "url": "https://www.inven.co.kr/board/maple/5974/7502648",
-          "source": "inven"
-        },
-        {
-          "title": "나도 메이플 걍 접음",
-          "url": "https://www.inven.co.kr/board/maple/5974/7501112",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 23,
-      "keyword": "중국인",
-      "category": "시사",
-      "score": 6,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
+        "dcinside",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        10,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        6
+        17
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "호텔 숙박에 1억 2천만원 쓴다는 기부천사 김장훈.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485399",
+          "source": "dcinside"
+        },
+        {
+          "title": "'200억 기부' 김장훈 \"난 숭고하지 않아, 하루 4백만원 美 호텔 1억2천",
+          "url": "https://bbs.ruliweb.com/best/board/300446/read/3835427",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "keyword": "조국",
+      "category": "시사",
+      "score": 15,
+      "mentions": 5,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": 3,
+      "streak": 3,
+      "spark": [
+        18,
+        11,
+        15
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 24,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 6,
-      "mentions": 2,
+      "rank": 19,
+      "keyword": "케어",
+      "category": "게임",
+      "score": 15,
+      "mentions": 4,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        15
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "기사 2차케어 사냥, 쟁 체감",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/775101",
+          "source": "inven"
+        },
+        {
+          "title": "기사 2주차 케어 주관적 후기..",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/775022",
+          "source": "inven"
+        },
+        {
+          "title": "이딴게 기사 2차케어?ㅋㅋㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/lineagem/5019/774887",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "keyword": "소유무소유",
+      "category": "연예",
+      "score": 13,
+      "mentions": 5,
       "sources": [
         "bobaedream"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        100,
-        28,
-        28,
+        27,
         0,
-        100,
         0,
-        6
+        0,
+        0,
+        0,
+        0,
+        13
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "소유무소유 생각보다........더 모지리였음",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053752",
+          "source": "bobaedream"
+        },
+        {
+          "title": "소유무소유가 나한테 자주 긁히는 이유",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053746",
+          "source": "bobaedream"
+        },
+        {
+          "title": "소유무소유가 조구기를 물고 빤지 5년 넘은듯",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053741",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "keyword": "트릭컬",
+      "category": "게임",
+      "score": 10,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        12,
+        19,
+        13,
+        0,
+        0,
+        0,
+        10
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "트릭컬) 에르핀이 기사수여 해주는 거 진짜 멋있다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77677832",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬) 제군들, 나는 요리가 좋다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77678123",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "keyword": "중국",
+      "category": "시사",
+      "score": 5,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        11,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        5
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "중국 여캠 수준",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77678175",
+          "source": "ruliweb"
+        },
+        {
+          "title": "중국 간호사 게임 AI",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77678146",
+          "source": "ruliweb"
+        }
+      ]
     }
   ],
   "fmkoreaSearch": null
