@@ -1,143 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-04T07:31:54.784Z",
-      "keywords": [
-        {
-          "keyword": "윤석열",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 2,
-          "score": 49,
-          "sensitive": false
-        },
-        {
-          "keyword": "주우재",
-          "rank": 3,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 4,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "세무냥이",
-          "rank": 5,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "오픈AI",
-          "rank": 6,
-          "score": 37,
-          "sensitive": false
-        },
-        {
-          "keyword": "젠슨황",
-          "rank": 7,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "코스어",
-          "rank": 8,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "조은혜",
-          "rank": 9,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "김세의",
-          "rank": 10,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "AGF",
-          "rank": 11,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "둠스데이",
-          "rank": 12,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "코스프레",
-          "rank": 13,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "가세연",
-          "rank": 14,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "림버스",
-          "rank": 15,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "라오",
-          "rank": 16,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "인스타",
-          "rank": 17,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "주식",
-          "rank": 18,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 19,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 20,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 21,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 22,
-          "score": 11,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-04T09:31:57.886Z",
       "keywords": [
         {
@@ -6128,6 +5991,137 @@
           "keyword": "오버워치",
           "rank": 11,
           "score": 21,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-09T05:32:04.518Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "조국혁신당",
+          "rank": 2,
+          "score": 75,
+          "sensitive": true
+        },
+        {
+          "keyword": "정청래",
+          "rank": 3,
+          "score": 57,
+          "sensitive": true
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 4,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "조진웅",
+          "rank": 5,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "학폭",
+          "rank": 6,
+          "score": 34,
+          "sensitive": true
+        },
+        {
+          "keyword": "100일의 거짓말",
+          "rank": 7,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "수면장애",
+          "rank": 8,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "국정원",
+          "rank": 9,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "한일 공모전",
+          "rank": 10,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "김유정",
+          "rank": 11,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "노로바이러스",
+          "rank": 12,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "지성오",
+          "rank": 13,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "조개순두부칼국수",
+          "rank": 14,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "조국",
+          "rank": 15,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "성남",
+          "rank": 16,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 17,
+          "score": 16,
+          "sensitive": true
+        },
+        {
+          "keyword": "털렸다",
+          "rank": 18,
+          "score": 13,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본",
+          "rank": 19,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "부산",
+          "rank": 20,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 21,
+          "score": 10,
           "sensitive": false
         }
       ]
