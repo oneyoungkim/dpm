@@ -1,83 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-05T19:47:58.609Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "비트코인",
-          "rank": 2,
-          "score": 51,
-          "sensitive": false
-        },
-        {
-          "keyword": "대한민국",
-          "rank": 3,
-          "score": 40,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 4,
-          "score": 38,
-          "sensitive": true
-        },
-        {
-          "keyword": "소설",
-          "rank": 5,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "소방관",
-          "rank": 6,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "버튜버",
-          "rank": 7,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "AGF",
-          "rank": 8,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "원태인",
-          "rank": 9,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "박준용",
-          "rank": 10,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 11,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 12,
-          "score": 14,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-06T01:26:27.441Z",
       "keywords": [
         {
@@ -6266,6 +6189,167 @@
           "keyword": "이재명",
           "rank": 19,
           "score": 10,
+          "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-10T15:32:03.128Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 86,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 3,
+          "score": 82,
+          "sensitive": true
+        },
+        {
+          "keyword": "맥날",
+          "rank": 4,
+          "score": 72,
+          "sensitive": false
+        },
+        {
+          "keyword": "백종원",
+          "rank": 5,
+          "score": 47,
+          "sensitive": false
+        },
+        {
+          "keyword": "식비",
+          "rank": 6,
+          "score": 43,
+          "sensitive": false
+        },
+        {
+          "keyword": "원희",
+          "rank": 7,
+          "score": 43,
+          "sensitive": false
+        },
+        {
+          "keyword": "자영업자",
+          "rank": 8,
+          "score": 39,
+          "sensitive": false
+        },
+        {
+          "keyword": "구글",
+          "rank": 9,
+          "score": 37,
+          "sensitive": true
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 10,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "엔카",
+          "rank": 11,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "성동일",
+          "rank": 12,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "폴란드",
+          "rank": 13,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "LA 푸드트럭",
+          "rank": 14,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "치이카와",
+          "rank": 15,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 16,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 17,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "소전2",
+          "rank": 18,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 19,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "명조",
+          "rank": 20,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 21,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "배틀그라운드",
+          "rank": 22,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "도로롱",
+          "rank": 23,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 24,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 25,
+          "score": 11,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본인",
+          "rank": 26,
+          "score": 9,
           "sensitive": true
         }
       ]
