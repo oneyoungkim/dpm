@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:13:22.029Z",
+  "generatedAt": "2026-12-10T09:07:07.771Z",
   "events": [
     {
       "id": "11f59bcbc041d14e10b2",
@@ -409,9 +409,14 @@
     {
       "id": "52a66552fc763a31ed44",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "titleKo": "Apple TV, F1 ACADEMY 스트리밍 시작",
+      "titleKo": "F1 ACADEMY™ 애플TV 미국 스트리밍",
       "category": "테크",
-      "tags": [],
+      "tags": [
+        "Apple TV",
+        "F1 ACADEMY",
+        "스트리밍",
+        "모터스포츠"
+      ],
       "series": "F1 ACADEMY",
       "startsAt": "2027-01-01T12:00:00+09:00",
       "timeTbd": true,
@@ -420,7 +425,7 @@
       "confidence": "expected",
       "source": "Apple Newsroom",
       "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
-      "reason": "F1 ACADEMY가 2027년부터 미국에서 Apple TV로 스트리밍된다고 발표했다."
+      "reason": "F1 ACADEMY가 2027년부터 미국에서 Apple TV로 스트리밍될 예정이다(구체 날짜 미기재)."
     },
     {
       "id": "8ca112b4eaebf59e92a6",
@@ -441,6 +446,47 @@
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/11/17/introducing-hounded-crafting-the-dog-adventure-coming-to-ps5-in-2027/",
       "reason": "Hounded가 PS5에 2027년에 출시된다고 예고한다."
+    },
+    {
+      "id": "57c6f3458b6a8893deea",
+      "title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
+      "titleKo": "Payday: Aces High PS VR2 2027 출시",
+      "category": "게임",
+      "tags": [
+        "Payday: Aces High",
+        "PS VR2",
+        "출시"
+      ],
+      "series": "Payday",
+      "startsAt": "2027-01-01T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
+      "reason": "Payday: Aces High가 PS VR2에 2027년 중 출시된다고 발표됐다."
+    },
+    {
+      "id": "3952f93fed8fc21aec58",
+      "title": "Salt and Sacrilege announced, coming to PS5 next year",
+      "titleKo": "Salt and Sacrilege PS5 출시 발표",
+      "category": "게임",
+      "tags": [
+        "Salt and Sanctuary",
+        "Salt and Sacrilege",
+        "PS5",
+        "출시"
+      ],
+      "series": "Salt and Sanctuary",
+      "startsAt": "2027-01-01T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
+      "reason": "Salt and Sacrilege가 ‘next year’로 PS5에 온다고 발표됐다."
     },
     {
       "id": "7149a949a2ad9050bdd0",
@@ -691,6 +737,26 @@
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/09/28/god-of-war-laufey-pre-orders-available-starting-september-29-editions-detailed/",
       "reason": "공식 글에서 God of War Laufey의 PS5 출시일이 2027년 2월 16일로 명시됐다."
+    },
+    {
+      "id": "da4a364cdf23c3f32a50",
+      "title": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
+      "titleKo": "Nickelodeon Cozy Adventures PS5 2027 봄 출시",
+      "category": "게임",
+      "tags": [
+        "Nickelodeon Cozy Adventures",
+        "PS5",
+        "출시"
+      ],
+      "series": "Nickelodeon Cozy Adventures",
+      "startsAt": "2027-03-01T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
+      "reason": "Nickelodeon Cozy Adventures가 PS5에 ‘Spring 2027’로 온다고 발표됐다."
     },
     {
       "id": "1657125ea0c6560295b8",
