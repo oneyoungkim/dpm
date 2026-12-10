@@ -1,167 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-05T05:31:40.985Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 2,
-          "score": 90,
-          "sensitive": true
-        },
-        {
-          "keyword": "AGF",
-          "rank": 3,
-          "score": 69,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 4,
-          "score": 64,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 5,
-          "score": 58,
-          "sensitive": false
-        },
-        {
-          "keyword": "연세대",
-          "rank": 6,
-          "score": 54,
-          "sensitive": false
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 7,
-          "score": 53,
-          "sensitive": true
-        },
-        {
-          "keyword": "이근",
-          "rank": 8,
-          "score": 52,
-          "sensitive": false
-        },
-        {
-          "keyword": "정청래",
-          "rank": 9,
-          "score": 51,
-          "sensitive": true
-        },
-        {
-          "keyword": "칼부림",
-          "rank": 10,
-          "score": 50,
-          "sensitive": true
-        },
-        {
-          "keyword": "지하철",
-          "rank": 11,
-          "score": 43,
-          "sensitive": true
-        },
-        {
-          "keyword": "출산",
-          "rank": 12,
-          "score": 40,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 13,
-          "score": 37,
-          "sensitive": false
-        },
-        {
-          "keyword": "니케",
-          "rank": 14,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "동물농장",
-          "rank": 15,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "아이폰",
-          "rank": 16,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "사기",
-          "rank": 17,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "마나미",
-          "rank": 18,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "그랜저",
-          "rank": 19,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "쇼케",
-          "rank": 20,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "범벅",
-          "rank": 21,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "리센느",
-          "rank": 22,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "김어준",
-          "rank": 23,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "중국",
-          "rank": 24,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "유시민",
-          "rank": 25,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 26,
-          "score": 9,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-05T07:31:54.534Z",
       "keywords": [
         {
@@ -6152,6 +5991,173 @@
           "keyword": "미국",
           "rank": 20,
           "score": 6,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-10T05:31:51.200Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "치이카와",
+          "rank": 2,
+          "score": 85,
+          "sensitive": false
+        },
+        {
+          "keyword": "맥도날드",
+          "rank": 3,
+          "score": 58,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 4,
+          "score": 58,
+          "sensitive": false
+        },
+        {
+          "keyword": "술집",
+          "rank": 5,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "이순채",
+          "rank": 6,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 7,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "장관",
+          "rank": 8,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 9,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "대통령",
+          "rank": 10,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 11,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "인스타",
+          "rank": 12,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "알중악마",
+          "rank": 13,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "림버스",
+          "rank": 14,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "명조",
+          "rank": 15,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 16,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "독도",
+          "rank": 17,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "이강인",
+          "rank": 18,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "건담",
+          "rank": 19,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "갤럭시",
+          "rank": 20,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "G90",
+          "rank": 21,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "페이커",
+          "rank": 22,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국인",
+          "rank": 23,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "블리자드",
+          "rank": 24,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "원신",
+          "rank": 25,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 26,
+          "score": 6,
+          "sensitive": false
+        },
+        {
+          "keyword": "인도",
+          "rank": 27,
+          "score": 5,
           "sensitive": false
         }
       ]
