@@ -1,137 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-05T01:31:46.576Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "AGF",
-          "rank": 2,
-          "score": 65,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 3,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "이사장님",
-          "rank": 4,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 5,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "비트코인",
-          "rank": 6,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "칼부림",
-          "rank": 7,
-          "score": 31,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 8,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "강경화",
-          "rank": 9,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "코스프레",
-          "rank": 10,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "백종원",
-          "rank": 11,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "이근",
-          "rank": 12,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 13,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "검도",
-          "rank": 14,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 15,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "강아지",
-          "rank": 16,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "아일릿",
-          "rank": 17,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "넥슨",
-          "rank": 18,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "리센느",
-          "rank": 19,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "미국",
-          "rank": 20,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 21,
-          "score": 5,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-05T03:31:57.936Z",
       "keywords": [
         {
@@ -6176,6 +6045,125 @@
           "keyword": "미국",
           "rank": 22,
           "score": 5,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-10T01:31:57.033Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 2,
+          "score": 74,
+          "sensitive": true
+        },
+        {
+          "keyword": "짐캐리",
+          "rank": 3,
+          "score": 59,
+          "sensitive": false
+        },
+        {
+          "keyword": "더쿠",
+          "rank": 4,
+          "score": 56,
+          "sensitive": false
+        },
+        {
+          "keyword": "넥슨",
+          "rank": 5,
+          "score": 54,
+          "sensitive": false
+        },
+        {
+          "keyword": "폴란드",
+          "rank": 6,
+          "score": 51,
+          "sensitive": false
+        },
+        {
+          "keyword": "폭행사건",
+          "rank": 7,
+          "score": 47,
+          "sensitive": true
+        },
+        {
+          "keyword": "테슬라",
+          "rank": 8,
+          "score": 45,
+          "sensitive": false
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 9,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 10,
+          "score": 41,
+          "sensitive": false
+        },
+        {
+          "keyword": "카리나",
+          "rank": 11,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "살인",
+          "rank": 12,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 13,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "건담",
+          "rank": 14,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "오한별",
+          "rank": 15,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "소닉",
+          "rank": 16,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 17,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "이강인",
+          "rank": 18,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "블리자드",
+          "rank": 19,
+          "score": 13,
           "sensitive": false
         }
       ]

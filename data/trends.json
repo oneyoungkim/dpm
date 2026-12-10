@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:31:46.974Z",
+  "generatedAt": "2026-12-10T01:31:57.033Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -12,14 +12,14 @@
       "id": "dcinside",
       "name": "디시인사이드",
       "url": "https://gall.dcinside.com/board/lists/?id=dcbest",
-      "posts": 99,
+      "posts": 98,
       "ok": true
     },
     {
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 64,
+      "posts": 63,
       "ok": true
     },
     {
@@ -54,18 +54,63 @@
   "keywords": [
     {
       "rank": 1,
-      "keyword": "한준호",
-      "category": "시사",
+      "keyword": "AI",
+      "category": "테크",
       "score": 100,
-      "mentions": 8,
+      "mentions": 4,
+      "sources": [
+        "bobaedream",
+        "clien",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        41,
+        77,
+        0,
+        34,
+        31,
+        6,
+        16,
+        22,
+        0,
+        0,
+        0,
+        100
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "AI가 언론사별로 학습이 되었나요??",
+          "url": "https://www.clien.net/service/board/park/19305105",
+          "source": "clien"
+        },
+        {
+          "title": "\"상담사 연결\" 숨기던 기업들, 고객이 AI 보내자 \"본인이 직접 하세요\"",
+          "url": "https://www.dogdrip.net/738913505",
+          "source": "dogdrip"
+        },
+        {
+          "title": "AI끼리 인간 이해 불가능 언어로 몰래 대화 ㄷㄷㄷ",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053916",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "keyword": "한준호",
+      "category": "연예",
+      "score": 74,
+      "mentions": 3,
       "sources": [
         "clien",
         "dcinside"
       ],
-      "delta": 0,
-      "streak": 38,
+      "delta": -1,
+      "streak": 39,
       "spark": [
-        100,
         100,
         85,
         100,
@@ -76,45 +121,17 @@
         100,
         100,
         100,
-        100
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 2,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 55,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 17,
-      "streak": 4,
-      "spark": [
-        85,
-        27,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        47,
-        24,
-        12,
-        55
+        100,
+        74
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 3,
-      "keyword": "이삭토스트",
+      "keyword": "짐캐리",
       "category": "연예",
-      "score": 46,
+      "score": 59,
       "mentions": 3,
       "sources": [
         "dogdrip",
@@ -123,63 +140,74 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        48,
-        0,
-        44,
-        21,
-        30,
-        23,
-        0,
-        0,
-        0,
-        0,
-        46
+        59
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "이삭토스트 이순채씨가 몰고 온 긍정적인 효과.jpg",
-          "url": "https://www.dogdrip.net/738851442",
-          "source": "dogdrip"
-        },
-        {
-          "title": "뜻밖의 이삭 토스트 수혜주",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683778",
+          "title": "짐캐리가 트루먼쇼를찍고도 남우주연상을못탄이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684581",
           "source": "ruliweb"
         },
         {
-          "title": "이삭토스트 본사 근황 ㄷㄷ",
-          "url": "https://www.dogdrip.net/738904983",
+          "title": "2022 은퇴선언했던 짐캐리 근황",
+          "url": "https://www.dogdrip.net/738922747",
           "source": "dogdrip"
+        },
+        {
+          "title": "짐캐리 에그맨은 마음에 들만함",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684562",
+          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 4,
+      "keyword": "더쿠",
+      "category": "연예",
+      "score": 56,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        56
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "더쿠에서 2시간만에 댓글 1600개 달린 글..jpg",
+          "url": "https://www.dogdrip.net/738893588",
+          "source": "dogdrip"
+        },
+        {
+          "title": "더쿠에서 2시간만에 댓글 1600개 달린 글.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684220",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "keyword": "넥슨",
       "category": "게임",
-      "score": 43,
+      "score": 54,
       "mentions": 3,
       "sources": [
         "dcinside",
         "dogdrip",
         "inven"
       ],
-      "delta": 6,
-      "streak": 3,
+      "delta": -2,
+      "streak": 4,
       "spark": [
-        17,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         12,
         19,
-        43
+        43,
+        54
       ],
       "sensitive": false,
       "samples": [
@@ -201,67 +229,208 @@
       ]
     },
     {
-      "rank": 5,
-      "keyword": "장사의신",
-      "category": "기타",
-      "score": 37,
+      "rank": 6,
+      "keyword": "폴란드",
+      "category": "시사",
+      "score": 51,
       "mentions": 2,
       "sources": [
-        "bobaedream",
-        "dcinside"
+        "dcinside",
+        "dogdrip"
       ],
-      "delta": 0,
-      "streak": 4,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        21,
-        22,
-        35,
-        37
+        51
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "장사의신이 말하는 장사 3대 금기",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053763",
-          "source": "bobaedream"
+          "title": "폴란드 “한국에 감정 상한 일 딱 한번 있었다”",
+          "url": "https://www.dogdrip.net/738885268",
+          "source": "dogdrip"
         },
         {
-          "title": "싱글벙글 장사의신이 말하는 장사 3대 금기",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485665",
+          "title": "폴란드, 한국 등 선진국 5개국에 신속임시 거주 허가",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485861",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 6,
-      "keyword": "조희대",
+      "rank": 7,
+      "keyword": "폭행사건",
       "category": "시사",
-      "score": 29,
+      "score": 47,
       "mentions": 2,
       "sources": [
-        "clien"
+        "bobaedream",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        37,
-        0,
-        21,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        29
+        47
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 7,
-      "keyword": "감자튀김",
+      "rank": 8,
+      "keyword": "테슬라",
+      "category": "자동차",
+      "score": 45,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        38,
+        0,
+        45
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "테슬라 불법개조 홍보하는 신동.jpg",
+          "url": "https://www.dogdrip.net/738898352",
+          "source": "dogdrip"
+        },
+        {
+          "title": "테슬라 불법개조 홍보하는 신동",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053908",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "이삭토스트",
       "category": "기타",
+      "score": 42,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": -6,
+      "streak": 2,
+      "spark": [
+        48,
+        0,
+        44,
+        21,
+        30,
+        23,
+        0,
+        0,
+        0,
+        0,
+        46,
+        42
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "이삭토스트 본사 근황 ㄷㄷ",
+          "url": "https://www.dogdrip.net/738904983",
+          "source": "dogdrip"
+        },
+        {
+          "title": "이삭토스트 그거 왜 먹음",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684586",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 41,
+      "mentions": 4,
+      "sources": [
+        "bobaedream",
+        "clien",
+        "ruliweb"
+      ],
+      "delta": 9,
+      "streak": 15,
+      "spark": [
+        27,
+        26,
+        11,
+        23,
+        40,
+        28,
+        7,
+        9,
+        3,
+        14,
+        10,
+        41
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "일본, 美에 '.광물 투자 요구 철회하라'.정면 거부",
+          "url": "https://www.clien.net/service/board/park/19305100",
+          "source": "clien"
+        },
+        {
+          "title": "일본 차원달라병 걸리는 순간",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683270",
+          "source": "ruliweb"
+        },
+        {
+          "title": "인도빠는애와 일본빠는애 근황",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053847",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "카리나",
+      "category": "연예",
+      "score": 33,
+      "mentions": 2,
+      "sources": [
+        "inven",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13,
+        17,
+        17,
+        8,
+        0,
+        0,
+        33
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "카리나님, 저희 와이프가 화가 많이 났어요.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684589",
+          "source": "ruliweb"
+        },
+        {
+          "title": "산타 카리나 코스프레 한 로순이",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4366109",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "살인",
+      "category": "시사",
       "score": 29,
       "mentions": 2,
       "sources": [
@@ -273,93 +442,20 @@
       "spark": [
         29
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "미국 사람들이 뽑은 감자튀김 1위 ㄷㄷ",
-          "url": "https://www.dogdrip.net/738906674",
-          "source": "dogdrip"
-        },
-        {
-          "title": "미국 사람들이 뽑은 감자튀김 1위..jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485711",
-          "source": "dcinside"
-        }
-      ]
+      "sensitive": true,
+      "samples": []
     },
     {
-      "rank": 8,
-      "keyword": "빌런",
-      "category": "기타",
-      "score": 29,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        29
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "하는짓이 똑같은 빌런 두 부류.",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683727",
-          "source": "ruliweb"
-        },
-        {
-          "title": "애들이라고 자상하게 설명해주는 빌런.manhwa",
-          "url": "https://www.dogdrip.net/738850124",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "치이카와",
-      "category": "기타",
-      "score": 24,
-      "mentions": 4,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "맥도날드 치이카와 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683656",
-          "source": "ruliweb"
-        },
-        {
-          "title": "치이카와) 극장판부터 제대로 입덕하면서 느끼는거지만",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683702",
-          "source": "ruliweb"
-        },
-        {
-          "title": "먼작귀) 치이카와의 장점에 대해서 말하는 일본 사람들 보는데 ㅋㅋㅋㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683779",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 13,
       "keyword": "메이플스토리",
       "category": "게임",
-      "score": 23,
+      "score": 29,
       "mentions": 4,
       "sources": [
         "inven"
       ],
-      "delta": -1,
-      "streak": 6,
+      "delta": -3,
+      "streak": 7,
       "spark": [
         11,
         29,
@@ -371,7 +467,8 @@
         16,
         14,
         22,
-        23
+        23,
+        29
       ],
       "sensitive": false,
       "samples": [
@@ -393,91 +490,46 @@
       ]
     },
     {
-      "rank": 11,
-      "keyword": "백종원",
-      "category": "연예",
-      "score": 21,
+      "rank": 14,
+      "keyword": "건담",
+      "category": "게임",
+      "score": 24,
       "mentions": 2,
       "sources": [
-        "dcinside",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        21
+        12,
+        0,
+        0,
+        0,
+        24
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "백종원의 거짓말에 해명 요구하는 유저 등장",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77672695",
-          "source": "ruliweb"
-        },
-        {
-          "title": "백종원 드디어 미국 접수?ㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485757",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 20,
-      "mentions": 6,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": -4,
-      "streak": 2,
-      "spark": [
-        17,
-        12,
-        0,
-        0,
-        11,
-        20,
-        9,
-        12,
-        18,
-        0,
-        22,
-        20
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블루아카)한집사는 티파티와 모기.manhwa",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683564",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카)칼학이 귀여워봤자 고작 10배에서 20배...",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683468",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카) 카요코가 인기많은 EU",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77682465",
+          "title": "건담에서 학도병까지 영끌해서 지킨 부대 특",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684603",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 13,
+      "rank": 15,
       "keyword": "오한별",
       "category": "게임",
-      "score": 18,
+      "score": 24,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -2,
+      "streak": 2,
       "spark": [
-        18
+        18,
+        24
       ],
       "sensitive": false,
       "samples": [
@@ -499,224 +551,96 @@
       ]
     },
     {
-      "rank": 14,
-      "keyword": "구자욱",
-      "category": "야구",
-      "score": 18,
-      "mentions": 3,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        14,
-        23,
-        0,
-        0,
-        12,
-        11,
-        0,
-        18
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "근데 구자욱 말은 진짜 못하는 것 같음.",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485679",
-          "source": "dcinside"
-        },
-        {
-          "title": "얘네 구자욱 ㄹㅇ 셀럽으로 사간거냐?",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485701",
-          "source": "dcinside"
-        },
-        {
-          "title": "'결국' 구자욱 여론 뒤집혔다→인생 최대의 실수는 '에이전트 NO 선임'이었나... 눈물로 떨면서 전한 진심",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485833",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "keyword": "챌섭",
-      "category": "게임",
-      "score": 18,
-      "mentions": 3,
-      "sources": [
-        "inven"
-      ],
-      "delta": -3,
-      "streak": 3,
-      "spark": [
-        12,
-        17,
-        18
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "근데 챌섭 이제 굳이 따로 열어야되나?",
-          "url": "https://www.inven.co.kr/board/maple/5974/7505252",
-          "source": "inven"
-        },
-        {
-          "title": "난 5석펫 챌섭공유 안해주면 챌섭 안키울거 같음",
-          "url": "https://www.inven.co.kr/board/maple/5974/7504322",
-          "source": "inven"
-        },
-        {
-          "title": "아예 드메템도 챌섭 공유되게 해달라하지 왜 ㅋㅋㅋ",
-          "url": "https://www.inven.co.kr/board/maple/5974/7505051",
-          "source": "inven"
-        }
-      ]
-    },
-    {
       "rank": 16,
-      "keyword": "스팀",
+      "keyword": "소닉",
       "category": "게임",
-      "score": 17,
-      "mentions": 2,
+      "score": 22,
+      "mentions": 3,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        17
+        22
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "[스팀] 콜 오브 후아레즈: 건슬링어 (무료)",
-          "url": "https://bbs.ruliweb.com/best/board/1020/read/109754",
+          "title": "8090게이머들은 소닉 1~3스테이지까진 눈감고도 깼음",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684517",
           "source": "ruliweb"
         },
         {
-          "title": "[오늘의 스팀] 협동 너구리 난장판, 덤스터 갱 평가 ‘압긍’",
-          "url": "https://bbs.ruliweb.com/best/board/300007/read/2360664",
+          "title": "소닉)4편 기대되네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684481",
+          "source": "ruliweb"
+        },
+        {
+          "title": "소닉)이번 영화 끝나면 바로 소닉06이랑 엮을 수 있네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684367",
           "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 17,
-      "keyword": "원태인",
-      "category": "야구",
-      "score": 16,
-      "mentions": 2,
+      "keyword": "트릭컬",
+      "category": "게임",
+      "score": 20,
+      "mentions": 3,
       "sources": [
-        "dcinside"
-      ],
-      "delta": -4,
-      "streak": 2,
-      "spark": [
-        15,
-        10,
-        38,
-        0,
-        0,
-        0,
-        0,
-        0,
-        9,
-        0,
-        15,
-        16
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "원태인) 대구 왕자에서 왕으로 업그레이드 된거같다...interview",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485785",
-          "source": "dcinside"
-        },
-        {
-          "title": "원태인: 나 왕 된거 나도 안다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485671",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 18,
-      "keyword": "김민석",
-      "category": "시사",
-      "score": 14,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        31,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        14,
-        14
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 19,
-      "keyword": "부산",
-      "category": "기타",
-      "score": 12,
-      "mentions": 2,
-      "sources": [
-        "inven",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
+        13,
+        0,
+        0,
+        0,
+        10,
+        0,
+        9,
         11,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        12
+        20
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "부산) 부릿지 말아톤 근황 ㅋㅋㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683715",
+          "title": "트릭컬] 그림 맛깔나는 홍콩 작가님.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684675",
           "source": "ruliweb"
         },
         {
-          "title": "러닝 혐오 확산 중인 부산ㄷㄷㄷ",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4364910",
-          "source": "inven"
+          "title": "트릭컬) ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684535",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬) 아침을 여는 두두 모험회 스토리",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77683497",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 20,
+      "rank": 18,
       "keyword": "이강인",
       "category": "축구",
-      "score": 11,
+      "score": 18,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 1,
+      "streak": 2,
       "spark": [
-        11
+        11,
+        18
       ],
       "sensitive": false,
       "samples": [
@@ -733,80 +657,30 @@
       ]
     },
     {
-      "rank": 21,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 10,
+      "rank": 19,
+      "keyword": "블리자드",
+      "category": "게임",
+      "score": 13,
       "mentions": 2,
       "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -6,
-      "streak": 14,
-      "spark": [
-        25,
-        27,
-        26,
-        11,
-        23,
-        40,
-        28,
-        7,
-        9,
-        3,
-        14,
-        10
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "일본에서만 아바타가 망한.. 이유 ..jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485669",
-          "source": "dcinside"
-        },
-        {
-          "title": "일본은 왜 마음대로 못가노?",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053863",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 22,
-      "keyword": "미국",
-      "category": "시사",
-      "score": 5,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
+        "inven"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        19,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3,
-        0,
-        5
+        13
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "미국 사람들이 뽑은 감자튀김 1위..jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485711",
-          "source": "dcinside"
+          "title": "무료 전리품상자) 블리자드 30주년 리캡 접속만해도 무료전상 등등 준대",
+          "url": "https://www.inven.co.kr/board/overwatch/4538/5942479",
+          "source": "inven"
         },
         {
-          "title": "백종원 드디어 미국 접수?ㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485757",
-          "source": "dcinside"
+          "title": "블리자드가 빡대가리인 이유",
+          "url": "https://www.inven.co.kr/board/diablo4/6025/269753",
+          "source": "inven"
         }
       ]
     }
