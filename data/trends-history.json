@@ -1,101 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-05T07:31:54.534Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 82,
-          "sensitive": false
-        },
-        {
-          "keyword": "AGF",
-          "rank": 3,
-          "score": 46,
-          "sensitive": false
-        },
-        {
-          "keyword": "코인",
-          "rank": 4,
-          "score": 41,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 5,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "이근",
-          "rank": 6,
-          "score": 37,
-          "sensitive": false
-        },
-        {
-          "keyword": "출산",
-          "rank": 7,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "멘사",
-          "rank": 8,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "삼성",
-          "rank": 9,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "그랜저",
-          "rank": 10,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "김어준",
-          "rank": 11,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "미국",
-          "rank": 12,
-          "score": 13,
-          "sensitive": true
-        },
-        {
-          "keyword": "림버스",
-          "rank": 13,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "리센느",
-          "rank": 14,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 15,
-          "score": 8,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-05T09:32:06.094Z",
       "keywords": [
         {
@@ -6159,6 +6064,161 @@
           "rank": 27,
           "score": 5,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-10T07:31:48.535Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 2,
+          "score": 86,
+          "sensitive": false
+        },
+        {
+          "keyword": "치이카와",
+          "rank": 3,
+          "score": 40,
+          "sensitive": false
+        },
+        {
+          "keyword": "술집",
+          "rank": 4,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "촉법소년",
+          "rank": 5,
+          "score": 30,
+          "sensitive": true
+        },
+        {
+          "keyword": "맥도날드",
+          "rank": 6,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "사형집행",
+          "rank": 7,
+          "score": 26,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 8,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "국회",
+          "rank": 9,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "산타 카리나",
+          "rank": 10,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "국힘",
+          "rank": 11,
+          "score": 19,
+          "sensitive": true
+        },
+        {
+          "keyword": "백종원",
+          "rank": 12,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 13,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "알중악마",
+          "rank": 14,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 15,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 16,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "월600",
+          "rank": 17,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 18,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "젠레스",
+          "rank": 19,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "고소",
+          "rank": 20,
+          "score": 11,
+          "sensitive": true
+        },
+        {
+          "keyword": "독도",
+          "rank": 21,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "갤럭시",
+          "rank": 22,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "이강인",
+          "rank": 23,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 24,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "인도",
+          "rank": 25,
+          "score": 6,
+          "sensitive": true
         }
       ]
     }
