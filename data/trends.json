@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:31:48.535Z",
+  "generatedAt": "2026-12-10T09:32:01.240Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -12,14 +12,14 @@
       "id": "dcinside",
       "name": "디시인사이드",
       "url": "https://gall.dcinside.com/board/lists/?id=dcbest",
-      "posts": 98,
+      "posts": 99,
       "ok": true
     },
     {
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 64,
+      "posts": 63,
       "ok": true
     },
     {
@@ -47,57 +47,25 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 18,
+      "posts": 20,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "한준호",
-      "category": "시사",
-      "score": 100,
-      "mentions": 7,
-      "sources": [
-        "bobaedream",
-        "clien",
-        "dcinside"
-      ],
-      "delta": 0,
-      "streak": 42,
-      "spark": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        74,
-        100,
-        100,
-        100
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 2,
       "keyword": "이삭토스트",
-      "category": "돈",
-      "score": 86,
-      "mentions": 5,
+      "category": "기타",
+      "score": 100,
+      "mentions": 6,
       "sources": [
         "bobaedream",
         "dcinside",
-        "dogdrip",
-        "ruliweb"
+        "dogdrip"
       ],
-      "delta": 5,
-      "streak": 5,
+      "delta": 0,
+      "streak": 6,
       "spark": [
-        21,
         30,
         23,
         0,
@@ -108,19 +76,20 @@
         42,
         26,
         23,
-        86
+        86,
+        100
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "이삭토스트 바이럴되는거 그 정돈가? 솔직히 이해안됨",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688216",
-          "source": "ruliweb"
-        },
-        {
           "title": "다 퍼준다는 이삭토스트 본사의 복지",
           "url": "https://www.dogdrip.net/738907499",
           "source": "dogdrip"
+        },
+        {
+          "title": "이삭토스트 근황",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054037",
+          "source": "bobaedream"
         },
         {
           "title": "이삭토스트 알바생이 500만원 받았다고?",
@@ -130,23 +99,49 @@
       ]
     },
     {
+      "rank": 2,
+      "keyword": "탄핵",
+      "category": "시사",
+      "score": 84,
+      "mentions": 7,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        84
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
       "rank": 3,
       "keyword": "치이카와",
       "category": "연예",
-      "score": 40,
+      "score": 54,
       "mentions": 5,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": -1,
-      "streak": 2,
+      "delta": 0,
+      "streak": 3,
       "spark": [
         24,
         0,
         0,
         85,
-        40
+        40,
+        54
       ],
       "sensitive": false,
       "samples": [
@@ -169,73 +164,61 @@
     },
     {
       "rank": 4,
-      "keyword": "술집",
-      "category": "기타",
-      "score": 34,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 48,
       "mentions": 3,
       "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": 1,
-      "streak": 3,
-      "spark": [
-        30,
-        34,
-        34
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "요즘 술집 음식들 수준. jpg",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053923",
-          "source": "bobaedream"
-        },
-        {
-          "title": "\" 술집이 거대한 전자레인지인 이유 ..... \" . JPG",
-          "url": "https://www.dogdrip.net/738936538",
-          "source": "dogdrip"
-        },
-        {
-          "title": "요즘 술집은 거대한 전자레인지다.jpg",
-          "url": "https://www.dogdrip.net/738928804",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "촉법소년",
-      "category": "시사",
-      "score": 30,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
+        "dcinside",
+        "inven",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        30
+        31,
+        6,
+        16,
+        22,
+        0,
+        0,
+        0,
+        100,
+        44,
+        58,
+        0,
+        48
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "AI 종교 신봉자 특.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77689419",
+          "source": "ruliweb"
+        },
+        {
+          "title": "\"Ai야 바탕화면 정리좀 해줘\"",
+          "url": "https://www.inven.co.kr/board/maple/5974/7505433",
+          "source": "inven"
+        }
+      ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "keyword": "맥도날드",
-      "category": "연예",
-      "score": 29,
-      "mentions": 3,
+      "category": "돈",
+      "score": 42,
+      "mentions": 4,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": -2,
-      "streak": 2,
+      "delta": 0,
+      "streak": 3,
       "spark": [
         58,
-        29
+        29,
+        42
       ],
       "sensitive": false,
       "samples": [
@@ -252,36 +235,105 @@
       ]
     },
     {
-      "rank": 7,
-      "keyword": "사형집행",
-      "category": "시사",
-      "score": 26,
+      "rank": 6,
+      "keyword": "자영업",
+      "category": "돈",
+      "score": 41,
       "mentions": 2,
       "sources": [
-        "bobaedream",
+        "dogdrip",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        26
+        41
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "속보) 난리난 연말 자영업 ㄷㄷㄷ",
+          "url": "https://www.dogdrip.net/738980645",
+          "source": "dogdrip"
+        },
+        {
+          "title": "난리난 연말 자영업.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77687543",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "한준호",
+      "category": "시사",
+      "score": 38,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": -6,
+      "streak": 43,
+      "spark": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        74,
+        100,
+        100,
+        100,
+        38
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 8,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 23,
+      "keyword": "엔카",
+      "category": "자동차",
+      "score": 32,
       "mentions": 2,
       "sources": [
-        "clien"
+        "dcinside",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        6,
+        32
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "지금 엔카에 개미친엄청난 매물 올라옴",
+          "url": "https://www.dogdrip.net/739006556",
+          "source": "dogdrip"
+        },
+        {
+          "title": "지금 엔카에 개미친엄청난 매물 올라옴",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486041",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 29,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": -1,
+      "streak": 2,
+      "spark": [
         22,
         0,
         34,
@@ -292,92 +344,30 @@
         0,
         52,
         0,
-        23
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 9,
-      "keyword": "국회",
-      "category": "시사",
-      "score": 23,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        23
+        23,
+        29
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 10,
-      "keyword": "산타 카리나",
-      "category": "연예",
-      "score": 20,
-      "mentions": 2,
-      "sources": [
-        "inven",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        20
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "산타 카리나 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688224",
-          "source": "ruliweb"
-        },
-        {
-          "title": "산타 카리나 코스프레 한 로순이",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4366109",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "국힘",
-      "category": "시사",
-      "score": 19,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        19
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
       "keyword": "백종원",
       "category": "연예",
-      "score": 16,
-      "mentions": 5,
+      "score": 22,
+      "mentions": 7,
       "sources": [
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
         21,
         0,
         0,
         0,
-        16
+        16,
+        22
       ],
       "sensitive": false,
       "samples": [
@@ -399,93 +389,204 @@
       ]
     },
     {
-      "rank": 13,
-      "keyword": "챌섭",
+      "rank": 11,
+      "keyword": "대통령",
+      "category": "시사",
+      "score": 20,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        17,
+        0,
+        0,
+        0,
+        20,
+        0,
+        20
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 12,
+      "keyword": "월600",
       "category": "게임",
-      "score": 15,
-      "mentions": 4,
+      "score": 14,
+      "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": 0,
+      "delta": 3,
       "streak": 2,
       "spark": [
         12,
-        17,
-        18,
-        0,
-        0,
-        15,
-        15
+        14
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "근데 챌섭 이제 굳이 따로 열어야되나?",
-          "url": "https://www.inven.co.kr/board/maple/5974/7505252",
+          "title": "로벤에 월600글 보러갔다가 충격적인 10추글봤어",
+          "url": "https://www.inven.co.kr/board/maple/5974/7504914",
           "source": "inven"
         },
         {
-          "title": "5석펫 공유 안해주면 챌섭 안하면 됨 ㅋㅋ",
-          "url": "https://www.inven.co.kr/board/maple/5974/7504455",
+          "title": "커뮤 월 600은 한 90%가 이거임",
+          "url": "https://www.inven.co.kr/board/maple/5974/7504702",
           "source": "inven"
         },
         {
-          "title": "난 5석펫 챌섭공유 안해주면 챌섭 안키울거 같음",
-          "url": "https://www.inven.co.kr/board/maple/5974/7504322",
+          "title": "쉬고오는 지능보니까 월600버는거맞네",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4366445",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 14,
-      "keyword": "알중악마",
+      "rank": 13,
+      "keyword": "명조",
       "category": "게임",
-      "score": 15,
+      "score": 14,
       "mentions": 3,
       "sources": [
         "ruliweb"
       ],
-      "delta": 1,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        14,
-        15
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        14
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "알중악마)술다팜 게임에 대한 정당한 불만",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688310",
+          "title": "명조) 나만의 작은 명조였던 시절 .gif",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77689412",
           "source": "ruliweb"
         },
         {
-          "title": "알중악마) 게임성에 대한 불만은 대부분 여기서 나옴",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688161",
+          "title": "명조) 메카슈트 종류도 여러개인가봄.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77686783",
           "source": "ruliweb"
         },
         {
-          "title": "알중악마)가격 6천원인게 크긴 해",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688058",
+          "title": "명조)비교적 한가해진 루파 근황.mp4",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684583",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "MCU",
+      "category": "연예",
+      "score": 13,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "MCU) 가오갤의 역대급 반전씬",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77684766",
+          "source": "ruliweb"
+        },
+        {
+          "title": "MCU)밥관련 귀여운 부분",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77685729",
           "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 15,
+      "keyword": "갤럭시",
+      "category": "테크",
+      "score": 13,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": 4,
+      "streak": 3,
+      "spark": [
+        9,
+        9,
+        13
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "갤럭시 허위광고 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485997",
+          "source": "dcinside"
+        },
+        {
+          "title": "2320만 유튜버 올해의 스마트폰 선정에 갤럭시 전멸 ㄷㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485897",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "keyword": "주식",
+      "category": "돈",
+      "score": 12,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "금리인상이 주식시장에 호재인 이유 대학원 수준으로 설명",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485887",
+          "source": "dcinside"
+        },
+        {
+          "title": "주식 망해서 엄마한테 화 잔뜩냈다",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486093",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 17,
       "keyword": "일본",
       "category": "시사",
-      "score": 15,
-      "mentions": 4,
+      "score": 12,
+      "mentions": 3,
       "sources": [
         "dcinside",
-        "inven",
         "ruliweb"
       ],
-      "delta": 13,
-      "streak": 2,
+      "delta": -4,
+      "streak": 3,
       "spark": [
-        23,
         40,
         28,
         7,
@@ -496,19 +597,15 @@
         41,
         0,
         6,
-        15
+        15,
+        12
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "일본분들 한국식당에서 공깃밥 조심하세요~~",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688309",
+          "title": "일본 이민반대 시위(+맞시위)에서 찍힌 모습들",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77689352",
           "source": "ruliweb"
-        },
-        {
-          "title": "일본은 레테가 칸나못이김",
-          "url": "https://www.inven.co.kr/board/maple/5974/7506394",
-          "source": "inven"
         },
         {
           "title": "한국과 일본의 시오 링크",
@@ -518,53 +615,78 @@
       ]
     },
     {
-      "rank": 16,
-      "keyword": "트릭컬",
+      "rank": 18,
+      "keyword": "니케",
       "category": "게임",
-      "score": 13,
-      "mentions": 5,
+      "score": 11,
+      "mentions": 2,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        10,
-        0,
-        9,
-        11,
+        7,
         0,
         0,
         0,
-        20,
         0,
         0,
-        13
+        0,
+        0,
+        0,
+        0,
+        11
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "트릭컬) 트릭컬 겨울 코미케 예고",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688149",
+          "title": "니케) 도령? 나랑 술게임 하지 않겠는가.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77689598",
           "source": "ruliweb"
         },
         {
-          "title": "트릭컬)스포)안돼!! 그런소리하지마!",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688165",
-          "source": "ruliweb"
-        },
-        {
-          "title": "트릭컬)스포)뮤트 이부분 한글자 차이로 테토녀인거 티 팍팍 나는게 ㄹㅇ 맛도리임",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77687613",
+          "title": "니케] 엗...?",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77686825",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 17,
-      "keyword": "월600",
+      "rank": 19,
+      "keyword": "G90",
+      "category": "자동차",
+      "score": 10,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        9,
+        0,
+        10
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "G90부분변경 이후 기본가격 1억 넘을 듯",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054064",
+          "source": "bobaedream"
+        },
+        {
+          "title": "돼지 저금통 털어서 신형 G90 사야겠네요!",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054052",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "keyword": "신화문장",
       "category": "게임",
-      "score": 12,
+      "score": 9,
       "mentions": 3,
       "sources": [
         "inven"
@@ -572,267 +694,44 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "월 600 로진남에 대해 알아보자",
-          "url": "https://www.inven.co.kr/board/maple/5974/7504619",
-          "source": "inven"
-        },
-        {
-          "title": "로벤에 월600글 보러갔다가 충격적인 10추글봤어",
-          "url": "https://www.inven.co.kr/board/maple/5974/7504914",
-          "source": "inven"
-        },
-        {
-          "title": "커뮤 월 600은 한 90%가 이거임",
-          "url": "https://www.inven.co.kr/board/maple/5974/7504702",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 18,
-      "keyword": "메이플스토리",
-      "category": "게임",
-      "score": 12,
-      "mentions": 2,
-      "sources": [
-        "inven"
-      ],
-      "delta": 0,
-      "streak": 10,
-      "spark": [
-        8,
-        0,
-        8,
-        13,
-        16,
-        14,
-        22,
-        23,
-        29,
-        14,
-        11,
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[API 사이트] 리뉴얼된 메이플 빌드를 홍보합니다",
-          "url": "https://www.inven.co.kr/board/maple/5974/7504269",
-          "source": "inven"
-        },
-        {
-          "title": "메이플은 왜 또 쳐맞는거임?",
-          "url": "https://www.inven.co.kr/board/maple/5974/7504515",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 19,
-      "keyword": "젠레스",
-      "category": "게임",
-      "score": 12,
-      "mentions": 6,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[젠레스] 벨리나 왜 홍차주면 이상한 소리냄",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688134",
-          "source": "ruliweb"
-        },
-        {
-          "title": "젠레스) 언제나 긍정적인 미스 선브링어",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77686129",
-          "source": "ruliweb"
-        },
-        {
-          "title": "젠레스) 드라케나 모드 스킨ㅋㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77686839",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 20,
-      "keyword": "고소",
-      "category": "기타",
-      "score": 11,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        6,
-        20,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        11
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 21,
-      "keyword": "독도",
-      "category": "기타",
-      "score": 11,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": -1,
-      "streak": 2,
-      "spark": [
-        10,
-        11
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "독도 실제 크기",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053958",
-          "source": "bobaedream"
-        },
-        {
-          "title": "사람들이 잘 모르는 독도 실제 크기",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054008",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 22,
-      "keyword": "갤럭시",
-      "category": "테크",
-      "score": 9,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": 1,
-      "streak": 2,
-      "spark": [
-        9,
         9
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "2320만 유튜버 올해의 스마트폰 선정에 갤럭시 전멸 ㄷㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485897",
-          "source": "dcinside"
+          "title": "어우;; 신화문장 포기",
+          "url": "https://www.inven.co.kr/board/diablo4/6025/269755",
+          "source": "inven"
         },
         {
-          "title": "갤럭시 허위광고 ㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485997",
-          "source": "dcinside"
+          "title": "지금 매피스토에서 신화문장 드랍율 풀린듯",
+          "url": "https://www.inven.co.kr/board/diablo4/6025/269761",
+          "source": "inven"
+        },
+        {
+          "title": "하루만에 도살자 보상상자에서 신화문장 2개 먹음",
+          "url": "https://www.inven.co.kr/board/diablo4/6025/269769",
+          "source": "inven"
         }
       ]
     },
     {
-      "rank": 23,
-      "keyword": "이강인",
-      "category": "축구",
-      "score": 8,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": -2,
-      "streak": 5,
-      "spark": [
-        11,
-        18,
-        9,
-        9,
-        8
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이강인 빅찬미 + 시메오네 좌절 gif",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485843",
-          "source": "dcinside"
-        },
-        {
-          "title": "이강인 요약...gif",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485857",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 24,
-      "keyword": "블루아카이브",
+      "rank": 21,
+      "keyword": "일본인",
       "category": "게임",
-      "score": 7,
+      "score": 9,
       "mentions": 2,
       "sources": [
-        "ruliweb"
+        "bobaedream",
+        "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        11,
-        20,
-        9,
-        12,
-        18,
-        0,
-        22,
-        20,
+        8,
         0,
         0,
-        0,
-        7
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블루아카) 마나미는 나기사 얼터가 아니다.",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77688261",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카) 호드 루나틱 2팟클 해온",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77648950",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 25,
-      "keyword": "인도",
-      "category": "시사",
-      "score": 6,
-      "mentions": 4,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": 2,
-      "streak": 2,
-      "spark": [
-        5,
-        6
+        9
       ],
       "sensitive": true,
       "samples": []
