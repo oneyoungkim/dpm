@@ -1,143 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-06T03:31:48.888Z",
-      "keywords": [
-        {
-          "keyword": "민주당",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 72,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 3,
-          "score": 63,
-          "sensitive": true
-        },
-        {
-          "keyword": "정청래",
-          "rank": 4,
-          "score": 54,
-          "sensitive": true
-        },
-        {
-          "keyword": "간호사",
-          "rank": 5,
-          "score": 51,
-          "sensitive": true
-        },
-        {
-          "keyword": "신혼이혼",
-          "rank": 6,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "종교인",
-          "rank": 7,
-          "score": 42,
-          "sensitive": false
-        },
-        {
-          "keyword": "아파트",
-          "rank": 8,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "Agf",
-          "rank": 9,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "제주",
-          "rank": 10,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "창팝",
-          "rank": 11,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 12,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "원태인",
-          "rank": 13,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "포켓몬",
-          "rank": 14,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "대통령",
-          "rank": 15,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "내란",
-          "rank": 16,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "투사",
-          "rank": 17,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 18,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 19,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "비트코인",
-          "rank": 20,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "박준용",
-          "rank": 21,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "엔씨",
-          "rank": 22,
-          "score": 13,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-06T05:31:44.335Z",
       "keywords": [
         {
@@ -6357,6 +6220,101 @@
           "rank": 16,
           "score": 13,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-10T19:32:11.577Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 2,
+          "score": 66,
+          "sensitive": true
+        },
+        {
+          "keyword": "시국선언문",
+          "rank": 3,
+          "score": 55,
+          "sensitive": true
+        },
+        {
+          "keyword": "성동일",
+          "rank": 4,
+          "score": 47,
+          "sensitive": false
+        },
+        {
+          "keyword": "백종원",
+          "rank": 5,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 6,
+          "score": 33,
+          "sensitive": true
+        },
+        {
+          "keyword": "구자욱",
+          "rank": 7,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 8,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "마운틴 듀",
+          "rank": 9,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "대법원장",
+          "rank": 10,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "맥도날드",
+          "rank": 11,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "배틀그라운드",
+          "rank": 12,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 13,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "어벤져스",
+          "rank": 14,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "제니",
+          "rank": 15,
+          "score": 12,
+          "sensitive": true
         }
       ]
     }
