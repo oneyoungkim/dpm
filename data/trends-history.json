@@ -1,173 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-06T05:31:44.335Z",
-      "keywords": [
-        {
-          "keyword": "정청래",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 2,
-          "score": 95,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 3,
-          "score": 90,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 4,
-          "score": 75,
-          "sensitive": false
-        },
-        {
-          "keyword": "비트코인",
-          "rank": 5,
-          "score": 68,
-          "sensitive": false
-        },
-        {
-          "keyword": "종교인",
-          "rank": 6,
-          "score": 62,
-          "sensitive": false
-        },
-        {
-          "keyword": "어린 여자",
-          "rank": 7,
-          "score": 61,
-          "sensitive": true
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 8,
-          "score": 60,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 9,
-          "score": 57,
-          "sensitive": true
-        },
-        {
-          "keyword": "한옥",
-          "rank": 10,
-          "score": 55,
-          "sensitive": false
-        },
-        {
-          "keyword": "신혼이혼",
-          "rank": 11,
-          "score": 53,
-          "sensitive": false
-        },
-        {
-          "keyword": "이호재",
-          "rank": 12,
-          "score": 52,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 13,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "군대",
-          "rank": 14,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "리센느",
-          "rank": 15,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "창팝",
-          "rank": 16,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "원태인",
-          "rank": 17,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "AGF",
-          "rank": 18,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "버튜버",
-          "rank": 19,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "김민석",
-          "rank": 20,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "신천지",
-          "rank": 21,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 22,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "최민희",
-          "rank": 23,
-          "score": 19,
-          "sensitive": true
-        },
-        {
-          "keyword": "미국",
-          "rank": 24,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "TGA",
-          "rank": 25,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "박준용",
-          "rank": 26,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "엔씨",
-          "rank": 27,
-          "score": 15,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-06T07:31:43.470Z",
       "keywords": [
         {
@@ -6314,6 +6147,107 @@
           "keyword": "제니",
           "rank": 15,
           "score": 12,
+          "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-10T21:31:55.787Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 2,
+          "score": 94,
+          "sensitive": true
+        },
+        {
+          "keyword": "성동일",
+          "rank": 3,
+          "score": 68,
+          "sensitive": false
+        },
+        {
+          "keyword": "대법원장 탄핵",
+          "rank": 4,
+          "score": 63,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 5,
+          "score": 58,
+          "sensitive": true
+        },
+        {
+          "keyword": "건물주",
+          "rank": 6,
+          "score": 56,
+          "sensitive": false
+        },
+        {
+          "keyword": "맥도날드",
+          "rank": 7,
+          "score": 56,
+          "sensitive": false
+        },
+        {
+          "keyword": "치이카와",
+          "rank": 8,
+          "score": 49,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 9,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "맥날",
+          "rank": 10,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 11,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "스팀",
+          "rank": 12,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 13,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 14,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "제니",
+          "rank": 15,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "UFC",
+          "rank": 16,
+          "score": 17,
           "sensitive": true
         }
       ]
