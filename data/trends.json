@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:32:03.128Z",
+  "generatedAt": "2026-12-10T17:31:54.589Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 63,
+      "posts": 62,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 22,
+      "posts": 20,
       "ok": true
     }
   ],
@@ -57,15 +57,14 @@
       "keyword": "한준호",
       "category": "시사",
       "score": 100,
-      "mentions": 11,
+      "mentions": 9,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": 1,
-      "streak": 46,
+      "delta": 0,
+      "streak": 47,
       "spark": [
-        100,
         100,
         100,
         100,
@@ -76,6 +75,7 @@
         38,
         80,
         82,
+        100,
         100
       ],
       "sensitive": true,
@@ -83,64 +83,17 @@
     },
     {
       "rank": 2,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 86,
-      "mentions": 5,
-      "sources": [
-        "dcinside",
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": 8,
-      "streak": 4,
-      "spark": [
-        22,
-        0,
-        0,
-        0,
-        100,
-        44,
-        58,
-        0,
-        48,
-        50,
-        24,
-        86
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "오늘자로 터진 ai 관련 정말 심각한 사태.",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77690563",
-          "source": "ruliweb"
-        },
-        {
-          "title": "AI해킹땜에 다시 부활한 업계",
-          "url": "https://www.dogdrip.net/739003577",
-          "source": "dogdrip"
-        },
-        {
-          "title": "우리형 유니폼 ai로 바꿔봤다 올려라",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486132",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "keyword": "이재명",
       "category": "시사",
-      "score": 82,
-      "mentions": 5,
+      "score": 78,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": 16,
-      "streak": 2,
+      "delta": 1,
+      "streak": 3,
       "spark": [
-        47,
         24,
         12,
         55,
@@ -151,60 +104,112 @@
         0,
         0,
         10,
-        82
+        82,
+        78
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 3,
+      "keyword": "대법원장",
+      "category": "시사",
+      "score": 58,
+      "mentions": 3,
+      "sources": [
+        "clien",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        58
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 4,
-      "keyword": "맥날",
-      "category": "기타",
-      "score": 72,
-      "mentions": 5,
+      "keyword": "조희대",
+      "category": "시사",
+      "score": 56,
+      "mentions": 4,
       "sources": [
-        "dcinside",
-        "dogdrip",
+        "bobaedream",
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 13,
+      "streak": 4,
       "spark": [
-        25,
+        29,
         0,
-        72
+        0,
+        0,
+        0,
+        0,
+        89,
+        23,
+        24,
+        56
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 5,
+      "keyword": "이삭토스트",
+      "category": "기타",
+      "score": 46,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": 6,
+      "streak": 10,
+      "spark": [
+        46,
+        42,
+        26,
+        23,
+        86,
+        100,
+        100,
+        50,
+        37,
+        46
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "굿즈 빼돌린 맥날알바 트위터 구경가봄",
-          "url": "https://www.dogdrip.net/738994117",
+          "title": "이삭토스트 근황",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054037",
+          "source": "bobaedream"
+        },
+        {
+          "title": "이삭토스트 알바들 근황.jpg",
+          "url": "https://www.dogdrip.net/739007943",
           "source": "dogdrip"
         },
         {
-          "title": "실시간 맥날 되팔이들 근황..",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486091",
-          "source": "dcinside"
-        },
-        {
-          "title": "겨울쇼케는 맥날에 비유하자면",
-          "url": "https://www.inven.co.kr/board/maple/5974/7507750",
-          "source": "inven"
+          "title": "본사 직원들까지 나온 이삭토스트 물류센터",
+          "url": "https://www.dogdrip.net/739058725",
+          "source": "dogdrip"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "keyword": "백종원",
       "category": "연예",
-      "score": 47,
-      "mentions": 5,
+      "score": 44,
+      "mentions": 3,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": -1,
-      "streak": 5,
+      "delta": 1,
+      "streak": 6,
       "spark": [
         21,
         0,
@@ -214,7 +219,8 @@
         22,
         24,
         53,
-        47
+        47,
+        44
       ],
       "sensitive": false,
       "samples": [
@@ -229,210 +235,27 @@
           "source": "dcinside"
         },
         {
-          "title": "'백종원 특기'",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486045",
+          "title": "다시보는 백종원의 포장마차,텐트바 개발 썰ㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486167",
           "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "식비",
-      "category": "돈",
-      "score": 43,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        43
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "식비 끊는다는 남편",
-          "url": "https://www.dogdrip.net/739001075",
-          "source": "dogdrip"
-        },
-        {
-          "title": "식비를 줄이는 사람을 위한 꿀팁",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77690808",
-          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 7,
-      "keyword": "원희",
-      "category": "연예",
-      "score": 43,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -1,
-      "streak": 3,
-      "spark": [
-        19,
-        44,
-        43
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "런닝맨 원희 말 실수 논란",
-          "url": "https://www.dogdrip.net/738984799",
-          "source": "dogdrip"
-        },
-        {
-          "title": "원희 기사 한개 또 추가요~",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486066",
-          "source": "dcinside"
-        },
-        {
-          "title": "일본에서 귀엽다 난리난 원희",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486124",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "자영업자",
-      "category": "돈",
-      "score": 39,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -5,
-      "streak": 2,
-      "spark": [
-        100,
-        39
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "자영업자들 \"이런 12월 처음 본다\"",
-          "url": "https://www.dogdrip.net/739018609",
-          "source": "dogdrip"
-        },
-        {
-          "title": "싱글벙글 자영업자들 “이런 12월 처음 본다”",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486062",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "구글",
-      "category": "테크",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -2,
-      "streak": 3,
-      "spark": [
-        35,
-        39,
-        37
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "이삭토스트",
-      "category": "기타",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": -4,
-      "streak": 9,
-      "spark": [
-        46,
-        42,
-        26,
-        23,
-        86,
-        100,
-        100,
-        50,
-        37
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이삭토스트 근황",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054037",
-          "source": "bobaedream"
-        },
-        {
-          "title": "이삭토스트 알바들 근황.jpg",
-          "url": "https://www.dogdrip.net/739007943",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "엔카",
-      "category": "자동차",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -2,
-      "streak": 4,
-      "spark": [
-        32,
-        36,
-        38,
-        37
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "지금 엔카에 개미친엄청난 매물 올라옴",
-          "url": "https://www.dogdrip.net/739006556",
-          "source": "dogdrip"
-        },
-        {
-          "title": "지금 엔카에 개미친엄청난 매물 올라옴",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486041",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 12,
       "keyword": "성동일",
       "category": "연예",
-      "score": 36,
+      "score": 42,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 6,
+      "streak": 2,
       "spark": [
-        36
+        36,
+        42
       ],
       "sensitive": false,
       "samples": [
@@ -449,82 +272,86 @@
       ]
     },
     {
-      "rank": 13,
-      "keyword": "폴란드",
-      "category": "시사",
-      "score": 34,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        51,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        34
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "폴란드 “한국에 감정 상한 일 있었다”. jpg",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054076",
-          "source": "bobaedream"
-        },
-        {
-          "title": "싱글벙글 폴란드 근황...jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486214",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "keyword": "LA 푸드트럭",
+      "rank": 8,
+      "keyword": "맥날",
       "category": "기타",
-      "score": 33,
-      "mentions": 2,
+      "score": 39,
+      "mentions": 3,
       "sources": [
-        "dogdrip",
-        "ruliweb"
+        "dcinside",
+        "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -2,
+      "streak": 2,
       "spark": [
-        33
+        25,
+        0,
+        72,
+        39
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "빽보이피자 LA 푸드트럭에 오신 대부분들 사람들.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693307",
-          "source": "ruliweb"
+          "title": "실시간 맥날 되팔이들 근황..",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486091",
+          "source": "dcinside"
         },
         {
-          "title": "백종원 LA 푸드트럭 PD가 급방종한 이유",
-          "url": "https://www.dogdrip.net/739050895",
+          "title": "상품 빼돌린 맥날 알바 근황",
+          "url": "https://www.dogdrip.net/739061953",
+          "source": "dogdrip"
+        },
+        {
+          "title": "실시간 ㅈ된 맥날 알바",
+          "url": "https://www.dogdrip.net/738996544",
           "source": "dogdrip"
         }
       ]
     },
     {
-      "rank": 15,
-      "keyword": "치이카와",
+      "rank": 9,
+      "keyword": "원희",
       "category": "연예",
-      "score": 31,
+      "score": 37,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": -5,
-      "streak": 6,
+      "delta": 0,
+      "streak": 4,
+      "spark": [
+        19,
+        44,
+        43,
+        37
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "런닝맨 원희 말 실수 논란",
+          "url": "https://www.dogdrip.net/738984799",
+          "source": "dogdrip"
+        },
+        {
+          "title": "일본에서 귀엽다 난리난 원희",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486124",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "치이카와",
+      "category": "연예",
+      "score": 35,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 6,
+      "streak": 7,
       "spark": [
         24,
         0,
@@ -534,7 +361,8 @@
         54,
         53,
         32,
-        31
+        31,
+        35
       ],
       "sensitive": false,
       "samples": [
@@ -546,60 +374,56 @@
       ]
     },
     {
-      "rank": 16,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 28,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": -10,
-      "streak": 2,
-      "spark": [
-        52,
-        0,
-        23,
-        29,
-        0,
-        40,
-        28
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 17,
-      "keyword": "조희대",
-      "category": "시사",
-      "score": 24,
-      "mentions": 3,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": -5,
-      "streak": 3,
-      "spark": [
-        29,
-        0,
-        0,
-        0,
-        0,
-        0,
-        89,
-        23,
-        24
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 18,
-      "keyword": "소전2",
+      "rank": 11,
+      "keyword": "블루아카이브",
       "category": "게임",
-      "score": 23,
+      "score": 26,
       "mentions": 5,
       "sources": [
+        "ruliweb"
+      ],
+      "delta": 12,
+      "streak": 4,
+      "spark": [
+        22,
+        20,
+        0,
+        0,
+        0,
+        7,
+        0,
+        21,
+        29,
+        13,
+        26
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "[블루아카] \"선생님이 카자흐스탄 출신이라고요?\"",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693869",
+          "source": "ruliweb"
+        },
+        {
+          "title": "블루아카) 커피의 악마",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693902",
+          "source": "ruliweb"
+        },
+        {
+          "title": "[블루아카] 마나미 질투하는 나기사",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693843",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "카카오톡",
+      "category": "테크",
+      "score": 23,
+      "mentions": 2,
+      "sources": [
+        "inven",
         "ruliweb"
       ],
       "delta": null,
@@ -610,106 +434,90 @@
       "sensitive": false,
       "samples": [
         {
-          "title": "소전2스포) 캬ㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693200",
+          "title": "남녀가 서로 마음에 들때 카톡",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77687559",
           "source": "ruliweb"
         },
         {
-          "title": "소전2,스포)댄들라이는 전자전만 잘하는게 아님",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693131",
-          "source": "ruliweb"
-        },
-        {
-          "title": "소전2)스타 풀돌인증이 엄청 보이는걸 보니",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693164",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 19,
-      "keyword": "로스트아크",
-      "category": "게임",
-      "score": 15,
-      "mentions": 2,
-      "sources": [
-        "inven"
-      ],
-      "delta": -3,
-      "streak": 3,
-      "spark": [
-        14,
-        15,
-        15
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "어쩔수없이 로아 접혔다",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4366941",
-          "source": "inven"
-        },
-        {
-          "title": "*실시간 추가* *실제상황* 로아 공식 유튜브 채널 사라짐",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4367865",
+          "title": "소개팅 대성공후 카톡.jpg",
+          "url": "https://www.inven.co.kr/board/maple/5974/7507905",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 20,
-      "keyword": "명조",
-      "category": "게임",
-      "score": 14,
-      "mentions": 3,
+      "rank": 13,
+      "keyword": "구자욱",
+      "category": "야구",
+      "score": 22,
+      "mentions": 4,
       "sources": [
-        "ruliweb"
+        "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        12,
+        11,
         0,
-        14,
+        18,
         0,
         0,
-        14
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        22
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "명조) 난 이쁘잖아",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693319",
-          "source": "ruliweb"
+          "title": "자욱이햄 오늘 주자창에서 팬들 싸인해주고 사진찍고",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486162",
+          "source": "dcinside"
         },
         {
-          "title": "명조) 버질 모드 근황 .gif",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77692657",
-          "source": "ruliweb"
+          "title": "속보) 구자욱 김건우 맞팔",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486284",
+          "source": "dcinside"
         },
         {
-          "title": "명조]이벤트 장리 너무 좋아서 쌀거같다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77690310",
-          "source": "ruliweb"
+          "title": "박진만 '구자욱 섭섭하지만 남은 애들로 리핏하겠다'",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486179",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 21,
+      "rank": 14,
+      "keyword": "정청래",
+      "category": "시사",
+      "score": 19,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        19
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 15,
       "keyword": "트릭컬",
       "category": "게임",
-      "score": 14,
-      "mentions": 2,
+      "score": 18,
+      "mentions": 4,
       "sources": [
         "ruliweb"
       ],
-      "delta": -4,
-      "streak": 3,
+      "delta": 6,
+      "streak": 4,
       "spark": [
-        11,
-        0,
-        0,
-        0,
         20,
         0,
         0,
@@ -717,158 +525,60 @@
         0,
         17,
         11,
-        14
+        14,
+        18
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "스포/트릭컬) 현시점 정체에 대한 의심이 폭증한 캐릭터.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693269",
+          "title": "[트릭컬] 셀리네, 살 쪘어?",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693887",
           "source": "ruliweb"
         },
         {
-          "title": "(트릭컬) 성형외과 간판 샷",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693217",
+          "title": "[트릭컬] (스포) 킁킁 이게 무슨 냄새지",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693768",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬)이게 되네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693536",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 22,
-      "keyword": "배틀그라운드",
-      "category": "게임",
-      "score": 13,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        13
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "베트남 빠진 배그 e스포츠 대회 뷰어십 근황 ... ㄹㅇ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486254",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 23,
-      "keyword": "도로롱",
-      "category": "기타",
+      "rank": 16,
+      "keyword": "김호령",
+      "category": "야구",
       "score": 13,
       "mentions": 3,
       "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        13
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "도로롱 볶음밥 해줘",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77690030",
-          "source": "ruliweb"
-        },
-        {
-          "title": "도로롱이 유게이들에게 하는말",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77687839",
-          "source": "ruliweb"
-        },
-        {
-          "title": "유게이를 발견한 도로롱",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77692810",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 24,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 13,
-      "mentions": 2,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": -11,
-      "streak": 3,
-      "spark": [
-        18,
-        0,
-        22,
-        20,
-        0,
-        0,
-        0,
-        7,
-        0,
-        21,
-        29,
-        13
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블루아카)히나의 고민해결을 도와주는.manhwa",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77693241",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카] 아리우스의 할로윈",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77678783",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 25,
-      "keyword": "중국",
-      "category": "시사",
-      "score": 11,
-      "mentions": 2,
-      "sources": [
-        "clien",
         "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        11
+        13
       ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 26,
-      "keyword": "일본인",
-      "category": "기타",
-      "score": 9,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -12,
-      "streak": 2,
-      "spark": [
-        8,
-        0,
-        0,
-        9,
-        0,
-        21,
-        9
-      ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "이제 김호령만 4년 60억에 잡으면 완벽한 스토브임",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486120",
+          "source": "dcinside"
+        },
+        {
+          "title": "김호령 효과는 투수 안정화가 크지",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486288",
+          "source": "dcinside"
+        },
+        {
+          "title": "김호령 절대 비싸게 잡으면 안되는 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486264",
+          "source": "dcinside"
+        }
+      ]
     }
   ],
   "fmkoreaSearch": null
