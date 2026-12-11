@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:32:18.449Z",
+  "generatedAt": "2026-12-11T01:32:07.297Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 21,
+      "posts": 20,
       "ok": true
     }
   ],
@@ -57,16 +57,15 @@
       "keyword": "한준호",
       "category": "시사",
       "score": 100,
-      "mentions": 15,
+      "mentions": 9,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
-      "delta": 1,
+      "delta": 0,
       "streak": 49,
       "spark": [
-        74,
         100,
         100,
         100,
@@ -77,6 +76,7 @@
         100,
         100,
         94,
+        100,
         100
       ],
       "sensitive": true,
@@ -86,15 +86,15 @@
       "rank": 2,
       "keyword": "조희대",
       "category": "시사",
-      "score": 42,
-      "mentions": 3,
+      "score": 73,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien",
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
         89,
         23,
@@ -102,7 +102,8 @@
         56,
         33,
         0,
-        42
+        42,
+        73
       ],
       "sensitive": true,
       "samples": []
@@ -111,14 +112,14 @@
       "rank": 3,
       "keyword": "이재명",
       "category": "시사",
-      "score": 34,
-      "mentions": 3,
+      "score": 35,
+      "mentions": 2,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": 10,
-      "streak": 6,
+      "delta": 0,
+      "streak": 7,
       "spark": [
         22,
         0,
@@ -129,7 +130,8 @@
         78,
         66,
         28,
-        34
+        34,
+        35
       ],
       "sensitive": true,
       "samples": []
@@ -138,14 +140,14 @@
       "rank": 4,
       "keyword": "탄핵",
       "category": "시사",
-      "score": 31,
-      "mentions": 4,
+      "score": 32,
+      "mentions": 3,
       "sources": [
         "bobaedream",
-        "inven"
+        "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
         84,
         36,
@@ -154,147 +156,17 @@
         0,
         0,
         0,
-        31
+        31,
+        32
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 5,
-      "keyword": "성동일",
-      "category": "연예",
-      "score": 26,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": 1,
-      "streak": 5,
-      "spark": [
-        36,
-        42,
-        47,
-        68,
-        26
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "성동일 아재 딸 근황",
-          "url": "https://www.dogdrip.net/739050633",
-          "source": "dogdrip"
-        },
-        {
-          "title": "성동일 딸 성빈 무용 프로필 화보",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054117",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "태권도",
+      "keyword": "국회",
       "category": "시사",
-      "score": 24,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        29,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        24
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 7,
-      "keyword": "맥날",
-      "category": "게임",
-      "score": 23,
-      "mentions": 3,
-      "sources": [
-        "dogdrip",
-        "inven"
-      ],
-      "delta": 5,
-      "streak": 2,
-      "spark": [
-        25,
-        0,
-        72,
-        39,
-        0,
-        35,
-        23
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "상품 빼돌린 맥날 알바 근황",
-          "url": "https://www.dogdrip.net/739061953",
-          "source": "dogdrip"
-        },
-        {
-          "title": "겨울쇼케는 맥날에 비유하자면",
-          "url": "https://www.inven.co.kr/board/maple/5974/7507750",
-          "source": "inven"
-        },
-        {
-          "title": "실시간 ㅈ된 맥날 알바",
-          "url": "https://www.dogdrip.net/738996544",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "건물주",
-      "category": "돈",
-      "score": 21,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        56,
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "월세받으니까 지가 뭐라도 되는 줄 아는 건물주",
-          "url": "https://www.dogdrip.net/739057622",
-          "source": "dogdrip"
-        },
-        {
-          "title": "월세 인상하면서 선 넘는 건물주",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054179",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "장관",
-      "category": "시사",
-      "score": 20,
+      "score": 29,
       "mentions": 2,
       "sources": [
         "bobaedream",
@@ -312,16 +184,63 @@
         0,
         0,
         0,
-        20
+        29
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 10,
-      "keyword": "네타냐후",
+      "rank": 6,
+      "keyword": "중3 아들",
+      "category": "기타",
+      "score": 28,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        28
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "중3 아들이 심각한 표정으로 방에 들어왔다",
+          "url": "https://www.dogdrip.net/739013602",
+          "source": "dogdrip"
+        },
+        {
+          "title": "중3 아들이 심각해하는 이유",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054236",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "윤석열",
       "category": "시사",
-      "score": 17,
+      "score": 24,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        24
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 8,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 20,
       "mentions": 2,
       "sources": [
         "clien"
@@ -329,16 +248,45 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        17
+        52,
+        0,
+        23,
+        29,
+        0,
+        40,
+        28,
+        0,
+        0,
+        58,
+        0,
+        20
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 11,
-      "keyword": "우즈베키스탄",
+      "rank": 9,
+      "keyword": "트럼프",
+      "category": "시사",
+      "score": 20,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        20
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 10,
+      "keyword": "마운틴 듀",
       "category": "기타",
-      "score": 14,
+      "score": 20,
       "mentions": 2,
       "sources": [
         "dcinside",
@@ -347,7 +295,10 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        14
+        22,
+        0,
+        0,
+        20
       ],
       "sensitive": false,
       "samples": [
@@ -364,72 +315,44 @@
       ]
     },
     {
-      "rank": 12,
-      "keyword": "대법원장",
+      "rank": 11,
+      "keyword": "국힘",
       "category": "시사",
-      "score": 12,
-      "mentions": 3,
+      "score": 16,
+      "mentions": 2,
       "sources": [
-        "inven"
+        "bobaedream",
+        "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        58,
-        21,
+        19,
         0,
-        12
+        0,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 13,
-      "keyword": "로스트아크",
-      "category": "게임",
-      "score": 8,
-      "mentions": 2,
-      "sources": [
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        14,
-        15,
-        15,
-        0,
-        14,
-        0,
-        8
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "*실시간 추가* *실제상황* 로아 공식 유튜브 채널 사라짐",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4367865",
-          "source": "inven"
-        },
-        {
-          "title": "진지) 로아온 같이가실분 구합니다",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4367221",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "keyword": "메이플스토리",
       "category": "게임",
-      "score": 8,
-      "mentions": 2,
+      "score": 13,
+      "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 3,
+      "streak": 2,
       "spark": [
-        29,
         14,
         11,
         12,
@@ -440,10 +363,16 @@
         0,
         0,
         0,
-        8
+        8,
+        13
       ],
       "sensitive": false,
       "samples": [
+        {
+          "title": "썬데이 메이플",
+          "url": "https://www.inven.co.kr/board/maple/5974/7510013",
+          "source": "inven"
+        },
         {
           "title": "메이플에서 끼면 안되는 칭호",
           "url": "https://www.inven.co.kr/board/maple/5974/7508836",
@@ -457,18 +386,17 @@
       ]
     },
     {
-      "rank": 15,
+      "rank": 13,
       "keyword": "AI",
       "category": "테크",
-      "score": 7,
-      "mentions": 2,
+      "score": 10,
+      "mentions": 3,
       "sources": [
         "dcinside"
       ],
-      "delta": -6,
-      "streak": 2,
+      "delta": 3,
+      "streak": 3,
       "spark": [
-        100,
         44,
         58,
         0,
@@ -479,7 +407,8 @@
         0,
         0,
         100,
-        7
+        7,
+        10
       ],
       "sensitive": false,
       "samples": [
@@ -487,35 +416,51 @@
           "title": "내가 ai로 하는 것",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486346",
           "source": "dcinside"
+        },
+        {
+          "title": "카피출레이션 착시 / 중간선거 / AI 증자 / 환율.txt",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486481",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 16,
-      "keyword": "UFC",
-      "category": "격투기",
-      "score": 7,
+      "rank": 14,
+      "keyword": "일본인",
+      "category": "시사",
+      "score": 6,
       "mentions": 2,
       "sources": [
+        "bobaedream",
         "dcinside"
       ],
-      "delta": 0,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        17,
-        7
+        8,
+        0,
+        0,
+        9,
+        0,
+        21,
+        9,
+        0,
+        0,
+        0,
+        0,
+        6
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "2025 인-파 분쟁 사실 인도가 UFC로 나가니까 파키도 감당 못했음",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486382",
+          "title": "혼자 신라면 12개 + 고명 + 밥까지 말아먹는 일본인..jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486476",
           "source": "dcinside"
         },
         {
-          "title": "찰올이 고른 ufc선수들 주짓수 벨트",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486376",
-          "source": "dcinside"
+          "title": "자국 경제가 30년째 제자리걸음할 줄은 상상도 못 했던 일본인들",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054246",
+          "source": "bobaedream"
         }
       ]
     }

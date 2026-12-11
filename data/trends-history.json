@@ -1,167 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-06T09:31:53.464Z",
-      "keywords": [
-        {
-          "keyword": "정청래",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "아파트",
-          "rank": 2,
-          "score": 88,
-          "sensitive": false
-        },
-        {
-          "keyword": "자영업",
-          "rank": 3,
-          "score": 87,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 4,
-          "score": 80,
-          "sensitive": true
-        },
-        {
-          "keyword": "우즈벡",
-          "rank": 5,
-          "score": 78,
-          "sensitive": false
-        },
-        {
-          "keyword": "지구온난화",
-          "rank": 6,
-          "score": 72,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 7,
-          "score": 66,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 8,
-          "score": 65,
-          "sensitive": true
-        },
-        {
-          "keyword": "변호사",
-          "rank": 9,
-          "score": 62,
-          "sensitive": true
-        },
-        {
-          "keyword": "슈퍼 엘니뇨",
-          "rank": 10,
-          "score": 57,
-          "sensitive": false
-        },
-        {
-          "keyword": "비트코인",
-          "rank": 11,
-          "score": 57,
-          "sensitive": false
-        },
-        {
-          "keyword": "신혼이혼",
-          "rank": 12,
-          "score": 55,
-          "sensitive": false
-        },
-        {
-          "keyword": "뉴욕 중국인 살인사건",
-          "rank": 13,
-          "score": 55,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 14,
-          "score": 54,
-          "sensitive": false
-        },
-        {
-          "keyword": "코스프레",
-          "rank": 15,
-          "score": 51,
-          "sensitive": true
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 16,
-          "score": 43,
-          "sensitive": true
-        },
-        {
-          "keyword": "아주르",
-          "rank": 17,
-          "score": 42,
-          "sensitive": false
-        },
-        {
-          "keyword": "미용실",
-          "rank": 18,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "기데온",
-          "rank": 19,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "원태인",
-          "rank": 20,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 21,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "AGF",
-          "rank": 22,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "박준용",
-          "rank": 23,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본인",
-          "rank": 24,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "엔씨",
-          "rank": 25,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "메피",
-          "rank": 26,
-          "score": 17,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-06T11:31:43.526Z",
       "keywords": [
         {
@@ -6194,6 +6033,95 @@
           "keyword": "UFC",
           "rank": 16,
           "score": 7,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-11T01:32:07.297Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 2,
+          "score": 73,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 3,
+          "score": 35,
+          "sensitive": true
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 4,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "국회",
+          "rank": 5,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "중3 아들",
+          "rank": 6,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "윤석열",
+          "rank": 7,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 8,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 9,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "마운틴 듀",
+          "rank": 10,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "국힘",
+          "rank": 11,
+          "score": 16,
+          "sensitive": true
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 12,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 13,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본인",
+          "rank": 14,
+          "score": 6,
           "sensitive": false
         }
       ]
