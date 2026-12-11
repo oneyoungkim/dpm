@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:32:07.297Z",
+  "generatedAt": "2026-12-11T03:32:07.190Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,26 +47,52 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 20,
+      "posts": 19,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "한준호",
+      "keyword": "탄핵",
       "category": "시사",
       "score": 100,
-      "mentions": 9,
+      "mentions": 6,
       "sources": [
         "bobaedream",
         "clien",
+        "inven"
+      ],
+      "delta": 3,
+      "streak": 3,
+      "spark": [
+        84,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        31,
+        32,
+        100
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 2,
+      "keyword": "한준호",
+      "category": "시사",
+      "score": 59,
+      "mentions": 4,
+      "sources": [
+        "clien",
         "dcinside"
       ],
-      "delta": 0,
+      "delta": -1,
       "streak": 49,
       "spark": [
-        100,
         100,
         100,
         38,
@@ -77,49 +103,52 @@
         100,
         94,
         100,
-        100
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 2,
-      "keyword": "조희대",
-      "category": "시사",
-      "score": 73,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "clien",
-        "inven"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        89,
-        23,
-        24,
-        56,
-        33,
-        0,
-        42,
-        73
+        100,
+        59
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 3,
+      "keyword": "국힘",
+      "category": "시사",
+      "score": 43,
+      "mentions": 3,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": 8,
+      "streak": 2,
+      "spark": [
+        19,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        43
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 4,
       "keyword": "이재명",
       "category": "시사",
-      "score": 35,
+      "score": 38,
       "mentions": 2,
       "sources": [
-        "bobaedream",
-        "clien"
+        "clien",
+        "dcinside"
       ],
-      "delta": 0,
-      "streak": 7,
+      "delta": -1,
+      "streak": 8,
       "spark": [
         22,
         0,
@@ -131,72 +160,102 @@
         66,
         28,
         34,
-        35
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 4,
-      "keyword": "탄핵",
-      "category": "시사",
-      "score": 32,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        84,
-        36,
-        0,
-        0,
-        0,
-        0,
-        0,
-        31,
-        32
+        35,
+        38
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 5,
-      "keyword": "국회",
-      "category": "시사",
-      "score": 29,
+      "keyword": "이재용",
+      "category": "테크",
+      "score": 34,
       "mentions": 2,
       "sources": [
-        "bobaedream",
-        "clien"
+        "clien",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        23,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        29
+        34
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 6,
-      "keyword": "중3 아들",
+      "keyword": "일본",
+      "category": "시사",
+      "score": 33,
+      "mentions": 7,
+      "sources": [
+        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        6,
+        15,
+        12,
+        13,
+        0,
+        0,
+        0,
+        22,
+        38,
+        0,
+        0,
+        33
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "한국에서 하면 큰일나는 일본 문화",
+          "url": "https://www.dogdrip.net/739061821",
+          "source": "dogdrip"
+        },
+        {
+          "title": "전세계 발가벗겨진 일본",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054256",
+          "source": "bobaedream"
+        },
+        {
+          "title": "훌쩍훌쩍 얼마 전 30대 아줌마 발언한 일본 여성의 사과문",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486468",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "성폭행고소",
       "category": "기타",
       "score": 28,
       "mentions": 2,
       "sources": [
-        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        28
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 8,
+      "keyword": "푸드트럭",
+      "category": "연예",
+      "score": 28,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
         "dogdrip"
       ],
       "delta": null,
@@ -207,49 +266,29 @@
       "sensitive": false,
       "samples": [
         {
-          "title": "중3 아들이 심각한 표정으로 방에 들어왔다",
-          "url": "https://www.dogdrip.net/739013602",
+          "title": "백종원 LA 푸드트럭 PD가 급방종한 이유",
+          "url": "https://www.dogdrip.net/739050895",
           "source": "dogdrip"
         },
         {
-          "title": "중3 아들이 심각해하는 이유",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054236",
-          "source": "bobaedream"
+          "title": "[예고] 3일차를 향해 달려가는 푸드트럭!! 특별 게스트의 방문?!",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486495",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 7,
-      "keyword": "윤석열",
-      "category": "시사",
-      "score": 24,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        24
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "keyword": "민주당",
       "category": "시사",
-      "score": 20,
+      "score": 25,
       "mentions": 2,
       "sources": [
         "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
-        52,
-        0,
         23,
         29,
         0,
@@ -259,66 +298,97 @@
         0,
         58,
         0,
-        20
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 9,
-      "keyword": "트럼프",
-      "category": "시사",
-      "score": 20,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        20
+        20,
+        25
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 10,
-      "keyword": "마운틴 듀",
-      "category": "기타",
-      "score": 20,
+      "keyword": "트럼프",
+      "category": "시사",
+      "score": 24,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
+      "delta": -1,
+      "streak": 2,
+      "spark": [
+        20,
+        24
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 11,
+      "keyword": "기부",
+      "category": "게임",
+      "score": 24,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "inven"
+      ],
       "delta": null,
       "streak": 1,
       "spark": [
-        22,
-        0,
-        0,
-        20
+        24
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "우즈베키스탄에서 마운틴 듀 11000원에 살뻔한 유튜버",
-          "url": "https://www.dogdrip.net/739055227",
-          "source": "dogdrip"
+          "title": "이번달 부터 기부 끊었습니다.",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054262",
+          "source": "bobaedream"
         },
         {
-          "title": "우즈베키스탄에서 마운틴 듀 11000원에 살뻔한 유튜버..jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486334",
+          "title": "페이커 보고 기부했다",
+          "url": "https://www.inven.co.kr/board/lol/4625/4293209",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 24,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        24,
+        0,
+        0,
+        24
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "GTA6 은 벌써 VR 모드까지 나왔네요",
+          "url": "https://www.clien.net/service/board/park/19306092",
+          "source": "clien"
+        },
+        {
+          "title": "속보)GTA6 메타 98점행",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486472",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 11,
-      "keyword": "국힘",
+      "rank": 13,
+      "keyword": "경찰",
       "category": "시사",
-      "score": 16,
+      "score": 23,
       "mentions": 2,
       "sources": [
         "bobaedream",
@@ -327,33 +397,126 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        19,
-        0,
-        0,
-        22,
-        0,
-        0,
-        0,
-        0,
-        0,
-        16
+        23
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 12,
+      "rank": 14,
+      "keyword": "모바일 신분증",
+      "category": "테크",
+      "score": 23,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        23
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "506억 들인 모바일 신분증 근황",
+          "url": "https://www.dogdrip.net/739095880",
+          "source": "dogdrip"
+        },
+        {
+          "title": "506억 주고 만들어놓고 많이 안 쓴다는 모바일 신분증..jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486372",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "대법원장",
+      "category": "시사",
+      "score": 20,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        58,
+        21,
+        0,
+        12,
+        0,
+        20
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 16,
+      "keyword": "물도둑",
+      "category": "시사",
+      "score": 20,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        20
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 17,
+      "keyword": "시국선언",
+      "category": "시사",
+      "score": 16,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "연세 고려 한양대 시국선언",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486464",
+          "source": "dcinside"
+        },
+        {
+          "title": "중앙대 일부 학생들 시국선언",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486400",
+          "source": "dcinside"
+        },
+        {
+          "title": "연세대 재학생단체 자유연세 시국선언문",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486543",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 18,
       "keyword": "메이플스토리",
       "category": "게임",
-      "score": 13,
+      "score": 15,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": 3,
-      "streak": 2,
+      "delta": -4,
+      "streak": 3,
       "spark": [
-        14,
         11,
         12,
         0,
@@ -364,7 +527,8 @@
         0,
         0,
         8,
-        13
+        13,
+        15
       ],
       "sensitive": false,
       "samples": [
@@ -386,18 +550,17 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 19,
       "keyword": "AI",
       "category": "테크",
-      "score": 10,
+      "score": 13,
       "mentions": 3,
       "sources": [
         "dcinside"
       ],
-      "delta": 3,
-      "streak": 3,
+      "delta": -4,
+      "streak": 4,
       "spark": [
-        44,
         58,
         0,
         48,
@@ -408,31 +571,60 @@
         0,
         100,
         7,
-        10
+        10,
+        13
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "내가 ai로 하는 것",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486346",
+          "title": "기괴기괴 엔믹스 일본 ai 뮤비",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486426",
           "source": "dcinside"
         },
         {
-          "title": "카피출레이션 착시 / 중간선거 / AI 증자 / 환율.txt",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486481",
+          "title": "내가 ai로 하는 것",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486346",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 14,
-      "keyword": "일본인",
+      "rank": 20,
+      "keyword": "수능",
       "category": "시사",
-      "score": 6,
+      "score": 12,
       "mentions": 2,
       "sources": [
-        "bobaedream",
         "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "속보) 수능 만점자 등장",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486518",
+          "source": "dcinside"
+        },
+        {
+          "title": "싱글벙글 올해 현역 수능 만점자 인터뷰 입갤...JPG",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486550",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "keyword": "중국인",
+      "category": "연예",
+      "score": 11,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
@@ -440,27 +632,32 @@
         8,
         0,
         0,
-        9,
         0,
-        21,
-        9,
+        11,
         0,
         0,
         0,
         0,
-        6
+        0,
+        0,
+        11
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "혼자 신라면 12개 + 고명 + 밥까지 말아먹는 일본인..jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486476",
+          "title": "한국인에 대한 호감도가 급상승 중이라는 중국인들",
+          "url": "https://www.dogdrip.net/739090922",
+          "source": "dogdrip"
+        },
+        {
+          "title": "최근 한국인 호감도 상승중이라는 중국인들",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486526",
           "source": "dcinside"
         },
         {
-          "title": "자국 경제가 30년째 제자리걸음할 줄은 상상도 못 했던 일본인들",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054246",
-          "source": "bobaedream"
+          "title": "싱글벙글 최근 한국인이 좋아졌다는 중국인들",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486548",
+          "source": "dcinside"
         }
       ]
     }
