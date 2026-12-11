@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:07:07.771Z",
+  "generatedAt": "2026-12-11T10:43:22.839Z",
   "events": [
     {
       "id": "11f59bcbc041d14e10b2",
@@ -253,6 +253,43 @@
       "reason": "원문에서 지능형 아이웨어 전체 라인업의 출시일이 12월 10일(미국 및 한국)로 명시되어 있습니다."
     },
     {
+      "id": "400b2ef739e44a9cf476",
+      "title": "GOOBNE ROAD FC 077",
+      "titleKo": "GOOBNE ROAD FC 077",
+      "category": "격투기",
+      "tags": [],
+      "series": "ROAD FC",
+      "startsAt": "2026-12-11T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "ROAD FC",
+      "sourceUrl": "https://roadfc.com/main/event/event.php",
+      "reason": "ROAD FC 공식 이벤트 페이지에 2026년 12월 11일(DECEMBER.FRIDAY.11)로 예정된 GOOBNE ROAD FC 077 항목이 노출됨. (시간 미기재 → 12:00:00+09:00 처리)"
+    },
+    {
+      "id": "c0ce128b447d1990447e",
+      "title": "The Fall of Sil Myrrha Revealed: A Puzzle-Adventure Set in the Universe of Chants of Sennaar",
+      "titleKo": "Sil Myrrha 퍼즐 어드벤처 공개",
+      "category": "게임",
+      "tags": [
+        "Sil Myrrha",
+        "Chants of Sennaar",
+        "Rundisc",
+        "Focus Entertainment"
+      ],
+      "series": "Chants of Sennaar",
+      "startsAt": "2026-12-11T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "live-trigger",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/",
+      "reason": "The Game Awards 2026에서 Sil Myrrha가 공식 공개됐다고 밝혔다."
+    },
+    {
       "id": "9ec198e50f254faef0bb",
       "title": "UFC 6 Pride FC Expansion gameplay details revealed, out December 11",
       "titleKo": "EA Sports UFC 6 Pride FC 확장팩 12월 11일 출시",
@@ -289,24 +326,19 @@
     },
     {
       "id": "29ff86bcda9e2b7dbf64",
-      "title": "ONE 174: Shanghai (12월 12일)",
-      "titleKo": "ONE 174: Shanghai (12월 12일)",
+      "title": "ONE 174: Shanghai",
+      "titleKo": "ONE 174: Shanghai",
       "category": "격투기",
-      "tags": [
-        "ONE 174",
-        "MMA",
-        "ONE Championship",
-        "상하이"
-      ],
+      "tags": [],
       "series": "ONE Championship",
       "startsAt": "2026-12-12T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "scheduled",
       "datePrecision": "date",
-      "confidence": "confirmed",
+      "confidence": "expected",
       "source": "ONE Championship",
       "sourceUrl": "https://www.onefc.com/news/one-championship-returns-to-china-with-one-174-shanghai-on-december-12",
-      "reason": "공식 ONE 기사에 ‘Saturday, December 12’로 개최 날짜가 명시됨(시간은 미정)."
+      "reason": "ONE 공식 뉴스 글에 'Saturday, December 12' 개최가 명시됨. (시간 미기재 → 12:00:00+09:00 처리)"
     },
     {
       "id": "b08f59ff33ffc9816859",
@@ -448,16 +480,16 @@
       "reason": "Hounded가 PS5에 2027년에 출시된다고 예고한다."
     },
     {
-      "id": "57c6f3458b6a8893deea",
+      "id": "dc433f6fc34d10ac6305",
       "title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
-      "titleKo": "Payday: Aces High PS VR2 2027 출시",
+      "titleKo": "페이데이 에이스 하이 PS VR2 2027 출시",
       "category": "게임",
       "tags": [
         "Payday: Aces High",
         "PS VR2",
         "출시"
       ],
-      "series": "Payday",
+      "series": "Payday: Aces High",
       "startsAt": "2027-01-01T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "release-window",
@@ -465,15 +497,14 @@
       "confidence": "expected",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
-      "reason": "Payday: Aces High가 PS VR2에 2027년 중 출시된다고 발표됐다."
+      "reason": "PS VR2로의 출시가 2027년으로만 제시됐다."
     },
     {
       "id": "3952f93fed8fc21aec58",
       "title": "Salt and Sacrilege announced, coming to PS5 next year",
-      "titleKo": "Salt and Sacrilege PS5 출시 발표",
+      "titleKo": "Salt and Sacrilege PS5 내년 출시",
       "category": "게임",
       "tags": [
-        "Salt and Sanctuary",
         "Salt and Sacrilege",
         "PS5",
         "출시"
@@ -486,7 +517,7 @@
       "confidence": "expected",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
-      "reason": "Salt and Sacrilege가 ‘next year’로 PS5에 온다고 발표됐다."
+      "reason": "PS5 출시가 ‘내년’으로만 언급돼 구체 날짜가 제시되지 않았다."
     },
     {
       "id": "7149a949a2ad9050bdd0",
@@ -547,6 +578,26 @@
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/news/action-packed-main-event-yair-rodriguez-vs-steve-garcia-headlines-ufc-return-to-dallas-texas",
       "reason": "UFC 공식 뉴스에서 해당 대회가 ‘Saturday, January 16, 2027’(댈러스)로 명시됨."
+    },
+    {
+      "id": "d5a817197f45c5fd5ebd",
+      "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
+      "titleKo": "Forza Horizon 6 Racers Paradise DLC 출시",
+      "category": "게임",
+      "tags": [
+        "Forza Horizon 6",
+        "Racers Paradise",
+        "DLC"
+      ],
+      "series": "Forza Horizon 6",
+      "startsAt": "2027-01-21T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+      "reason": "Forza Horizon 6: Racers Paradise가 1월 21일 출시된다고 안내됐다."
     },
     {
       "id": "8d35765a03179b0441e4",
@@ -840,6 +891,25 @@
       "reason": "ONE 공식 이벤트 페이지에 ‘Friday, March 26, 2027’ 개최 날짜가 명시되어 있음."
     },
     {
+      "id": "361b0696c299509c9854",
+      "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time",
+      "titleKo": "Spyro A Realm Beyond 출시",
+      "category": "게임",
+      "tags": [
+        "Spyro",
+        "A Realm Beyond"
+      ],
+      "series": "Spyro",
+      "startsAt": "2027-04-02T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
+      "reason": "Spyro: A Realm Beyond가 2027년 4월 2일 출시된다고 발표됐다."
+    },
+    {
       "id": "dd0a32b34a26cd8a6a9b",
       "title": "ONE 174 (4/3)",
       "category": "격투기",
@@ -874,6 +944,25 @@
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/09/03/final-fantasy-vii-revelation-launches-on-ps5-april-8-2027/",
       "reason": "Final Fantasy VII Revelation이 2027년 4월 8일 PS5에 출시된다고 확정합니다."
+    },
+    {
+      "id": "201314ed88ea8248562a",
+      "title": "How the Umbral Grapple is Evolving Combat for Lords of the Fallen II",
+      "titleKo": "Lords of the Fallen II 출시",
+      "category": "게임",
+      "tags": [
+        "Lords of the Fallen II",
+        "Umbral Grapple"
+      ],
+      "series": "Lords of the Fallen",
+      "startsAt": "2027-04-29T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/10/how-the-umbral-grapple-is-evolving-combat-for-lords-of-the-fallen-ii/",
+      "reason": "Lords of the Fallen II가 2027년 4월 29일 출시된다고 공식 발표됐다."
     },
     {
       "id": "1fd12874178b4277983e",
@@ -914,6 +1003,26 @@
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/11/13/guild-saga-vanished-worlds-brings-tactical-adventure-to-ps5-in-may-2027/",
       "reason": "Guild Saga: Vanished Worlds가 2027년 5월 PS5에 출시된다고 밝힌 공식 일정입니다."
+    },
+    {
+      "id": "a1a5c004b1f944cfdef6",
+      "title": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
+      "titleKo": "고스트 오브 워 페이 이야기 트레일러 공개",
+      "category": "게임",
+      "tags": [
+        "God of War",
+        "트레일러",
+        "출시"
+      ],
+      "series": "God of War",
+      "startsAt": "2027-05-20T00:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
+      "reason": "God of War Laufey의 이야기 트레일러에서 2027년 5월 20일 제공 예정이 안내됐다."
     }
   ]
 }
