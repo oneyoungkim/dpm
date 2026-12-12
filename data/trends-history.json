@@ -1,83 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-07T11:32:09.580Z",
-      "keywords": [
-        {
-          "keyword": "AI",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 2,
-          "score": 87,
-          "sensitive": true
-        },
-        {
-          "keyword": "정청래",
-          "rank": 3,
-          "score": 53,
-          "sensitive": true
-        },
-        {
-          "keyword": "대한민국",
-          "rank": 4,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "대통령",
-          "rank": 5,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "김세의",
-          "rank": 6,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 7,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 8,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "흉성",
-          "rank": 9,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 10,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "비트코인",
-          "rank": 11,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 12,
-          "score": 12,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-07T13:32:21.849Z",
       "keywords": [
         {
@@ -6247,6 +6170,161 @@
         {
           "keyword": "오버워치",
           "rank": 24,
+          "score": 5,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-12T03:32:06.309Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "챗GPT",
+          "rank": 2,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 3,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "대법원장",
+          "rank": 4,
+          "score": 31,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 5,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "아스트라",
+          "rank": 6,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "아파트",
+          "rank": 7,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "흑인",
+          "rank": 8,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 9,
+          "score": 19,
+          "sensitive": true
+        },
+        {
+          "keyword": "월드컵",
+          "rank": 10,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "수산시장",
+          "rank": 11,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "유출",
+          "rank": 12,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "명조",
+          "rank": 13,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "쇼케",
+          "rank": 14,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 15,
+          "score": 13,
+          "sensitive": true
+        },
+        {
+          "keyword": "글자",
+          "rank": 16,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "유시민",
+          "rank": 17,
+          "score": 11,
+          "sensitive": true
+        },
+        {
+          "keyword": "공무원",
+          "rank": 18,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "장동혁",
+          "rank": 19,
+          "score": 9,
+          "sensitive": true
+        },
+        {
+          "keyword": "수능",
+          "rank": 20,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 21,
+          "score": 8,
+          "sensitive": true
+        },
+        {
+          "keyword": "중국인",
+          "rank": 22,
+          "score": 7,
+          "sensitive": true
+        },
+        {
+          "keyword": "Astra",
+          "rank": 23,
+          "score": 6,
+          "sensitive": false
+        },
+        {
+          "keyword": "오버워치",
+          "rank": 24,
+          "score": 5,
+          "sensitive": false
+        },
+        {
+          "keyword": "인도",
+          "rank": 25,
           "score": 5,
           "sensitive": false
         }
