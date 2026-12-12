@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:31:48.397Z",
+  "generatedAt": "2026-12-12T09:31:47.155Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 25,
+      "posts": 23,
       "ok": true
     }
   ],
@@ -59,15 +59,16 @@
       "score": 100,
       "mentions": 4,
       "sources": [
+        "clien",
         "dcinside",
-        "dogdrip",
-        "ruliweb"
+        "dogdrip"
       ],
-      "delta": 1,
-      "streak": 3,
+      "delta": 0,
+      "streak": 4,
       "spark": [
         35,
         60,
+        100,
         100
       ],
       "sensitive": false,
@@ -78,9 +79,9 @@
           "source": "dogdrip"
         },
         {
-          "title": "오늘 나온 gpt 아스트라 6.3 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77710818",
-          "source": "ruliweb"
+          "title": "GPT-6.3 Astra 2시간 돌려 남산타워 디오라마 만든 유저가 있네요.",
+          "url": "https://www.clien.net/service/board/park/19306866",
+          "source": "clien"
         },
         {
           "title": "오늘 나온 gpt 아스트라 6.3 근황.jpg",
@@ -91,90 +92,17 @@
     },
     {
       "rank": 2,
-      "keyword": "탄핵",
+      "keyword": "한준호",
       "category": "시사",
-      "score": 83,
+      "score": 72,
       "mentions": 4,
       "sources": [
+        "bobaedream",
         "clien",
         "dcinside"
       ],
-      "delta": 1,
-      "streak": 2,
-      "spark": [
-        31,
-        100,
-        29,
-        100,
-        46,
-        100,
-        100,
-        45,
-        0,
-        0,
-        75,
-        83
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 3,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 77,
-      "mentions": 6,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        12,
-        61,
-        51,
-        23,
-        0,
-        0,
-        14,
-        0,
-        0,
-        0,
-        0,
-        77
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "ㅆㄷ)요네즈 켄시에게 터진 AI논란의 이유",
-          "url": "https://www.dogdrip.net/739287231",
-          "source": "dogdrip"
-        },
-        {
-          "title": "AI 업계에서 속도 조절이 불가능한 이유.manhwa",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487117",
-          "source": "dcinside"
-        },
-        {
-          "title": "AI 업계에서 속도 조절이 불가능한 이유.manhwa",
-          "url": "https://www.dogdrip.net/739279362",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "keyword": "한준호",
-      "category": "시사",
-      "score": 71,
-      "mentions": 6,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -3,
-      "streak": 10,
+      "delta": 2,
+      "streak": 11,
       "spark": [
         36,
         22,
@@ -185,192 +113,161 @@
         100,
         100,
         100,
-        71
+        71,
+        72
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 3,
+      "keyword": "흑인",
+      "category": "시사",
+      "score": 62,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        21,
+        81,
+        0,
+        62
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 4,
+      "keyword": "탄핵",
+      "category": "시사",
+      "score": 53,
+      "mentions": 4,
+      "sources": [
+        "clien"
+      ],
+      "delta": -2,
+      "streak": 3,
+      "spark": [
+        100,
+        29,
+        100,
+        46,
+        100,
+        100,
+        45,
+        0,
+        0,
+        75,
+        83,
+        53
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 5,
-      "keyword": "대법원장",
-      "category": "시사",
-      "score": 60,
-      "mentions": 3,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        25,
-        64,
-        0,
-        39,
-        0,
-        34,
-        0,
-        15,
-        12,
-        31,
-        0,
-        60
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 6,
-      "keyword": "동양인",
-      "category": "시사",
+      "keyword": "쇼케",
+      "category": "게임",
       "score": 51,
-      "mentions": 2,
+      "mentions": 8,
       "sources": [
-        "bobaedream",
+        "inven",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
+        17,
+        13,
+        17,
+        11,
+        13,
+        14,
+        12,
+        13,
+        0,
+        0,
         51
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 7,
-      "keyword": "아스트라",
-      "category": "테크",
-      "score": 50,
-      "mentions": 5,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": 11,
-      "streak": 5,
-      "spark": [
-        23,
-        7,
-        25,
-        26,
-        50
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "오늘 나온 gpt 아스트라 6.3 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77710818",
+          "title": "쇼케 공지 뜸",
+          "url": "https://www.inven.co.kr/board/maple/5974/7512116",
+          "source": "inven"
+        },
+        {
+          "title": "메이플 쇼케보다가 누구 하나 생각나서 급 분노 올라옴",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713534",
           "source": "ruliweb"
         },
         {
-          "title": "오늘 나온 gpt 아스트라 6.3 근황.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487158",
-          "source": "dcinside"
-        },
-        {
-          "title": "아스트라 벤치마크 평가",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487123",
-          "source": "dcinside"
+          "title": "쇼케 보러가신다는 크로아 \"떼깽\"님",
+          "url": "https://www.inven.co.kr/board/maple/5974/7515429",
+          "source": "inven"
         }
       ]
     },
     {
-      "rank": 8,
-      "keyword": "조희대",
-      "category": "시사",
-      "score": 48,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": -4,
-      "streak": 2,
-      "spark": [
-        91,
-        98,
-        68,
-        100,
-        62,
-        57,
-        29,
-        0,
-        0,
-        74,
-        48
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 9,
-      "keyword": "국힘",
-      "category": "시사",
-      "score": 48,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        48
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "미국",
-      "category": "시사",
-      "score": 40,
+      "rank": 6,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 51,
       "mentions": 5,
       "sources": [
-        "dcinside",
-        "dogdrip",
-        "ruliweb"
+        "bobaedream",
+        "dcinside"
       ],
-      "delta": 4,
-      "streak": 5,
+      "delta": -1,
+      "streak": 2,
       "spark": [
-        9,
-        5,
-        13,
-        38,
-        40
+        61,
+        51,
+        23,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        77,
+        51
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "현재 재난 비상사태 선포하고 난리 난 미국 근황",
-          "url": "https://www.dogdrip.net/739254879",
-          "source": "dogdrip"
-        },
-        {
-          "title": "와들와들 미국, 쿠바 침공 임박",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487190",
+          "title": "AI 업계에서 속도 조절이 불가능한 이유.manhwa",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487117",
           "source": "dcinside"
         },
         {
-          "title": "미국 이슬람센터 총기난사 발생",
-          "url": "https://www.dogdrip.net/739255217",
-          "source": "dogdrip"
+          "title": "AI의 폐혜",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054630",
+          "source": "bobaedream"
+        },
+        {
+          "title": "전문직들 ai발전에 따라 골대 옮기기 너무 웃김",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487217",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 11,
+      "rank": 7,
       "keyword": "민주당",
       "category": "시사",
-      "score": 39,
-      "mentions": 3,
+      "score": 49,
+      "mentions": 4,
       "sources": [
         "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 4,
+      "streak": 2,
       "spark": [
         13,
         10,
@@ -382,193 +279,294 @@
         0,
         19,
         0,
-        39
+        39,
+        49
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 12,
-      "keyword": "이삭토스트",
-      "category": "기타",
-      "score": 35,
+      "rank": 8,
+      "keyword": "넷플릭스",
+      "category": "테크",
+      "score": 45,
       "mentions": 2,
       "sources": [
-        "bobaedream",
+        "clien",
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        35
+        45
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "우리동네 이삭토스트 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77709332",
+          "title": "넷플릭스에 호프나와서 봤는데 (스포)",
+          "url": "https://www.clien.net/service/board/park/19306851",
+          "source": "clien"
+        },
+        {
+          "title": "넷플릭스) 에반게리온 신극장판 공개 예고편",
+          "url": "https://bbs.ruliweb.com/best/board/300015/read/2445837",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "정지선",
+      "category": "연예",
+      "score": 45,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        45
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "MZ 직원들 때문에 빡친 적이 있다는 정지선 셰프",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054518",
+          "source": "bobaedream"
+        },
+        {
+          "title": "정지선에게 황당 요구한 MZ직원, \"본인 결혼식 날 매장 문 닫아달라\"",
+          "url": "https://www.dogdrip.net/739278990",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "헬스장",
+      "category": "기타",
+      "score": 41,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        41
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "환불신청하면 욕하는 헬스장",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054481",
+          "source": "bobaedream"
+        },
+        {
+          "title": "환불신청하면 욕하는 헬스장",
+          "url": "https://www.dogdrip.net/739249472",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "수출액",
+      "category": "시사",
+      "score": 39,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        39
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "반도체 제외한 '한국 vs 일본' 수출액 비교",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77710352",
           "source": "ruliweb"
         },
         {
-          "title": "이삭토스트 그 알바생 영상 보셨습니까. 저는 배달기사 아저씨한테 웃었습니다",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054590",
+          "title": "반도체 제외한 '한국 vs 일본' 수출액 비교",
+          "url": "https://www.dogdrip.net/739289252",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "상장",
+      "category": "돈",
+      "score": 33,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        33
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "상장 후 70% 하락한 종목",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054534",
           "source": "bobaedream"
         }
       ]
     },
     {
       "rank": 13,
-      "keyword": "아파트",
-      "category": "돈",
+      "keyword": "미국",
+      "category": "시사",
+      "score": 32,
+      "mentions": 4,
+      "sources": [
+        "dcinside",
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": -3,
+      "streak": 6,
+      "spark": [
+        9,
+        5,
+        13,
+        38,
+        40,
+        32
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 14,
+      "keyword": "Astra",
+      "category": "테크",
       "score": 32,
       "mentions": 2,
       "sources": [
-        "dcinside",
-        "dogdrip"
+        "clien",
+        "dcinside"
       ],
-      "delta": -1,
-      "streak": 3,
+      "delta": 4,
+      "streak": 2,
       "spark": [
-        23,
-        51,
+        6,
+        6,
+        0,
+        12,
         32
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "하자 논란 아파트가 논란을 벗어난 방법..jpg",
-          "url": "https://www.dogdrip.net/739261521",
-          "source": "dogdrip"
+          "title": "GPT-6.3 Astra 2시간 돌려 남산타워 디오라마 만든 유저가 있네요.",
+          "url": "https://www.clien.net/service/board/park/19306866",
+          "source": "clien"
         },
         {
-          "title": "서울 경기도 중저가 아파트 근황 ㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487244",
+          "title": "6.3 Astra 웹 아레나 1위",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487092",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 14,
-      "keyword": "쇼케이스",
-      "category": "게임",
-      "score": 30,
-      "mentions": 8,
-      "sources": [
-        "inven"
-      ],
-      "delta": -1,
-      "streak": 2,
-      "spark": [
-        42,
-        30
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "쇼케전 출산이라니",
-          "url": "https://www.inven.co.kr/board/maple/5974/7514617",
-          "source": "inven"
-        },
-        {
-          "title": "난 쇼케 출입자체를 못하네 안가길잘했다",
-          "url": "https://www.inven.co.kr/board/maple/5974/7513929",
-          "source": "inven"
-        },
-        {
-          "title": "쇼케 공지 뜸",
-          "url": "https://www.inven.co.kr/board/maple/5974/7512116",
-          "source": "inven"
-        }
-      ]
-    },
-    {
       "rank": 15,
-      "keyword": "글자",
-      "category": "게임",
-      "score": 27,
-      "mentions": 4,
+      "keyword": "재판",
+      "category": "시사",
+      "score": 31,
+      "mentions": 2,
       "sources": [
-        "inven"
+        "clien"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        12,
-        0,
-        27
+        31
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "(ㅇㅂ) 글자 방송쉬고 템파는중인이유",
-          "url": "https://www.inven.co.kr/board/maple/5974/7512778",
-          "source": "inven"
-        },
-        {
-          "title": "ㅇㅂ) 글자 인벤 글 관련 공지",
-          "url": "https://www.inven.co.kr/board/maple/5974/7513158",
-          "source": "inven"
-        },
-        {
-          "title": "ㅇㅂ) 글자 좀 그만 괴롭혀라",
-          "url": "https://www.inven.co.kr/board/maple/5974/7513245",
-          "source": "inven"
-        }
-      ]
+      "sensitive": true,
+      "samples": []
     },
     {
       "rank": 16,
-      "keyword": "MCU",
-      "category": "연예",
-      "score": 25,
+      "keyword": "조희대",
+      "category": "시사",
+      "score": 30,
       "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": -8,
+      "streak": 3,
+      "spark": [
+        91,
+        98,
+        68,
+        100,
+        62,
+        57,
+        29,
+        0,
+        0,
+        74,
+        48,
+        30
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 17,
+      "keyword": "메이플스토리",
+      "category": "게임",
+      "score": 28,
+      "mentions": 6,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        25
+        17,
+        16,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        28
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "MCU) 초인혈청의 부작용은 내면증폭이 있다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77712130",
+          "title": "메이플)\"여기서 1등하는 얘를 3월에 이벤트 캐릭터로 키울 수 있습니다!\"",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713419",
           "source": "ruliweb"
         },
         {
-          "title": "MCU)와이엇 러셀이 말하는 존워커란?",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77712027",
+          "title": "메이플) 다시보는 재패니주 메평",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713509",
           "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "keyword": "오버워치",
-      "category": "게임",
-      "score": 21,
-      "mentions": 2,
-      "sources": [
-        "inven",
-        "ruliweb"
-      ],
-      "delta": 8,
-      "streak": 6,
-      "spark": [
-        5,
-        5,
-        5,
-        5,
-        15,
-        21
-      ],
-      "sensitive": false,
-      "samples": [
+        },
         {
-          "title": "속보) 메이플스토리×오버워치 콜라보",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77712362",
+          "title": "메이플) 진짜 파맛첵스 될뻔한건데",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713451",
           "source": "ruliweb"
         }
       ]
@@ -577,15 +575,14 @@
       "rank": 18,
       "keyword": "블루아카이브",
       "category": "게임",
-      "score": 20,
-      "mentions": 2,
+      "score": 28,
+      "mentions": 5,
       "sources": [
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
-        39,
         45,
         33,
         20,
@@ -596,24 +593,167 @@
         14,
         27,
         0,
-        20
+        20,
+        28
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "블루아카) ㅅㅅ하면 나갈 수 없는 방",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713450",
+          "source": "ruliweb"
+        },
+        {
+          "title": "블루아카] 대다수 선생보다 키 큰 학생",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713440",
+          "source": "ruliweb"
+        },
+        {
+          "title": "블루아카) 흑흑 키사히나 스케치끝이야",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77705976",
+          "source": "ruliweb"
+        }
+      ]
     },
     {
       "rank": 19,
-      "keyword": "서울대",
-      "category": "시사",
-      "score": 16,
+      "keyword": "김창섭",
+      "category": "게임",
+      "score": 28,
       "mentions": 2,
       "sources": [
+        "inven",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        28
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "김창섭필독)오늘 쇼케에서 꼭 나와야 하는말 1위",
+          "url": "https://www.inven.co.kr/board/maple/5974/7514952",
+          "source": "inven"
+        },
+        {
+          "title": "메이플) 김창섭 메이플 디렉터 종신선언",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713548",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "keyword": "커플",
+      "category": "연예",
+      "score": 27,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        27
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "어떤 커플이 결별한 이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713456",
+          "source": "ruliweb"
+        },
+        {
+          "title": "헬창 커플 데이트",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054632",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "keyword": "화가",
+      "category": "연예",
+      "score": 27,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
         "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        16
+        27
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "인도형 화가 많이 나지요",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054550",
+          "source": "bobaedream"
+        },
+        {
+          "title": "싱글벙글..역대 가장 아름다운 밤을 그렸다는 화가",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487134",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "keyword": "아스트라",
+      "category": "게임",
+      "score": 23,
+      "mentions": 6,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -12,
+      "streak": 6,
+      "spark": [
+        23,
+        7,
+        25,
+        26,
+        50,
+        23
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "오늘 나온 gpt 아스트라 6.3 근황.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487158",
+          "source": "dcinside"
+        },
+        {
+          "title": "6.3 아스트라, 최고난도 영상의학 문제 올클리어",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487269",
+          "source": "dcinside"
+        },
+        {
+          "title": "아스트라 벤치마크 평가",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487123",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "keyword": "서울대",
+      "category": "시사",
+      "score": 17,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -5,
+      "streak": 2,
+      "spark": [
+        16,
+        17
       ],
       "sensitive": false,
       "samples": [
@@ -630,55 +770,33 @@
       ]
     },
     {
-      "rank": 20,
-      "keyword": "트릭컬",
-      "category": "게임",
-      "score": 15,
-      "mentions": 2,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": -3,
-      "streak": 5,
-      "spark": [
-        31,
-        23,
-        0,
-        0,
-        0,
-        7,
-        0,
-        8,
-        12,
-        8,
-        36,
-        15
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "트릭컬) 분노하는 아멜리아",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77711387",
-          "source": "ruliweb"
-        },
-        {
-          "title": "트릭컬)딸 등교 준비하다 비상 소식들은 프리클",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77711869",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 21,
-      "keyword": "문재인",
+      "rank": 24,
+      "keyword": "장관",
       "category": "시사",
-      "score": 14,
+      "score": 16,
       "mentions": 2,
       "sources": [
         "bobaedream"
       ],
       "delta": null,
       "streak": 1,
+      "spark": [
+        16
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 25,
+      "keyword": "문재인",
+      "category": "시사",
+      "score": 15,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": -4,
+      "streak": 2,
       "spark": [
         9,
         0,
@@ -689,39 +807,79 @@
         0,
         0,
         0,
-        14
+        14,
+        15
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 22,
-      "keyword": "Astra",
+      "rank": 26,
+      "keyword": "로스트아크",
       "category": "게임",
-      "score": 12,
+      "score": 13,
       "mentions": 2,
       "sources": [
-        "dcinside"
+        "inven"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        6,
-        6,
-        0,
-        12
+        13
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "6.3 Astra 웹 아레나 1위",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487092",
-          "source": "dcinside"
+          "title": "로아 공식 금손 근황",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4371038",
+          "source": "inven"
         },
         {
-          "title": "6.3 Astra AA 로보틱스 벤치",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487088",
-          "source": "dcinside"
+          "title": "로스트아크 공명 시스템 도입 ㅋㅋ",
+          "url": "https://www.inven.co.kr/board/maple/5974/7517675",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 9,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "반도체 제외한 '한국 vs 일본' 수출액 비교",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77710352",
+          "source": "ruliweb"
+        },
+        {
+          "title": "일본 회사에 있다는 유형",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713503",
+          "source": "ruliweb"
+        },
+        {
+          "title": "일본과 절대 경제적 협력을 하면 안되는 이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77713475",
+          "source": "ruliweb"
         }
       ]
     }
