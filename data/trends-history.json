@@ -1,101 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-07T15:32:21.539Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "당대표",
-          "rank": 2,
-          "score": 46,
-          "sensitive": true
-        },
-        {
-          "keyword": "아나운서",
-          "rank": 3,
-          "score": 41,
-          "sensitive": true
-        },
-        {
-          "keyword": "김세의",
-          "rank": 4,
-          "score": 38,
-          "sensitive": true
-        },
-        {
-          "keyword": "한복",
-          "rank": 5,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "대통령",
-          "rank": 6,
-          "score": 31,
-          "sensitive": true
-        },
-        {
-          "keyword": "토르",
-          "rank": 7,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 8,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 9,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "다나",
-          "rank": 10,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "정청래",
-          "rank": 11,
-          "score": 18,
-          "sensitive": true
-        },
-        {
-          "keyword": "흉성",
-          "rank": 12,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "비트코인",
-          "rank": 13,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "서울대",
-          "rank": 14,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "코스피",
-          "rank": 15,
-          "score": 10,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-07T17:32:07.003Z",
       "keywords": [
         {
@@ -6362,6 +6267,143 @@
           "keyword": "오버워치",
           "rank": 23,
           "score": 15,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-12T07:31:48.397Z",
+      "keywords": [
+        {
+          "keyword": "챗GPT",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 2,
+          "score": 83,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 3,
+          "score": 77,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 4,
+          "score": 71,
+          "sensitive": true
+        },
+        {
+          "keyword": "대법원장",
+          "rank": 5,
+          "score": 60,
+          "sensitive": true
+        },
+        {
+          "keyword": "동양인",
+          "rank": 6,
+          "score": 51,
+          "sensitive": true
+        },
+        {
+          "keyword": "아스트라",
+          "rank": 7,
+          "score": 50,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 8,
+          "score": 48,
+          "sensitive": true
+        },
+        {
+          "keyword": "국힘",
+          "rank": 9,
+          "score": 48,
+          "sensitive": true
+        },
+        {
+          "keyword": "미국",
+          "rank": 10,
+          "score": 40,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 11,
+          "score": 39,
+          "sensitive": true
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 12,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "아파트",
+          "rank": 13,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "쇼케이스",
+          "rank": 14,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "글자",
+          "rank": 15,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 16,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "오버워치",
+          "rank": 17,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 18,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "서울대",
+          "rank": 19,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 20,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "문재인",
+          "rank": 21,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "Astra",
+          "rank": 22,
+          "score": 12,
           "sensitive": false
         }
       ]
