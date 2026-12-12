@@ -1,119 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-08T05:31:46.419Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 2,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "정청래",
-          "rank": 3,
-          "score": 94,
-          "sensitive": true
-        },
-        {
-          "keyword": "남자친구",
-          "rank": 4,
-          "score": 91,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 5,
-          "score": 74,
-          "sensitive": true
-        },
-        {
-          "keyword": "뉴욕",
-          "rank": 6,
-          "score": 62,
-          "sensitive": true
-        },
-        {
-          "keyword": "부산 브릿지 마라톤",
-          "rank": 7,
-          "score": 58,
-          "sensitive": false
-        },
-        {
-          "keyword": "이순채",
-          "rank": 8,
-          "score": 55,
-          "sensitive": false
-        },
-        {
-          "keyword": "고향사랑기부금",
-          "rank": 9,
-          "score": 55,
-          "sensitive": true
-        },
-        {
-          "keyword": "빌런",
-          "rank": 10,
-          "score": 54,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 11,
-          "score": 47,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 12,
-          "score": 41,
-          "sensitive": false
-        },
-        {
-          "keyword": "제주도",
-          "rank": 13,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "다나",
-          "rank": 14,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "소유무소유",
-          "rank": 15,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "털천지",
-          "rank": 16,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 17,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 18,
-          "score": 17,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-08T07:31:47.646Z",
       "keywords": [
         {
@@ -6650,6 +6537,143 @@
           "keyword": "OAI",
           "rank": 26,
           "score": 7,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-12T21:31:35.651Z",
+      "keywords": [
+        {
+          "keyword": "이재명",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 2,
+          "score": 73,
+          "sensitive": true
+        },
+        {
+          "keyword": "국힘",
+          "rank": 3,
+          "score": 48,
+          "sensitive": true
+        },
+        {
+          "keyword": "정부",
+          "rank": 4,
+          "score": 47,
+          "sensitive": true
+        },
+        {
+          "keyword": "구급차",
+          "rank": 5,
+          "score": 39,
+          "sensitive": true
+        },
+        {
+          "keyword": "살인사건",
+          "rank": 6,
+          "score": 37,
+          "sensitive": true
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 7,
+          "score": 34,
+          "sensitive": true
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 8,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 9,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "성폭행",
+          "rank": 10,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 11,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "시계",
+          "rank": 12,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "쇼케",
+          "rank": 13,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "시국선언",
+          "rank": 14,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "한준호",
+          "rank": 15,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "자석펫",
+          "rank": 16,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "유시민",
+          "rank": 17,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "중국인",
+          "rank": 18,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "T1",
+          "rank": 19,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "대만",
+          "rank": 20,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "인도",
+          "rank": 21,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본인",
+          "rank": 22,
+          "score": 8,
           "sensitive": false
         }
       ]
