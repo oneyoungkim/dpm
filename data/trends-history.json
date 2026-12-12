@@ -1,125 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-07T19:34:39.556Z",
-      "keywords": [
-        {
-          "keyword": "AI",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 2,
-          "score": 88,
-          "sensitive": true
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 3,
-          "score": 52,
-          "sensitive": true
-        },
-        {
-          "keyword": "토르",
-          "rank": 4,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "조선족",
-          "rank": 5,
-          "score": 26,
-          "sensitive": true
-        },
-        {
-          "keyword": "둠스데이",
-          "rank": 6,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 7,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "정청래",
-          "rank": 8,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "AGF",
-          "rank": 9,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 10,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "다나",
-          "rank": 11,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "흉성",
-          "rank": 12,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "챗GPT",
-          "rank": 13,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "중국",
-          "rank": 14,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "구자욱",
-          "rank": 15,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 16,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "코스피",
-          "rank": 17,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "인스타",
-          "rank": 18,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "미국",
-          "rank": 19,
-          "score": 8,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-07T21:31:52.324Z",
       "keywords": [
         {
@@ -6482,6 +6363,167 @@
           "keyword": "일본",
           "rank": 27,
           "score": 9,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-12T11:31:32.523Z",
+      "keywords": [
+        {
+          "keyword": "챗GPT",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 2,
+          "score": 72,
+          "sensitive": true
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 3,
+          "score": 49,
+          "sensitive": true
+        },
+        {
+          "keyword": "흑인",
+          "rank": 4,
+          "score": 41,
+          "sensitive": true
+        },
+        {
+          "keyword": "김용민",
+          "rank": 5,
+          "score": 38,
+          "sensitive": true
+        },
+        {
+          "keyword": "아스트라",
+          "rank": 6,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "국힘",
+          "rank": 7,
+          "score": 34,
+          "sensitive": true
+        },
+        {
+          "keyword": "GPT-6.3",
+          "rank": 8,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "페이블",
+          "rank": 9,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 10,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 11,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 12,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "화가",
+          "rank": 13,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 14,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "쇼케",
+          "rank": 15,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "글자",
+          "rank": 16,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "신창섭",
+          "rank": 17,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국인",
+          "rank": 18,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "소전2",
+          "rank": 19,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "성폭행",
+          "rank": 20,
+          "score": 13,
+          "sensitive": true
+        },
+        {
+          "keyword": "서울대",
+          "rank": 21,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "원신",
+          "rank": 22,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "인스타",
+          "rank": 23,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 24,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "북한",
+          "rank": 25,
+          "score": 7,
+          "sensitive": true
+        },
+        {
+          "keyword": "인도",
+          "rank": 26,
+          "score": 6,
           "sensitive": false
         }
       ]
