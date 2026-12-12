@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:43:22.839Z",
+  "generatedAt": "2026-12-12T10:51:08.294Z",
   "events": [
     {
       "id": "11f59bcbc041d14e10b2",
@@ -341,6 +341,26 @@
       "reason": "ONE 공식 뉴스 글에 'Saturday, December 12' 개최가 명시됨. (시간 미기재 → 12:00:00+09:00 처리)"
     },
     {
+      "id": "8e52c1b38d27cd2c417a",
+      "title": "ROAD FC 077 (12월 12일)",
+      "titleKo": "ROAD FC 077",
+      "category": "격투기",
+      "tags": [
+        "로드FC",
+        "MMA",
+        "KOREA"
+      ],
+      "series": "ROAD FC",
+      "startsAt": "2026-12-12T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "ROAD FC",
+      "sourceUrl": "https://roadfc.com/main/event/event.php",
+      "reason": "ROAD FC 공식 이벤트 페이지에 ‘DECEMBER. SATURDAY. 12’로 12월 12일 일정이 표시됨."
+    },
+    {
       "id": "b08f59ff33ffc9816859",
       "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
       "titleKo": "Sneaky Sasquatch 연말 업데이트 공개",
@@ -580,16 +600,17 @@
       "reason": "UFC 공식 뉴스에서 해당 대회가 ‘Saturday, January 16, 2027’(댈러스)로 명시됨."
     },
     {
-      "id": "d5a817197f45c5fd5ebd",
+      "id": "78f792af096bfd165636",
       "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
-      "titleKo": "Forza Horizon 6 Racers Paradise DLC 출시",
+      "titleKo": "Forza Horizon 6: Racers Paradise DLC 출시",
       "category": "게임",
       "tags": [
         "Forza Horizon 6",
         "Racers Paradise",
-        "DLC"
+        "DLC",
+        "Playground Games"
       ],
-      "series": "Forza Horizon 6",
+      "series": "Forza Horizon",
       "startsAt": "2027-01-21T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "release-window",
@@ -597,7 +618,7 @@
       "confidence": "confirmed",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
-      "reason": "Forza Horizon 6: Racers Paradise가 1월 21일 출시된다고 안내됐다."
+      "reason": "Forza Horizon 6: Racers Paradise DLC가 1월 21일 출시된다고 안내했다."
     },
     {
       "id": "8d35765a03179b0441e4",
@@ -870,25 +891,25 @@
       "reason": "ROAD FC 공식 뉴스에 ‘Sunday, March 21, 2027’(Seoul, Jangchung Arena) 일정이 명시되어 있음."
     },
     {
-      "id": "2615aede72d5dfb5679a",
-      "title": "ONE: Qatar (3월 26일)",
-      "titleKo": "ONE: Qatar",
+      "id": "4960dd317722274ae260",
+      "title": "ONE 174: Qatar (3월 26일)",
+      "titleKo": "ONE 174: Qatar",
       "category": "격투기",
       "tags": [
         "ONE Championship",
         "MMA",
-        "Muay Thai",
-        "Kickboxing"
+        "무에타이",
+        "도하"
       ],
       "series": "ONE Championship",
-      "startsAt": "2027-03-26T00:00:00+09:00",
+      "startsAt": "2027-03-26T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "scheduled",
       "datePrecision": "date",
       "confidence": "confirmed",
       "source": "ONE Championship",
-      "sourceUrl": "https://www.onefc.com/events/one-qatar",
-      "reason": "ONE 공식 이벤트 페이지에 ‘Friday, March 26, 2027’ 개최 날짜가 명시되어 있음."
+      "sourceUrl": "https://www.onefc.com/events/one174",
+      "reason": "ONE Championship 공식 이벤트 페이지에 ‘Friday, March 26, 2027’로 날짜가 명시됨."
     },
     {
       "id": "361b0696c299509c9854",
@@ -1005,24 +1026,23 @@
       "reason": "Guild Saga: Vanished Worlds가 2027년 5월 PS5에 출시된다고 밝힌 공식 일정입니다."
     },
     {
-      "id": "a1a5c004b1f944cfdef6",
+      "id": "7c5adcf2fc016828b0cf",
       "title": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
-      "titleKo": "고스트 오브 워 페이 이야기 트레일러 공개",
+      "titleKo": "God of War Laufey 스토리 트레일러 공개",
       "category": "게임",
       "tags": [
         "God of War",
-        "트레일러",
-        "출시"
+        "트레일러"
       ],
       "series": "God of War",
-      "startsAt": "2027-05-20T00:00:00+09:00",
+      "startsAt": "2027-05-20T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "release-window",
       "datePrecision": "date",
       "confidence": "confirmed",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
-      "reason": "God of War Laufey의 이야기 트레일러에서 2027년 5월 20일 제공 예정이 안내됐다."
+      "reason": "기사에 2027년 5월 20일 출시로 명시된 God of War 관련 일정이 공개됐다."
     }
   ]
 }
