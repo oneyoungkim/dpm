@@ -1,209 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-08T11:32:01.895Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "정청래",
-          "rank": 2,
-          "score": 57,
-          "sensitive": true
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 3,
-          "score": 48,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 4,
-          "score": 41,
-          "sensitive": false
-        },
-        {
-          "keyword": "입양",
-          "rank": 5,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "산타 카리나",
-          "rank": 6,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "김민석",
-          "rank": 7,
-          "score": 31,
-          "sensitive": true
-        },
-        {
-          "keyword": "해킹",
-          "rank": 8,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본 여대생",
-          "rank": 9,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 10,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 11,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 12,
-          "score": 27,
-          "sensitive": true
-        },
-        {
-          "keyword": "용접",
-          "rank": 13,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 14,
-          "score": 26,
-          "sensitive": true
-        },
-        {
-          "keyword": "이혼유형",
-          "rank": 15,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "뉴진스",
-          "rank": 16,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "뉴욕",
-          "rank": 17,
-          "score": 24,
-          "sensitive": true
-        },
-        {
-          "keyword": "아시아인",
-          "rank": 18,
-          "score": 24,
-          "sensitive": true
-        },
-        {
-          "keyword": "폭행",
-          "rank": 19,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "한국계 아기",
-          "rank": 20,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "미국",
-          "rank": 21,
-          "score": 19,
-          "sensitive": true
-        },
-        {
-          "keyword": "로키",
-          "rank": 22,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "다나",
-          "rank": 23,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "소전2",
-          "rank": 24,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 25,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 26,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "샤방",
-          "rank": 27,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 28,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "원태인",
-          "rank": 29,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "신화문장",
-          "rank": 30,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "Yongki",
-          "rank": 31,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "명조",
-          "rank": 32,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 33,
-          "score": 9,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-09T00:32:22.520Z",
       "keywords": [
         {
@@ -6620,6 +6417,161 @@
           "keyword": "대만",
           "rank": 22,
           "score": 9,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-13T03:31:46.419Z",
+      "keywords": [
+        {
+          "keyword": "조희대",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 2,
+          "score": 84,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 3,
+          "score": 54,
+          "sensitive": false
+        },
+        {
+          "keyword": "시국선언",
+          "rank": 4,
+          "score": 46,
+          "sensitive": true
+        },
+        {
+          "keyword": "한준호",
+          "rank": 5,
+          "score": 44,
+          "sensitive": true
+        },
+        {
+          "keyword": "고속도로",
+          "rank": 6,
+          "score": 44,
+          "sensitive": true
+        },
+        {
+          "keyword": "백종원",
+          "rank": 7,
+          "score": 40,
+          "sensitive": false
+        },
+        {
+          "keyword": "청와대",
+          "rank": 8,
+          "score": 38,
+          "sensitive": true
+        },
+        {
+          "keyword": "로또",
+          "rank": 9,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "고소",
+          "rank": 10,
+          "score": 34,
+          "sensitive": true
+        },
+        {
+          "keyword": "구급차",
+          "rank": 11,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 12,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 13,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "이대통령",
+          "rank": 14,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "아스트라",
+          "rank": 15,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "기데온",
+          "rank": 16,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "SELECTION",
+          "rank": 17,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "신창섭",
+          "rank": 18,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "유시민",
+          "rank": 19,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "내란",
+          "rank": 20,
+          "score": 16,
+          "sensitive": true
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 21,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 22,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "자석펫",
+          "rank": 23,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "벽람항로",
+          "rank": 24,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 25,
+          "score": 3,
           "sensitive": false
         }
       ]
