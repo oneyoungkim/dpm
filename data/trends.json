@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:31:42.707Z",
+  "generatedAt": "2026-12-13T21:31:35.781Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -54,134 +54,19 @@
   "keywords": [
     {
       "rank": 1,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 100,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "clien",
-        "dcinside"
-      ],
-      "delta": 3,
-      "streak": 17,
-      "spark": [
-        100,
-        100,
-        84,
-        21,
-        64,
-        83,
-        45,
-        25,
-        67,
-        92,
-        66,
-        100
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 2,
-      "keyword": "구글",
-      "category": "테크",
-      "score": 96,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 0,
-      "streak": 5,
-      "spark": [
-        100,
-        64,
-        99,
-        100,
-        96
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "구글 \"램 가격이 너무 올랐는데 어쩌지?\"",
-          "url": "https://www.dogdrip.net/739480818",
-          "source": "dogdrip"
-        },
-        {
-          "title": "구글 직원의 램 가격인상 대처방법",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1054839",
-          "source": "bobaedream"
-        },
-        {
-          "title": "구글 \"램 가격이 너무 올랐는데 어쩌지?\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487977",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 82,
-      "mentions": 4,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": -1,
-      "streak": 9,
-      "spark": [
-        13,
-        69,
-        0,
-        57,
-        77,
-        57,
-        28,
-        93,
-        40,
-        75,
-        94,
-        82
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 4,
-      "keyword": "부동산",
-      "category": "돈",
-      "score": 52,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        52
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 5,
       "keyword": "AI",
       "category": "테크",
-      "score": 51,
-      "mentions": 5,
+      "score": 100,
+      "mentions": 7,
       "sources": [
+        "clien",
         "dcinside",
-        "dogdrip"
+        "dogdrip",
+        "ruliweb"
       ],
-      "delta": 0,
-      "streak": 20,
+      "delta": 1,
+      "streak": 21,
       "spark": [
-        35,
         98,
         54,
         67,
@@ -192,10 +77,16 @@
         17,
         91,
         69,
-        51
+        51,
+        100
       ],
       "sensitive": false,
       "samples": [
+        {
+          "title": "최근 본 AI 영상 중 개인적으로 인상적인 작품.short",
+          "url": "https://www.clien.net/service/board/park/19307531",
+          "source": "clien"
+        },
         {
           "title": "싱글벙글 ai등장 이후로 많이 보이는 부류",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487973",
@@ -205,219 +96,233 @@
           "title": "AI 11년간의 행보 한짤 요약.JPG",
           "url": "https://www.dogdrip.net/739470822",
           "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 50,
+      "mentions": 5,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": 1,
+      "streak": 10,
+      "spark": [
+        69,
+        0,
+        57,
+        77,
+        57,
+        28,
+        93,
+        40,
+        75,
+        94,
+        82,
+        50
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 3,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 25,
+      "mentions": 7,
+      "sources": [
+        "dcinside",
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": 6,
+      "streak": 3,
+      "spark": [
+        3,
+        7,
+        9,
+        8,
+        7,
+        8,
+        0,
+        0,
+        23,
+        29,
+        25
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "일본이 문신을 얼마나 싫어하는지 알 수 있는 썰",
+          "url": "https://www.dogdrip.net/739492402",
+          "source": "dogdrip"
         },
         {
-          "title": "데이터 얻어서 계산해봄. ai 승률이 90%일 수가 없음",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488025",
+          "title": "낭만 일본의 카레집.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77727888",
+          "source": "ruliweb"
+        },
+        {
+          "title": "싱글벙글 폴란드한테도 따인 일본",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488021",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 6,
-      "keyword": "해외 원조",
-      "category": "시사",
-      "score": 51,
-      "mentions": 3,
+      "rank": 4,
+      "keyword": "구글",
+      "category": "테크",
+      "score": 24,
+      "mentions": 2,
       "sources": [
-        "bobaedream",
-        "dcinside"
+        "dcinside",
+        "dogdrip"
       ],
-      "delta": -1,
-      "streak": 2,
+      "delta": -2,
+      "streak": 6,
       "spark": [
-        22,
+        100,
+        64,
+        99,
+        100,
+        96,
+        24
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "구글 \"램 가격이 너무 올랐는데 어쩌지?\"",
+          "url": "https://www.dogdrip.net/739480818",
+          "source": "dogdrip"
+        },
+        {
+          "title": "구글 \"램 가격이 너무 올랐는데 어쩌지?\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487977",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "아스트라",
+      "category": "게임",
+      "score": 19,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        20,
+        18,
+        20,
+        17,
+        26,
+        28,
+        68,
+        29,
+        41,
         0,
-        34,
         0,
-        53,
-        51
+        19
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "(속보) 6.3 아스트라 이후 Rust 열풍 멸망",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488015",
+          "source": "dcinside"
+        },
+        {
+          "title": "모법은 왜 아스트라 보조무기가 공용이노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/maple/5974/7530297",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 19,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": -5,
+      "streak": 18,
+      "spark": [
+        100,
+        84,
+        21,
+        64,
+        83,
+        45,
+        25,
+        67,
+        92,
+        66,
+        100,
+        19
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 7,
-      "keyword": "떠발이 시공",
+      "keyword": "이삭토스트",
       "category": "기타",
-      "score": 38,
-      "mentions": 3,
-      "sources": [
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        69,
-        0,
-        41,
-        0,
-        38
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "떠발이 시공 하지 말라는 아재",
-          "url": "https://www.dogdrip.net/739453296",
-          "source": "dogdrip"
-        },
-        {
-          "title": "떠발이 시공 신봉하는 애들 특징",
-          "url": "https://www.dogdrip.net/739464345",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "트릭컬",
-      "category": "게임",
-      "score": 36,
-      "mentions": 11,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        12,
-        12,
-        0,
-        14,
-        22,
-        0,
-        36
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "트릭컬)시즌2 모든 잔혹극과 고구마를 버틴 사람들에게 주어지는 보상",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77727724",
-          "source": "ruliweb"
-        },
-        {
-          "title": "트릭컬) 시즌2 모두가 에피드 쌍욕을 했던 때",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77727786",
-          "source": "ruliweb"
-        },
-        {
-          "title": "트릭컬) 꽃가루 대풍작 후일담",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77727765",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "야겜",
-      "category": "게임",
-      "score": 36,
+      "score": 18,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        37,
-        36
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "챗GPT",
-      "category": "테크",
-      "score": 35,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "inven"
-      ],
-      "delta": -1,
-      "streak": 6,
-      "spark": [
-        40,
-        31,
-        27,
-        75,
-        37,
-        35
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "와들와들 펜 움직임만보고 글자를 추론하는GPT",
-          "url": "https://www.dogdrip.net/739433209",
-          "source": "dogdrip"
-        },
-        {
-          "title": "아니 ㅋㅋㅋㅋㅋㅋㅋ gpt야 ㅋㅋㅋㅋ",
-          "url": "https://www.inven.co.kr/board/maple/5974/7529015",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "메이플스토리",
-      "category": "게임",
-      "score": 34,
-      "mentions": 2,
-      "sources": [
-        "inven",
-        "ruliweb"
-      ],
       "delta": null,
       "streak": 1,
       "spark": [
-        31,
-        41,
-        15,
-        0,
-        15,
-        0,
-        13,
-        0,
-        15,
-        0,
-        0,
-        34
+        18
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "메이플 쇼케이스 로유법",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4373374",
-          "source": "inven"
+          "title": "동네 이삭 토스트 근황.jpg",
+          "url": "https://www.dogdrip.net/739474678",
+          "source": "dogdrip"
         },
         {
-          "title": "메이플) 쇼케이스 이 부분 진짜 훈훈하더라",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77722393",
-          "source": "ruliweb"
+          "title": "달콤달콤 현재는 사라진 이삭토스트 GOAT 메뉴",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488135",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 12,
+      "rank": 8,
       "keyword": "어셈블",
       "category": "게임",
-      "score": 33,
+      "score": 17,
       "mentions": 8,
       "sources": [
         "inven"
       ],
-      "delta": -1,
-      "streak": 6,
+      "delta": 1,
+      "streak": 7,
       "spark": [
         22,
         30,
         27,
         38,
         35,
-        33
+        33,
+        17
       ],
       "sensitive": false,
       "samples": [
@@ -439,87 +344,16 @@
       ]
     },
     {
-      "rank": 13,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 29,
-      "mentions": 6,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 2,
-      "streak": 2,
-      "spark": [
-        3,
-        7,
-        9,
-        8,
-        7,
-        8,
-        0,
-        0,
-        23,
-        29
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "일본이 문신을 얼마나 싫어하는지 알 수 있는 썰",
-          "url": "https://www.dogdrip.net/739492402",
-          "source": "dogdrip"
-        },
-        {
-          "title": "싱글벙글 폴란드한테도 따인 일본",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488021",
-          "source": "dcinside"
-        },
-        {
-          "title": "일본의 경제가 점점 수렁에 빠지는 이유",
-          "url": "https://www.dogdrip.net/739506492",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "keyword": "유시민",
-      "category": "시사",
-      "score": 24,
-      "mentions": 4,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": 2,
-      "streak": 7,
-      "spark": [
-        12,
-        18,
-        17,
-        13,
-        0,
-        11,
-        14,
-        22,
-        19,
-        26,
-        25,
-        24
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 15,
+      "rank": 9,
       "keyword": "메카닉",
       "category": "게임",
-      "score": 23,
-      "mentions": 3,
+      "score": 14,
+      "mentions": 6,
       "sources": [
         "inven"
       ],
-      "delta": -1,
-      "streak": 4,
+      "delta": 2,
+      "streak": 5,
       "spark": [
         10,
         13,
@@ -527,7 +361,8 @@
         17,
         24,
         27,
-        23
+        23,
+        14
       ],
       "sensitive": false,
       "samples": [
@@ -542,51 +377,96 @@
           "source": "inven"
         },
         {
-          "title": "메카닉 쭈쭈 왤케크냐",
-          "url": "https://www.inven.co.kr/board/maple/5974/7532030",
+          "title": "메카닉 은근히 코디하는 맛이 있네 (코디 정보 추가)",
+          "url": "https://www.inven.co.kr/board/maple/5974/7532458",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 16,
-      "keyword": "윤석열",
-      "category": "시사",
-      "score": 23,
-      "mentions": 2,
+      "rank": 10,
+      "keyword": "자전",
+      "category": "게임",
+      "score": 13,
+      "mentions": 3,
       "sources": [
-        "bobaedream"
+        "inven"
       ],
-      "delta": 1,
-      "streak": 4,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        20,
+        26,
         0,
-        0,
-        0,
-        0,
-        52,
-        71,
-        24,
-        23
+        13
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "슈퍼자전 모법 형평성 문제 심각합니다",
+          "url": "https://www.inven.co.kr/board/maple/5974/7529834",
+          "source": "inven"
+        },
+        {
+          "title": "자전 열리니까 ‘진짜 똥캐’랑 ‘가짜 똥캐’ 구분 딱되네",
+          "url": "https://www.inven.co.kr/board/maple/5974/7530559",
+          "source": "inven"
+        },
+        {
+          "title": "새삼 자전 ㅈㄴ 무서운듯",
+          "url": "https://www.inven.co.kr/board/maple/5974/7529055",
+          "source": "inven"
+        }
+      ]
     },
     {
-      "rank": 17,
+      "rank": 11,
+      "keyword": "죠죠",
+      "category": "연예",
+      "score": 13,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        14,
+        0,
+        26,
+        40,
+        0,
+        0,
+        13
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "죠죠)더빙 하나 했다고 죠죠글 툭하면 올라오네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77727922",
+          "source": "ruliweb"
+        },
+        {
+          "title": "[죠죠] 이게 어딜봐서 엄마와 아들 느낌이냐",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77727807",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 12,
       "keyword": "페레이라",
       "category": "격투기",
-      "score": 22,
+      "score": 12,
       "mentions": 3,
       "sources": [
         "dcinside"
       ],
-      "delta": 1,
-      "streak": 2,
+      "delta": 0,
+      "streak": 3,
       "spark": [
         23,
-        22
+        22,
+        12
       ],
       "sensitive": false,
       "samples": [
@@ -608,152 +488,181 @@
       ]
     },
     {
-      "rank": 18,
-      "keyword": "카이스트",
-      "category": "시사",
-      "score": 21,
-      "mentions": 2,
+      "rank": 13,
+      "keyword": "제로",
+      "category": "게임",
+      "score": 11,
+      "mentions": 3,
       "sources": [
-        "dcinside"
+        "inven"
       ],
-      "delta": 2,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        21,
-        21
+        11
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "속보) 카이스트 시국선언 찬성 88.48%",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487985",
-          "source": "dcinside"
+          "title": "스태프보다 제로 무기가 더 야랄난거같은데",
+          "url": "https://www.inven.co.kr/board/maple/5974/7530081",
+          "source": "inven"
         },
         {
-          "title": "[속보] 카이스트, 시국선언 찬성 득표율 88%",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487993",
-          "source": "dcinside"
+          "title": "제로 무기 추옵 정상화 해놓고 보상 0원인 건 좀 아니지 않나",
+          "url": "https://www.inven.co.kr/board/maple/5974/7531468",
+          "source": "inven"
+        },
+        {
+          "title": "제로는 직업체험도 못하네",
+          "url": "https://www.inven.co.kr/board/maple/5974/7533273",
+          "source": "inven"
         }
       ]
     },
     {
-      "rank": 19,
-      "keyword": "명조",
+      "rank": 14,
+      "keyword": "카이스트",
+      "category": "시사",
+      "score": 11,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": 4,
+      "streak": 3,
+      "spark": [
+        21,
+        21,
+        11
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 15,
+      "keyword": "트릭컬",
       "category": "게임",
-      "score": 19,
+      "score": 11,
       "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": -8,
+      "streak": 2,
+      "spark": [
+        12,
+        12,
+        0,
+        14,
+        22,
+        0,
+        36,
+        11
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "트릭컬) 디아나vs우로스",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77727880",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬) 에이아이",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77727965",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬) 빵빵방~ 빵빵~~",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77724731",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "keyword": "테섭",
+      "category": "게임",
+      "score": 10,
+      "mentions": 3,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        10
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "테섭에서 꼭 직업체험 해보셈",
+          "url": "https://www.inven.co.kr/board/maple/5974/7531068",
+          "source": "inven"
+        },
+        {
+          "title": "테섭) 이거 아무도 안 올려주길래",
+          "url": "https://www.inven.co.kr/board/maple/5974/7532955",
+          "source": "inven"
+        },
+        {
+          "title": "테섭 기준 보조무기 내용정리",
+          "url": "https://www.inven.co.kr/board/maple/5974/7529284",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "한동훈",
+      "category": "시사",
+      "score": 9,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": 5,
+      "streak": 2,
+      "spark": [
+        13,
+        9
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 18,
+      "keyword": "블루아카이브",
+      "category": "게임",
+      "score": 9,
+      "mentions": 2,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        12,
+        49,
+        28,
+        34,
+        33,
+        34,
+        35,
+        52,
+        43,
+        61,
         0,
         0,
-        0,
-        0,
-        18,
-        0,
-        27,
-        0,
-        0,
-        19
+        9
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "명조) 하 굿즈 결국 다 사버렸다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77726165",
-          "source": "ruliweb"
-        },
-        {
-          "title": "명조) 유출보니까",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77727481",
-          "source": "ruliweb"
-        },
-        {
-          "title": "명조)사진 찍습니다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77724573",
+          "title": "[블루아카] 선생님께 좋은 과자를 선물하려 합니다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77726457",
           "source": "ruliweb"
         }
       ]
-    },
-    {
-      "rank": 20,
-      "keyword": "인스타",
-      "category": "테크",
-      "score": 15,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": -1,
-      "streak": 4,
-      "spark": [
-        10,
-        14,
-        14,
-        15
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "뇨 인스타 공유수 5만이고 ㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487979",
-          "source": "dcinside"
-        },
-        {
-          "title": "진영 최유리 인스타",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487947",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 21,
-      "keyword": "오픈AI",
-      "category": "테크",
-      "score": 14,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "오픈 AI, ASTRA 6.3 사용량 3배 제공 영구설정 확인!",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487917",
-          "source": "dcinside"
-        },
-        {
-          "title": "OpenAI한테 증명 공개 선빵 맞은 알푀게 근황",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488113",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 22,
-      "keyword": "한동훈",
-      "category": "시사",
-      "score": 13,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        13
-      ],
-      "sensitive": true,
-      "samples": []
     }
   ],
   "fmkoreaSearch": null
