@@ -1,125 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-09T21:31:53.150Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "도깨비",
-          "rank": 2,
-          "score": 53,
-          "sensitive": false
-        },
-        {
-          "keyword": "판사",
-          "rank": 3,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "테슬라",
-          "rank": 4,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "장사의신",
-          "rank": 5,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "제천",
-          "rank": 6,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "이기혁",
-          "rank": 7,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "남자친구",
-          "rank": 8,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "해킹",
-          "rank": 9,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 10,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 11,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "르세라핌",
-          "rank": 12,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "넥슨",
-          "rank": 13,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "챌섭",
-          "rank": 14,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "대통령",
-          "rank": 15,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "원태인",
-          "rank": 16,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 17,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "김민석",
-          "rank": 18,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 19,
-          "score": 12,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-09T23:31:46.974Z",
       "keywords": [
         {
@@ -6945,6 +6826,143 @@
           "rank": 22,
           "score": 14,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-13T19:31:42.707Z",
+      "keywords": [
+        {
+          "keyword": "이재명",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "구글",
+          "rank": 2,
+          "score": 96,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 3,
+          "score": 82,
+          "sensitive": true
+        },
+        {
+          "keyword": "부동산",
+          "rank": 4,
+          "score": 52,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 5,
+          "score": 51,
+          "sensitive": false
+        },
+        {
+          "keyword": "해외 원조",
+          "rank": 6,
+          "score": 51,
+          "sensitive": true
+        },
+        {
+          "keyword": "떠발이 시공",
+          "rank": 7,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 8,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "야겜",
+          "rank": 9,
+          "score": 36,
+          "sensitive": true
+        },
+        {
+          "keyword": "챗GPT",
+          "rank": 10,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 11,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "어셈블",
+          "rank": 12,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 13,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "유시민",
+          "rank": 14,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "메카닉",
+          "rank": 15,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "윤석열",
+          "rank": 16,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "페레이라",
+          "rank": 17,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "카이스트",
+          "rank": 18,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "명조",
+          "rank": 19,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "인스타",
+          "rank": 20,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 21,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 22,
+          "score": 13,
+          "sensitive": true
         }
       ]
     }
