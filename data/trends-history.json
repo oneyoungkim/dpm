@@ -1,149 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-08T09:31:53.828Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 2,
-          "score": 85,
-          "sensitive": true
-        },
-        {
-          "keyword": "한국계 아기",
-          "rank": 3,
-          "score": 69,
-          "sensitive": true
-        },
-        {
-          "keyword": "산타 카리나",
-          "rank": 4,
-          "score": 51,
-          "sensitive": false
-        },
-        {
-          "keyword": "정청래",
-          "rank": 5,
-          "score": 49,
-          "sensitive": true
-        },
-        {
-          "keyword": "아시아인",
-          "rank": 6,
-          "score": 46,
-          "sensitive": true
-        },
-        {
-          "keyword": "버튜버",
-          "rank": 7,
-          "score": 46,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 8,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "뉴욕",
-          "rank": 9,
-          "score": 42,
-          "sensitive": true
-        },
-        {
-          "keyword": "뉴진스",
-          "rank": 10,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "마에다 준",
-          "rank": 11,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "한동훈",
-          "rank": 12,
-          "score": 32,
-          "sensitive": true
-        },
-        {
-          "keyword": "하지원",
-          "rank": 13,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "다나",
-          "rank": 14,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 15,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 16,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 17,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 18,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "넥슨",
-          "rank": 19,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "소전2",
-          "rank": 20,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 21,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "원태인",
-          "rank": 22,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "북한",
-          "rank": 23,
-          "score": 13,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-08T11:32:01.895Z",
       "keywords": [
         {
@@ -6626,6 +6483,143 @@
           "keyword": "OAI",
           "rank": 20,
           "score": 8,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-13T01:31:53.372Z",
+      "keywords": [
+        {
+          "keyword": "이재명",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 98,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 3,
+          "score": 69,
+          "sensitive": true
+        },
+        {
+          "keyword": "한준호",
+          "rank": 4,
+          "score": 53,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 5,
+          "score": 53,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 6,
+          "score": 49,
+          "sensitive": false
+        },
+        {
+          "keyword": "배달",
+          "rank": 7,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 8,
+          "score": 41,
+          "sensitive": false
+        },
+        {
+          "keyword": "서코",
+          "rank": 9,
+          "score": 39,
+          "sensitive": false
+        },
+        {
+          "keyword": "백종원",
+          "rank": 10,
+          "score": 39,
+          "sensitive": false
+        },
+        {
+          "keyword": "시계",
+          "rank": 11,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 12,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "SELECTION",
+          "rank": 13,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "아스트라",
+          "rank": 14,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "신창섭",
+          "rank": 15,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "포켓몬",
+          "rank": 16,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "쇼케",
+          "rank": 17,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "유시민",
+          "rank": 18,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "자석펫",
+          "rank": 19,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "명조",
+          "rank": 20,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "oai",
+          "rank": 21,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "대만",
+          "rank": 22,
+          "score": 9,
           "sensitive": false
         }
       ]
