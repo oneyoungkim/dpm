@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:32:10.885Z",
+  "generatedAt": "2026-12-14T21:31:50.427Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 64,
+      "posts": 62,
       "ok": true
     },
     {
@@ -47,69 +47,24 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 22,
+      "posts": 15,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 100,
-      "mentions": 10,
-      "sources": [
-        "dcinside",
-        "inven",
-        "ruliweb"
-      ],
-      "delta": 0,
-      "streak": 32,
-      "spark": [
-        100,
-        100,
-        83,
-        76,
-        61,
-        47,
-        11,
-        100,
-        43,
-        95,
-        100,
-        100
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "안싱글벙글 SKT 개발 AI 근황.JPG",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488534",
-          "source": "dcinside"
-        },
-        {
-          "title": "AI로 인한 취업난 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738781",
-          "source": "ruliweb"
-        },
-        {
-          "title": "AI 근황",
-          "url": "https://www.inven.co.kr/board/maple/5974/7537327",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "keyword": "한준호",
       "category": "시사",
-      "score": 73,
-      "mentions": 5,
+      "score": 100,
+      "mentions": 8,
       "sources": [
         "bobaedream",
-        "clien"
+        "clien",
+        "dcinside"
       ],
-      "delta": 0,
-      "streak": 11,
+      "delta": 1,
+      "streak": 12,
       "spark": [
         35,
         35,
@@ -121,67 +76,72 @@
         28,
         49,
         83,
-        73
+        73,
+        100
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 3,
-      "keyword": "실버팰리스",
-      "category": "게임",
-      "score": 69,
-      "mentions": 5,
+      "rank": 2,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 99,
+      "mentions": 9,
       "sources": [
+        "clien",
         "dcinside",
-        "dogdrip",
+        "inven",
         "ruliweb"
       ],
       "delta": 0,
-      "streak": 3,
+      "streak": 33,
       "spark": [
-        37,
-        28,
-        31,
-        0,
-        0,
-        21,
-        59,
-        69
+        100,
+        83,
+        76,
+        61,
+        47,
+        11,
+        100,
+        43,
+        95,
+        100,
+        100,
+        99
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "오늘 오픈한 실버 팰리스 선발대 후기",
-          "url": "https://www.dogdrip.net/739651958",
-          "source": "dogdrip"
+          "title": "모두의,AIㅠㅠ",
+          "url": "https://www.clien.net/service/board/park/19308281",
+          "source": "clien"
         },
         {
-          "title": "실버팰리스) 귀족에게 무시당하는 평민",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738796",
-          "source": "ruliweb"
-        },
-        {
-          "title": "(장문,스포X) 실버팰리스 20시간 후기 쓰고 감",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488677",
+          "title": "모두의 AI출시해도 안쓸 거 같으면 개추 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488599",
           "source": "dcinside"
+        },
+        {
+          "title": "\"AI 활용하라고 했는데 왜 안 써? 반항하는 거야?\".jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77739027",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "keyword": "이재명",
       "category": "시사",
-      "score": 64,
+      "score": 46,
       "mentions": 8,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
-      "delta": 0,
-      "streak": 29,
+      "delta": 1,
+      "streak": 30,
       "spark": [
-        19,
         58,
         45,
         94,
@@ -192,52 +152,24 @@
         100,
         65,
         68,
-        64
+        64,
+        46
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 5,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 63,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": -2,
-      "streak": 7,
-      "spark": [
-        50,
-        0,
-        0,
-        0,
-        0,
-        29,
-        17,
-        69,
-        53,
-        45,
-        81,
-        63
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "keyword": "탄핵",
       "category": "시사",
-      "score": 57,
+      "score": 29,
       "mentions": 3,
       "sources": [
-        "bobaedream",
-        "clien"
+        "clien",
+        "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 2,
+      "streak": 2,
       "spark": [
         32,
         46,
@@ -248,16 +180,17 @@
         0,
         23,
         0,
-        57
+        57,
+        29
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 7,
-      "keyword": "중국 여자들",
+      "rank": 5,
+      "keyword": "키스",
       "category": "시사",
-      "score": 43,
+      "score": 27,
       "mentions": 2,
       "sources": [
         "bobaedream",
@@ -266,26 +199,102 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        43
+        27
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 8,
-      "keyword": "크린토피아",
-      "category": "기타",
-      "score": 37,
+      "rank": 6,
+      "keyword": "실버팰리스",
+      "category": "게임",
+      "score": 27,
+      "mentions": 4,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": 0,
+      "streak": 4,
+      "spark": [
+        37,
+        28,
+        31,
+        0,
+        0,
+        21,
+        59,
+        69,
+        27
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "실버팰리스) 어마어마 하네..",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738952",
+          "source": "ruliweb"
+        },
+        {
+          "title": "(장문,스포X) 실버팰리스 20시간 후기 쓰고 감",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488677",
+          "source": "dcinside"
+        },
+        {
+          "title": "실버팰리스)결제 오류 환불 안해주고 돌로 주네 ㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738856",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "쿠팡",
+      "category": "테크",
+      "score": 25,
       "mentions": 2,
       "sources": [
         "dogdrip",
         "ruliweb"
       ],
-      "delta": -1,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        51,
-        37
+        44,
+        18,
+        0,
+        33,
+        45,
+        0,
+        25
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "쿠팡 ↗같은 이유.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77739007",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "이순채",
+      "category": "연예",
+      "score": 22,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        33,
+        94,
+        100,
+        57,
+        0,
+        22
       ],
       "sensitive": true,
       "samples": []
@@ -294,49 +303,48 @@
       "rank": 9,
       "keyword": "유담",
       "category": "시사",
-      "score": 34,
+      "score": 22,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
       "delta": 0,
-      "streak": 4,
+      "streak": 5,
       "spark": [
         19,
         29,
         39,
-        34
+        34,
+        22
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 10,
-      "keyword": "일본",
+      "keyword": "조희대",
       "category": "시사",
-      "score": 30,
-      "mentions": 4,
+      "score": 22,
+      "mentions": 3,
       "sources": [
-        "clien",
-        "dcinside",
-        "ruliweb"
+        "bobaedream",
+        "dcinside"
       ],
-      "delta": 15,
-      "streak": 9,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        25,
-        26,
+        55,
+        36,
+        32,
+        50,
+        23,
         0,
-        56,
-        25,
-        14,
-        12,
-        18,
-        9,
-        13,
-        14,
-        30
+        0,
+        0,
+        0,
+        0,
+        22
       ],
       "sensitive": true,
       "samples": []
@@ -345,17 +353,15 @@
       "rank": 11,
       "keyword": "아스트라",
       "category": "게임",
-      "score": 30,
+      "score": 20,
       "mentions": 2,
       "sources": [
         "dcinside",
         "inven"
       ],
-      "delta": 4,
-      "streak": 3,
+      "delta": -1,
+      "streak": 4,
       "spark": [
-        19,
-        0,
         47,
         73,
         64,
@@ -365,7 +371,8 @@
         0,
         22,
         32,
-        30
+        30,
+        20
       ],
       "sensitive": false,
       "samples": [
@@ -383,173 +390,226 @@
     },
     {
       "rank": 12,
-      "keyword": "조선",
-      "category": "시사",
-      "score": 28,
+      "keyword": "원신",
+      "category": "게임",
+      "score": 18,
       "mentions": 2,
       "sources": [
-        "dogdrip",
+        "dcinside",
         "ruliweb"
       ],
-      "delta": 4,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        30,
-        28
+        8,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        18
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "조선의 마지막 왕후 장례식.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738791",
-          "source": "ruliweb"
+          "title": "아 원신 또 재고가 쌓였어요!!",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488651",
+          "source": "dcinside"
         },
         {
-          "title": "골때리는 조선 소송 사건...jpg",
-          "url": "https://www.dogdrip.net/739659285",
-          "source": "dogdrip"
+          "title": "원신) 난 솔직히 환상극 좋아하는 쪽임",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77736755",
+          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 13,
-      "keyword": "하정우",
-      "category": "연예",
-      "score": 27,
+      "keyword": "메이플스토리",
+      "category": "게임",
+      "score": 18,
       "mentions": 2,
       "sources": [
-        "dcinside",
-        "dogdrip"
+        "inven",
+        "ruliweb"
       ],
-      "delta": 4,
-      "streak": 4,
+      "delta": null,
+      "streak": 1,
       "spark": [
         16,
-        21,
-        30,
-        27
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        18
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "하정우 결혼식 숨막히는 하객 라인업",
-          "url": "https://www.dogdrip.net/739603919",
-          "source": "dogdrip"
+          "title": "의외로 잘모르는 메이플 버섯 실?제 크기",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738882",
+          "source": "ruliweb"
         },
         {
-          "title": "임영웅과 여배우들이라니...김성령, 하정우♥차정원 결혼식 인증",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488542",
-          "source": "dcinside"
+          "title": "[메M] 메이플 최초 301렙 달성",
+          "url": "https://www.inven.co.kr/board/maple/5974/7539244",
+          "source": "inven"
         }
       ]
     },
     {
       "rank": 14,
+      "keyword": "오픈AI",
+      "category": "테크",
+      "score": 17,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        17
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "오픈ai 라이브 대비 토큰 다 썼습니다",
+          "url": "https://www.clien.net/service/board/park/19308287",
+          "source": "clien"
+        },
+        {
+          "title": "(오픈AI) 휴먼-컴퓨터 인터페이스, 스카이다이브 출시",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488739",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 15,
       "keyword": "김어준",
       "category": "시사",
-      "score": 26,
+      "score": 17,
       "mentions": 2,
       "sources": [
         "dogdrip"
       ],
-      "delta": 0,
-      "streak": 6,
+      "delta": -1,
+      "streak": 7,
       "spark": [
         100,
         29,
         49,
         23,
         31,
-        26
+        26,
+        17
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 15,
-      "keyword": "클로드",
-      "category": "테크",
-      "score": 23,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        29,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        23
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "연회 자료 기반 클로드가 정리해준 PVE 티어표",
-          "url": "https://www.inven.co.kr/board/black/3583/2028765",
-          "source": "inven"
-        },
-        {
-          "title": "타리크) 다음주에 클로드 모델 출시한다고 스포",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488715",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
       "rank": 16,
-      "keyword": "보조",
+      "keyword": "블루아카이브",
       "category": "게임",
-      "score": 19,
+      "score": 16,
       "mentions": 3,
       "sources": [
-        "inven"
+        "inven",
+        "ruliweb"
       ],
-      "delta": 5,
-      "streak": 2,
+      "delta": 3,
+      "streak": 4,
       "spark": [
-        22,
-        19
+        51,
+        0,
+        0,
+        8,
+        6,
+        0,
+        15,
+        0,
+        28,
+        37,
+        10,
+        16
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "모법 보조가 굉장히 꼬롬한 이유",
-          "url": "https://www.inven.co.kr/board/maple/5974/7536546",
+          "title": "12월 블아옷 호시노 얼굴팁",
+          "url": "https://www.inven.co.kr/board/maple/5974/7536270",
           "source": "inven"
         },
         {
-          "title": "이건 진짜 이해가 안 되네 (보조 무기 관련)",
-          "url": "https://www.inven.co.kr/board/maple/5974/7535867",
-          "source": "inven"
+          "title": "블루아카) 모데로이드 다아트 완성이다!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738308",
+          "source": "ruliweb"
         },
         {
-          "title": "보조 올이탈 개이득ㅋㅋㅋㅋ",
-          "url": "https://www.inven.co.kr/board/maple/5974/7537835",
+          "title": "블아 테섭 헤어 모음",
+          "url": "https://www.inven.co.kr/board/maple/5974/7535679",
           "source": "inven"
         }
       ]
     },
     {
       "rank": 17,
+      "keyword": "브레인악셀",
+      "category": "기타",
+      "score": 16,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "브레인 악셀 내용 전부올려도 처벌 안받는 이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738886",
+          "source": "ruliweb"
+        },
+        {
+          "title": "브레인악셀",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738950",
+          "source": "ruliweb"
+        },
+        {
+          "title": "브레인 악셀 다른건 몰라도",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738938",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 18,
       "keyword": "딥시크",
       "category": "테크",
-      "score": 19,
+      "score": 13,
       "mentions": 4,
       "sources": [
         "dcinside"
       ],
-      "delta": 6,
-      "streak": 3,
+      "delta": -2,
+      "streak": 4,
       "spark": [
         12,
         20,
-        19
+        19,
+        13
       ],
       "sensitive": false,
       "samples": [
@@ -571,129 +631,35 @@
       ]
     },
     {
-      "rank": 18,
-      "keyword": "죠죠",
-      "category": "연예",
-      "score": 18,
-      "mentions": 4,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": 2,
-      "streak": 2,
-      "spark": [
-        13,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        10,
-        0,
-        0,
-        27,
-        18
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "죠죠) 디에고가 디오 보면 진짜 경악할거같은부분이",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738607",
-          "source": "ruliweb"
-        },
-        {
-          "title": "죠죠) 디오가 이런 말 할 처지가 되나?",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738795",
-          "source": "ruliweb"
-        },
-        {
-          "title": "죠죠) “용서할 수 없다 죠스타놈들......”",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77738820",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
       "rank": 19,
-      "keyword": "테섭",
-      "category": "게임",
-      "score": 16,
+      "keyword": "구자욱",
+      "category": "야구",
+      "score": 8,
       "mentions": 3,
       "sources": [
-        "inven"
+        "dcinside"
       ],
-      "delta": 6,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        10,
-        0,
-        17,
-        16,
-        14,
-        0,
-        12,
-        0,
-        11,
-        0,
-        18,
-        16
+        8
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "테섭 개발자 코멘트 뜸 .jpg",
-          "url": "https://www.inven.co.kr/board/maple/5974/7538875",
-          "source": "inven"
+          "title": "쓱칩갤 모두돌아보고 정리한 구자욱 사용설명서 최종본.txt",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488761",
+          "source": "dcinside"
         },
         {
-          "title": "실시간 테섭",
-          "url": "https://www.inven.co.kr/board/maple/5974/7534623",
-          "source": "inven"
+          "title": "자욱햄 작년에 문학에서 컴프야 촬영했노",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488663",
+          "source": "dcinside"
         },
         {
-          "title": "어센틱 스펙트럼 올만렙 테섭 해본 결과",
-          "url": "https://www.inven.co.kr/board/maple/5974/7538852",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 20,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 10,
-      "mentions": 2,
-      "sources": [
-        "inven"
-      ],
-      "delta": -5,
-      "streak": 3,
-      "spark": [
-        9,
-        51,
-        0,
-        0,
-        8,
-        6,
-        0,
-        15,
-        0,
-        28,
-        37,
-        10
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "12월 블아옷 호시노 얼굴팁",
-          "url": "https://www.inven.co.kr/board/maple/5974/7536270",
-          "source": "inven"
-        },
-        {
-          "title": "블아 테섭 헤어 모음",
-          "url": "https://www.inven.co.kr/board/maple/5974/7535679",
-          "source": "inven"
+          "title": "구자욱이랑 프런트",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488681",
+          "source": "dcinside"
         }
       ]
     }
