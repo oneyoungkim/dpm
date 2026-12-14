@@ -1,161 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-10T07:31:48.535Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 2,
-          "score": 86,
-          "sensitive": false
-        },
-        {
-          "keyword": "치이카와",
-          "rank": 3,
-          "score": 40,
-          "sensitive": false
-        },
-        {
-          "keyword": "술집",
-          "rank": 4,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "촉법소년",
-          "rank": 5,
-          "score": 30,
-          "sensitive": true
-        },
-        {
-          "keyword": "맥도날드",
-          "rank": 6,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "사형집행",
-          "rank": 7,
-          "score": 26,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 8,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "국회",
-          "rank": 9,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "산타 카리나",
-          "rank": 10,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "국힘",
-          "rank": 11,
-          "score": 19,
-          "sensitive": true
-        },
-        {
-          "keyword": "백종원",
-          "rank": 12,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "챌섭",
-          "rank": 13,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "알중악마",
-          "rank": 14,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 15,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 16,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "월600",
-          "rank": 17,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 18,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "젠레스",
-          "rank": 19,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "고소",
-          "rank": 20,
-          "score": 11,
-          "sensitive": true
-        },
-        {
-          "keyword": "독도",
-          "rank": 21,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "갤럭시",
-          "rank": 22,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "이강인",
-          "rank": 23,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 24,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "인도",
-          "rank": 25,
-          "score": 6,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-10T09:32:01.240Z",
       "keywords": [
         {
@@ -7022,6 +6867,191 @@
           "keyword": "법사",
           "rank": 26,
           "score": 12,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-14T05:31:44.280Z",
+      "keywords": [
+        {
+          "keyword": "한준호",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "아스트라",
+          "rank": 2,
+          "score": 64,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 3,
+          "score": 61,
+          "sensitive": false
+        },
+        {
+          "keyword": "유승민",
+          "rank": 4,
+          "score": 49,
+          "sensitive": true
+        },
+        {
+          "keyword": "시국선언",
+          "rank": 5,
+          "score": 40,
+          "sensitive": true
+        },
+        {
+          "keyword": "실버팰리스",
+          "rank": 6,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 7,
+          "score": 36,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 8,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "성폭행",
+          "rank": 9,
+          "score": 31,
+          "sensitive": true
+        },
+        {
+          "keyword": "클로드",
+          "rank": 10,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "영양사",
+          "rank": 11,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "제주공항",
+          "rank": 12,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본",
+          "rank": 13,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "비건",
+          "rank": 14,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "서코",
+          "rank": 15,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "인천대",
+          "rank": 16,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 17,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "인스타",
+          "rank": 18,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "경찰",
+          "rank": 19,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "메카닉",
+          "rank": 20,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "어셈블스킬",
+          "rank": 21,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "어셈블",
+          "rank": 22,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "테섭",
+          "rank": 23,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "말딸",
+          "rank": 24,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 25,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "국힘",
+          "rank": 26,
+          "score": 11,
+          "sensitive": true
+        },
+        {
+          "keyword": "법사",
+          "rank": 27,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "조국",
+          "rank": 28,
+          "score": 10,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 29,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "원신",
+          "rank": 30,
+          "score": 8,
           "sensitive": false
         }
       ]
