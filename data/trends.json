@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:31:51.848Z",
+  "generatedAt": "2026-12-14T09:32:04.506Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 62,
+      "posts": 64,
       "ok": true
     },
     {
@@ -47,26 +47,44 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 17,
+      "posts": 22,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "이재명",
+      "keyword": "김어준",
       "category": "시사",
       "score": 100,
-      "mentions": 9,
+      "mentions": 6,
+      "sources": [
+        "bobaedream",
+        "clien",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        100
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 2,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 87,
+      "mentions": 8,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
-      "delta": 6,
-      "streak": 23,
+      "delta": -1,
+      "streak": 24,
       "spark": [
-        45,
         25,
         67,
         92,
@@ -77,26 +95,26 @@
         45,
         94,
         36,
-        100
+        100,
+        87
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 2,
+      "rank": 3,
       "keyword": "한준호",
       "category": "시사",
-      "score": 76,
-      "mentions": 7,
+      "score": 86,
+      "mentions": 5,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
       "delta": -1,
-      "streak": 5,
+      "streak": 6,
       "spark": [
-        100,
         71,
         65,
         88,
@@ -107,221 +125,57 @@
         35,
         33,
         100,
-        76
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 3,
-      "keyword": "조희대",
-      "category": "시사",
-      "score": 50,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "clien",
-        "dcinside"
-      ],
-      "delta": 5,
-      "streak": 4,
-      "spark": [
-        25,
-        32,
-        0,
-        0,
-        0,
-        0,
-        55,
-        36,
-        32,
-        50
+        76,
+        86
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 4,
-      "keyword": "AI",
+      "keyword": "쿠팡",
       "category": "테크",
-      "score": 47,
-      "mentions": 4,
+      "score": 44,
+      "mentions": 3,
       "sources": [
         "dcinside",
-        "dogdrip",
+        "inven",
         "ruliweb"
       ],
-      "delta": 1,
-      "streak": 26,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        10,
-        42,
-        17,
-        91,
-        69,
-        51,
-        100,
-        100,
-        83,
-        76,
-        61,
-        47
+        44
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "30년동안 디아2 개발자들도 몰랐떤 비밀을 풀어버린 AI",
-          "url": "https://www.dogdrip.net/739571371",
-          "source": "dogdrip"
-        },
-        {
-          "title": "전 국민 무료, 모두의 AI 공개!",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77732687",
+          "title": "쿠팡 해지했는데 왜 돈 빠져나가냐",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733959",
           "source": "ruliweb"
         },
         {
-          "title": "과학계가 ai논문 검증하기전에 ai가 과학계를 검증하네",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488352",
+          "title": "현재 진행중인 공포의 쿠팡 배달기사..jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488296",
           "source": "dcinside"
         }
       ]
     },
     {
       "rank": 5,
-      "keyword": "탄핵",
-      "category": "시사",
-      "score": 39,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        29,
-        0,
-        0,
-        34,
-        0,
-        0,
-        0,
-        0,
-        32,
-        46,
-        0,
-        39
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 6,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 29,
-      "mentions": 3,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        28,
-        93,
-        40,
-        75,
-        94,
-        82,
-        50,
-        0,
-        0,
-        0,
-        0,
-        29
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 7,
-      "keyword": "실버팰리스",
-      "category": "게임",
-      "score": 28,
-      "mentions": 5,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": 1,
-      "streak": 2,
-      "spark": [
-        37,
-        28
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "실버팰리스) 게임할 지능이 아님...jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77732742",
-          "source": "ruliweb"
-        },
-        {
-          "title": "실버팰리스 12시간 후기",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488314",
-          "source": "dcinside"
-        },
-        {
-          "title": "실버팰리스 조금 하다가 끈 이유",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77732703",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "시국선언",
-      "category": "시사",
-      "score": 27,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -3,
-      "streak": 2,
-      "spark": [
-        35,
-        0,
-        21,
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        40,
-        27
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 9,
       "keyword": "삼성",
       "category": "테크",
-      "score": 25,
-      "mentions": 2,
+      "score": 36,
+      "mentions": 3,
       "sources": [
         "bobaedream",
         "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 1,
+      "streak": 2,
       "spark": [
-        25
+        25,
+        36
       ],
       "sensitive": false,
       "samples": [
@@ -334,37 +188,56 @@
           "title": "삼성 20대 여직원 씀씀이",
           "url": "https://www.bobaedream.co.kr/view?code=best&No=1055041",
           "source": "bobaedream"
+        },
+        {
+          "title": "삼성이 대단한 이유",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055061",
+          "source": "bobaedream"
         }
       ]
     },
     {
-      "rank": 10,
-      "keyword": "유승민",
-      "category": "시사",
-      "score": 23,
-      "mentions": 3,
+      "rank": 6,
+      "keyword": "실버팰리스",
+      "category": "게임",
+      "score": 31,
+      "mentions": 4,
       "sources": [
-        "bobaedream",
-        "dcinside"
+        "dcinside",
+        "ruliweb"
       ],
-      "delta": -6,
-      "streak": 5,
+      "delta": -1,
+      "streak": 3,
       "spark": [
-        46,
-        100,
-        100,
-        49,
-        23
+        37,
+        28,
+        31
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "실버팰리스) 허위정보 개쩌네 이 쓉 ㅋㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733932",
+          "source": "ruliweb"
+        },
+        {
+          "title": "실버팰리스 12시간 후기",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488314",
+          "source": "dcinside"
+        },
+        {
+          "title": "실버팰리스)는 서비스종료다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733971",
+          "source": "ruliweb"
+        }
+      ]
     },
     {
-      "rank": 11,
-      "keyword": "쿠팡 배달기사",
-      "category": "테크",
-      "score": 22,
-      "mentions": 2,
+      "rank": 7,
+      "keyword": "백종원",
+      "category": "연예",
+      "score": 27,
+      "mentions": 3,
       "sources": [
         "dcinside",
         "dogdrip"
@@ -372,66 +245,117 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        22
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
-      "keyword": "李대통령",
-      "category": "시사",
-      "score": 22,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        57,
-        0,
-        0,
-        22
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 13,
-      "keyword": "비건",
-      "category": "기타",
-      "score": 21,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": 2,
-      "streak": 2,
-      "spark": [
-        23,
-        21
+        27
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "건강한 비건은 없다고 말하는 영양사 누나",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77732707",
-          "source": "ruliweb"
+          "title": "백종원이 하는 피자가 맛없는 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488434",
+          "source": "dcinside"
         },
         {
-          "title": "건강한 비건은 없다고 말하는 영양사 누나.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488358",
+          "title": "백종원 판결모음",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488474",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 14,
-      "keyword": "여론조사",
+      "rank": 8,
+      "keyword": "조희대",
       "category": "시사",
+      "score": 23,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": -5,
+      "streak": 5,
+      "spark": [
+        25,
+        32,
+        0,
+        0,
+        0,
+        0,
+        55,
+        36,
+        32,
+        50,
+        23
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 9,
+      "keyword": "니케",
+      "category": "게임",
+      "score": 22,
+      "mentions": 4,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "니케) 민트 코스프레",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733890",
+          "source": "ruliweb"
+        },
+        {
+          "title": "나이키가 니케에게 태클을 건 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488466",
+          "source": "dcinside"
+        },
+        {
+          "title": "니케) 마리안 코스프레",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733592",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "서울중앙지법",
+      "category": "시사",
+      "score": 20,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": 7,
+      "streak": 2,
+      "spark": [
+        15,
+        20
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 11,
+      "keyword": "카리나",
+      "category": "연예",
       "score": 20,
       "mentions": 2,
       "sources": [
@@ -443,12 +367,96 @@
       "spark": [
         20
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "한수아 “카리나 그만 팔아라” 악플에 사진 삭제",
+          "url": "https://www.clien.net/service/board/park/19308079",
+          "source": "clien"
+        },
+        {
+          "title": "[단독] 카리나 사진 올렸다 빛삭.. 한수아, 악플에 댓글창 폐쇄",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488399",
+          "source": "dcinside"
+        }
+      ]
     },
     {
-      "rank": 15,
-      "keyword": "한동훈",
+      "rank": 12,
+      "keyword": "아스트라",
+      "category": "게임",
+      "score": 19,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        68,
+        29,
+        41,
+        0,
+        0,
+        19,
+        0,
+        47,
+        73,
+        64,
+        0,
+        19
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "왜 아스트라 출시 때 교불보조 개선 안해줘서 Tlqkf",
+          "url": "https://www.inven.co.kr/board/maple/5974/7537787",
+          "source": "inven"
+        },
+        {
+          "title": "속보) 아스트라 청각 차력쇼 근황 ㄷㄷㄷㄷㄷㄷㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488294",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "keyword": "림버스",
+      "category": "게임",
+      "score": 18,
+      "mentions": 9,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        18
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "림버스)팬들이 말하는 팬의 기준이 궁금함",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733978",
+          "source": "ruliweb"
+        },
+        {
+          "title": "림버스) 자 우리는 소통의 중요성을 배웠어",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733881",
+          "source": "ruliweb"
+        },
+        {
+          "title": "림버스) 현재 가장 빛 그 자체이신 분",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733964",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "민주당",
       "category": "시사",
       "score": 17,
       "mentions": 2,
@@ -456,71 +464,81 @@
         "bobaedream",
         "dcinside"
       ],
-      "delta": 2,
-      "streak": 7,
+      "delta": -8,
+      "streak": 2,
       "spark": [
-        13,
-        9,
-        18,
-        17,
+        93,
         40,
-        22,
+        75,
+        94,
+        82,
+        50,
+        0,
+        0,
+        0,
+        0,
+        29,
         17
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 16,
-      "keyword": "여론",
+      "rank": 15,
+      "keyword": "메카닉",
       "category": "게임",
-      "score": 15,
-      "mentions": 2,
+      "score": 14,
+      "mentions": 5,
       "sources": [
-        "bobaedream",
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -3,
+      "streak": 11,
       "spark": [
-        15
+        17,
+        24,
+        27,
+        23,
+        14,
+        23,
+        21,
+        23,
+        18,
+        13,
+        14
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "❗❗❗ 형님들 제발 메카닉 한번만 살려주십쇼 ㅠㅠㅠㅠ ❗❗❗",
+          "url": "https://www.inven.co.kr/board/maple/5974/7533885",
+          "source": "inven"
+        },
+        {
+          "title": "메카닉 은근히 코디하는 맛이 있네 (코디 정보 추가)",
+          "url": "https://www.inven.co.kr/board/maple/5974/7532458",
+          "source": "inven"
+        },
+        {
+          "title": "메카닉 고간포 활용방법",
+          "url": "https://www.inven.co.kr/board/maple/5974/7532575",
+          "source": "inven"
+        }
+      ]
     },
     {
-      "rank": 17,
-      "keyword": "서울중앙지법",
-      "category": "시사",
-      "score": 15,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        15
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "keyword": "일본",
       "category": "시사",
-      "score": 14,
+      "score": 12,
       "mentions": 4,
       "sources": [
-        "bobaedream",
         "dcinside",
         "ruliweb"
       ],
-      "delta": -5,
-      "streak": 3,
+      "delta": 2,
+      "streak": 4,
       "spark": [
-        7,
         8,
         0,
         0,
@@ -531,248 +549,120 @@
         0,
         56,
         25,
-        14
+        14,
+        12
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 19,
-      "keyword": "어셈블",
+      "rank": 17,
+      "keyword": "테섭",
       "category": "게임",
-      "score": 14,
-      "mentions": 4,
-      "sources": [
-        "inven"
-      ],
-      "delta": 6,
-      "streak": 12,
-      "spark": [
-        22,
-        30,
-        27,
-        38,
-        35,
-        33,
-        17,
-        27,
-        24,
-        25,
-        16,
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "어셈블 스킬 일을 안한거임",
-          "url": "https://www.inven.co.kr/board/maple/5974/7531206",
-          "source": "inven"
-        },
-        {
-          "title": "솔직히 어셈블 욕먹을까봐 말 못하는거지 불호의견 꽤 있을거같은데",
-          "url": "https://www.inven.co.kr/board/maple/5974/7531635",
-          "source": "inven"
-        },
-        {
-          "title": "어셈블 레프 잘만들었는데 연출 못해서 욕먹는거같음",
-          "url": "https://www.inven.co.kr/board/maple/5974/7531328",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 20,
-      "keyword": "메카닉",
-      "category": "게임",
-      "score": 13,
-      "mentions": 5,
-      "sources": [
-        "inven"
-      ],
-      "delta": 3,
-      "streak": 10,
-      "spark": [
-        13,
-        0,
-        17,
-        24,
-        27,
-        23,
-        14,
-        23,
-        21,
-        23,
-        18,
-        13
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "❗❗❗ 형님들 제발 메카닉 한번만 살려주십쇼 ㅠㅠㅠㅠ ❗❗❗",
-          "url": "https://www.inven.co.kr/board/maple/5974/7533885",
-          "source": "inven"
-        },
-        {
-          "title": "메카닉 챌섭 고민중이신분들 봐주세요(고양이 추가)",
-          "url": "https://www.inven.co.kr/board/maple/5974/7531793",
-          "source": "inven"
-        },
-        {
-          "title": "메카닉 은근히 코디하는 맛이 있네 (코디 정보 추가)",
-          "url": "https://www.inven.co.kr/board/maple/5974/7532458",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 21,
-      "keyword": "어셈블스킬",
-      "category": "게임",
-      "score": 11,
+      "score": 12,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": 3,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
+        10,
+        0,
         17,
+        16,
+        14,
+        0,
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "고작 기존보다 10~12배 편해진 테섭 개선사항",
+          "url": "https://www.inven.co.kr/board/maple/5974/7534180",
+          "source": "inven"
+        },
+        {
+          "title": "테섭) 이거 아무도 안 올려주길래",
+          "url": "https://www.inven.co.kr/board/maple/5974/7532955",
+          "source": "inven"
+        },
+        {
+          "title": "실시간 테섭",
+          "url": "https://www.inven.co.kr/board/maple/5974/7534623",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 11,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -10,
+      "streak": 27,
+      "spark": [
+        42,
+        17,
+        91,
+        69,
+        51,
+        100,
+        100,
+        83,
+        76,
+        61,
+        47,
         11
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "노바 어셈블스킬 ㅈㄴ웃긴점",
-          "url": "https://www.inven.co.kr/board/maple/5974/7531424",
-          "source": "inven"
+          "title": "과학계가 ai논문 검증하기전에 ai가 과학계를 검증하네",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488352",
+          "source": "dcinside"
         },
         {
-          "title": "어셈블스킬 보니까 대사가 중요하다는게 느껴짐",
-          "url": "https://www.inven.co.kr/board/maple/5974/7532504",
-          "source": "inven"
+          "title": "모두의 AI 요약",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488469",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 22,
-      "keyword": "조국",
+      "rank": 19,
+      "keyword": "여론조사",
       "category": "시사",
-      "score": 8,
+      "score": 11,
       "mentions": 2,
       "sources": [
-        "bobaedream"
+        "dcinside"
       ],
-      "delta": 6,
+      "delta": -5,
       "streak": 2,
       "spark": [
-        59,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        10,
-        8
+        20,
+        11
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 23,
-      "keyword": "일본인",
-      "category": "시사",
-      "score": 8,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        16,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        8
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "어느 일본인이 2004년 한국에서 찍은 사진들. jpg",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055013",
-          "source": "bobaedream"
-        },
-        {
-          "title": "일본인이 생각하는 키보드 편견.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488268",
-          "source": "dcinside"
-        },
-        {
-          "title": "엔저 때문에 경악한 일본인 유학생. jpg",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055023",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 24,
-      "keyword": "법사",
-      "category": "게임",
-      "score": 7,
-      "mentions": 3,
-      "sources": [
-        "inven"
-      ],
-      "delta": 6,
-      "streak": 4,
-      "spark": [
-        11,
-        12,
-        10,
-        7
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "아 법사들끼리 쉬쉬하며 꿀빨던거 버섯대가리때문에 걸렸다",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/776002",
-          "source": "inven"
-        },
-        {
-          "title": "법사형들 아래 위로 고통 받네..현타올듯...",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/776012",
-          "source": "inven"
-        },
-        {
-          "title": "하루만에 기사 법사 여론이 바뀌네 ㅋ",
-          "url": "https://www.inven.co.kr/board/lineagem/5019/775985",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 25,
+      "rank": 20,
       "keyword": "트릭컬",
       "category": "게임",
-      "score": 6,
+      "score": 10,
       "mentions": 2,
       "sources": [
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -2,
+      "streak": 2,
       "spark": [
-        12,
-        0,
         14,
         22,
         0,
@@ -782,53 +672,48 @@
         0,
         0,
         0,
-        6
+        6,
+        10
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "트릭컬) 님들 개쳐귀여운 오팔 보고가십쇼",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77731892",
+          "title": "트릭컬) 콜라보 초콜릿도 팜유범벅 유사초콜릿일거라 생각했는데",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733963",
+          "source": "ruliweb"
+        },
+        {
+          "title": "(트릭컬)한국산 스피키 굿즈를 산 일본인",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77733347",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 26,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 6,
+      "rank": 21,
+      "keyword": "국민연금",
+      "category": "돈",
+      "score": 10,
       "mentions": 2,
       "sources": [
-        "ruliweb"
+        "dcinside"
       ],
-      "delta": 5,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        35,
-        52,
-        43,
-        61,
-        0,
-        0,
-        9,
-        51,
-        0,
-        0,
-        8,
-        6
+        10
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "블루아카] 패밀리 레스토랑에 간 사쿠라코",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77732712",
-          "source": "ruliweb"
+          "title": "국민연금 주식으로 손해보는짓해도 다 계획이있었음",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488392",
+          "source": "dcinside"
         },
         {
-          "title": "블루아카) 특별한 날에 리오를 만나는 히마리.manhwa",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77730244",
-          "source": "ruliweb"
+          "title": "국민연금 초기가입자26배넘게 받아간다..'2069년 고갈전망'",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488447",
+          "source": "dcinside"
         }
       ]
     }
