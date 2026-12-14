@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:56:24.531Z",
+  "generatedAt": "2026-12-14T09:15:47.576Z",
   "events": [
     {
       "id": "11f59bcbc041d14e10b2",
@@ -361,6 +361,29 @@
       "reason": "ROAD FC 공식 이벤트 페이지에 ‘DECEMBER. SATURDAY. 12’로 12월 12일 일정이 표시됨."
     },
     {
+      "id": "7bf5d60f0af631be9a68",
+      "title": "Next Week on XBOX: New Games for December 14 to 18",
+      "titleKo": "다음 주 XBOX: 12월 14~18일 신작",
+      "category": "게임",
+      "tags": [
+        "Next Week on XBOX",
+        "신작",
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC",
+        "Game Pass"
+      ],
+      "series": "Next Week on XBOX",
+      "startsAt": "2026-12-14T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
+      "reason": "기사에서 12월 14일부터 18일까지 신작을 소개한다고 명시되어 첫날인 12월 14일을 일정으로 추출했다."
+    },
+    {
       "id": "b08f59ff33ffc9816859",
       "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
       "titleKo": "Sneaky Sasquatch Apple Arcade 홀리데이 업데이트",
@@ -461,13 +484,12 @@
     {
       "id": "52a66552fc763a31ed44",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "titleKo": "F1 ACADEMY™ 애플TV 미국 스트리밍",
-      "category": "테크",
+      "titleKo": "F1 ACADEMY Apple TV 미국 스트리밍 시작",
+      "category": "e스포츠",
       "tags": [
         "Apple TV",
         "F1 ACADEMY",
-        "스트리밍",
-        "모터스포츠"
+        "스트리밍"
       ],
       "series": "F1 ACADEMY",
       "startsAt": "2027-01-01T12:00:00+09:00",
@@ -477,7 +499,7 @@
       "confidence": "expected",
       "source": "Apple Newsroom",
       "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
-      "reason": "F1 ACADEMY가 2027년부터 미국에서 Apple TV로 스트리밍될 예정이다(구체 날짜 미기재)."
+      "reason": "공식 뉴스에서 F1 ACADEMY가 2027년부터 Apple TV에서 스트리밍된다고 밝혔지만 구체적 날짜는 제공되지 않았다."
     },
     {
       "id": "8ca112b4eaebf59e92a6",
@@ -602,12 +624,15 @@
     {
       "id": "d5a817197f45c5fd5ebd",
       "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
-      "titleKo": "Forza Horizon 6: Racers Paradise DLC 1월 21일 출시",
+      "titleKo": "Forza Horizon 6: Racers Paradise 1월 21일 출시",
       "category": "게임",
       "tags": [
         "Forza Horizon 6",
         "Racers Paradise",
-        "DLC"
+        "DLC",
+        "Playground Games",
+        "Xbox Series X|S",
+        "PC"
       ],
       "series": "Forza Horizon 6",
       "startsAt": "2027-01-21T12:00:00+09:00",
@@ -617,7 +642,7 @@
       "confidence": "confirmed",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
-      "reason": "기사에서 Forza Horizon 6: Racers Paradise가 2027년 1월 21일 출시된다고 명시했다."
+      "reason": "Forza Horizon 6의 확장팩 Forza Horizon 6: Racers Paradise가 2027년 1월 21일 출시로 안내됐다."
     },
     {
       "id": "8d35765a03179b0441e4",
@@ -1027,14 +1052,9 @@
     {
       "id": "7c5adcf2fc016828b0cf",
       "title": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
-      "titleKo": "God of War 페이 스토리 트레일러 공개",
+      "titleKo": "God of War Laufey 새 스토리 트레일러 공개",
       "category": "게임",
-      "tags": [
-        "God of War",
-        "트레일러",
-        "스토리",
-        "Faye"
-      ],
+      "tags": [],
       "series": "God of War",
       "startsAt": "2027-05-20T12:00:00+09:00",
       "timeTbd": true,
@@ -1043,7 +1063,7 @@
       "confidence": "confirmed",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
-      "reason": "기사 본문에서 God of War Laufey 스토리 트레일러 관련으로 2027년 5월 20일 발매(또는 공개 일정)가 명시됐다."
+      "reason": "기사에서 God of War Laufey’s new story에 오는 2027년 5월 20일 공개가 명시되어 있다."
     }
   ]
 }
