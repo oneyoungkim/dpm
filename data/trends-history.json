@@ -1,125 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-10T13:32:10.223Z",
-      "keywords": [
-        {
-          "keyword": "자영업자",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 2,
-          "score": 82,
-          "sensitive": true
-        },
-        {
-          "keyword": "백종원",
-          "rank": 3,
-          "score": 53,
-          "sensitive": false
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 4,
-          "score": 50,
-          "sensitive": false
-        },
-        {
-          "keyword": "원희",
-          "rank": 5,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 6,
-          "score": 40,
-          "sensitive": true
-        },
-        {
-          "keyword": "구글",
-          "rank": 7,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "엔카",
-          "rank": 8,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "치이카와",
-          "rank": 9,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 10,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 11,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "조희대",
-          "rank": 12,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "국힘",
-          "rank": 13,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본인",
-          "rank": 14,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "구자욱",
-          "rank": 15,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 16,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 17,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국인",
-          "rank": 18,
-          "score": 11,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 19,
-          "score": 10,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-10T15:32:03.128Z",
       "keywords": [
         {
@@ -7082,6 +6963,119 @@
           "keyword": "국민연금",
           "rank": 21,
           "score": 10,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-14T11:31:44.709Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 2,
+          "score": 73,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 3,
+          "score": 69,
+          "sensitive": true
+        },
+        {
+          "keyword": "이순채",
+          "rank": 4,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "김어준",
+          "rank": 5,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "백종원",
+          "rank": 6,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 7,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "전공의",
+          "rank": 8,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 9,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "쿠팡",
+          "rank": 10,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 11,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "전역",
+          "rank": 12,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "아스트라",
+          "rank": 13,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "공무원",
+          "rank": 14,
+          "score": 11,
+          "sensitive": true
+        },
+        {
+          "keyword": "죠죠",
+          "rank": 15,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "국민연금",
+          "rank": 16,
+          "score": 8,
+          "sensitive": true
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 17,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "북한",
+          "rank": 18,
+          "score": 3,
           "sensitive": false
         }
       ]
