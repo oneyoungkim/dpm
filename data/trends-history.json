@@ -1,131 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-10T03:32:06.896Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 2,
-          "score": 52,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 3,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "돼지국밥",
-          "rank": 4,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "술집",
-          "rank": 5,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "태권도",
-          "rank": 6,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "양산",
-          "rank": 7,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "테슬라",
-          "rank": 8,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 9,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "제천",
-          "rank": 10,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "콜라",
-          "rank": 11,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "사기",
-          "rank": 12,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "넥슨",
-          "rank": 13,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "와플대학",
-          "rank": 14,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 15,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "이강인",
-          "rank": 16,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "페이커",
-          "rank": 17,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본인",
-          "rank": 18,
-          "score": 8,
-          "sensitive": true
-        },
-        {
-          "keyword": "조국",
-          "rank": 19,
-          "score": 7,
-          "sensitive": true
-        },
-        {
-          "keyword": "미국",
-          "rank": 20,
-          "score": 6,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-10T05:31:51.200Z",
       "keywords": [
         {
@@ -6969,6 +6844,191 @@
           "rank": 24,
           "score": 13,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-14T01:32:08.597Z",
+      "keywords": [
+        {
+          "keyword": "유승민",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 83,
+          "sensitive": false
+        },
+        {
+          "keyword": "李대통령",
+          "rank": 3,
+          "score": 57,
+          "sensitive": true
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 4,
+          "score": 56,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 5,
+          "score": 55,
+          "sensitive": true
+        },
+        {
+          "keyword": "리얼미터",
+          "rank": 6,
+          "score": 54,
+          "sensitive": true
+        },
+        {
+          "keyword": "구글",
+          "rank": 7,
+          "score": 49,
+          "sensitive": false
+        },
+        {
+          "keyword": "재키량",
+          "rank": 8,
+          "score": 48,
+          "sensitive": false
+        },
+        {
+          "keyword": "아스트라",
+          "rank": 9,
+          "score": 47,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 10,
+          "score": 45,
+          "sensitive": true
+        },
+        {
+          "keyword": "음주운전",
+          "rank": 11,
+          "score": 40,
+          "sensitive": true
+        },
+        {
+          "keyword": "문신",
+          "rank": 12,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "딩크족",
+          "rank": 13,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 14,
+          "score": 35,
+          "sensitive": true
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 15,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "챗GPT",
+          "rank": 16,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "강아지",
+          "rank": 17,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "어셈블",
+          "rank": 18,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "메카닉",
+          "rank": 19,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "윤석열",
+          "rank": 20,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 21,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "제로",
+          "rank": 22,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "테섭",
+          "rank": 23,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 24,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "쇼케",
+          "rank": 25,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "이강인",
+          "rank": 26,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 27,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "법사",
+          "rank": 28,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 29,
+          "score": 9,
+          "sensitive": true
+        },
+        {
+          "keyword": "중국",
+          "rank": 30,
+          "score": 4,
+          "sensitive": false
         }
       ]
     }
