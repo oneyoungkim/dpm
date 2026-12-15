@@ -1,203 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-11T15:32:05.167Z",
-      "keywords": [
-        {
-          "keyword": "탄핵",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 2,
-          "score": 68,
-          "sensitive": true
-        },
-        {
-          "keyword": "김수현",
-          "rank": 3,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "대법원장",
-          "rank": 4,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "시국선언문",
-          "rank": 5,
-          "score": 38,
-          "sensitive": true
-        },
-        {
-          "keyword": "트위터",
-          "rank": 6,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "김유정",
-          "rank": 7,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "웹소설",
-          "rank": 8,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "이순채",
-          "rank": 9,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "급발진",
-          "rank": 10,
-          "score": 27,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 11,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 12,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 13,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "환산",
-          "rank": 14,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 15,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "마을버스",
-          "rank": 16,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "한동훈",
-          "rank": 17,
-          "score": 19,
-          "sensitive": true
-        },
-        {
-          "keyword": "더쿠",
-          "rank": 18,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "죠죠",
-          "rank": 19,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "요다",
-          "rank": 20,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "쇼케",
-          "rank": 21,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "썬데이",
-          "rank": 22,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 23,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 24,
-          "score": 11,
-          "sensitive": true
-        },
-        {
-          "keyword": "몬스터헌터",
-          "rank": 25,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "유출",
-          "rank": 26,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "포켓몬",
-          "rank": 27,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 28,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "신천지",
-          "rank": 29,
-          "score": 8,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 30,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "페이커",
-          "rank": 31,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "디아블로4",
-          "rank": 32,
-          "score": 7,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-11T17:32:13.926Z",
       "keywords": [
         {
@@ -7262,6 +7065,185 @@
           "keyword": "어벤져스",
           "rank": 34,
           "score": 13,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-15T13:31:59.438Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "김어준",
+          "rank": 2,
+          "score": 66,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 3,
+          "score": 46,
+          "sensitive": true
+        },
+        {
+          "keyword": "이상민",
+          "rank": 4,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "이혜영",
+          "rank": 5,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "해킹",
+          "rank": 6,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "챗GPT",
+          "rank": 7,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "실버팰리스",
+          "rank": 8,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "배달기사",
+          "rank": 9,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 10,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "주식",
+          "rank": 11,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "소라게",
+          "rank": 12,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "국민연금",
+          "rank": 13,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 14,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "백종원",
+          "rank": 15,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 16,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "블랙보조",
+          "rank": 17,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "구글",
+          "rank": 18,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 19,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "신해조",
+          "rank": 20,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "소전2",
+          "rank": 21,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 22,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 23,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 24,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "강은호",
+          "rank": 25,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 26,
+          "score": 8,
+          "sensitive": true
+        },
+        {
+          "keyword": "어벤져스",
+          "rank": 27,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 28,
+          "score": 7,
+          "sensitive": true
+        },
+        {
+          "keyword": "젠지",
+          "rank": 29,
+          "score": 4,
           "sensitive": false
         }
       ]
