@@ -1,167 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-11T23:31:50.951Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 2,
-          "score": 45,
-          "sensitive": true
-        },
-        {
-          "keyword": "김수현",
-          "rank": 3,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "대통령",
-          "rank": 4,
-          "score": 43,
-          "sensitive": true
-        },
-        {
-          "keyword": "이순채",
-          "rank": 5,
-          "score": 41,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 6,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "시국선언문",
-          "rank": 7,
-          "score": 37,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 8,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 9,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "이란",
-          "rank": 10,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 11,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "트위터",
-          "rank": 12,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "아스트라",
-          "rank": 13,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "환산",
-          "rank": 14,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "명조",
-          "rank": 15,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "당대표",
-          "rank": 16,
-          "score": 16,
-          "sensitive": true
-        },
-        {
-          "keyword": "대법원장",
-          "rank": 17,
-          "score": 15,
-          "sensitive": true
-        },
-        {
-          "keyword": "쇼케",
-          "rank": 18,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "총학생회",
-          "rank": 19,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "썬데이",
-          "rank": 20,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본인",
-          "rank": 21,
-          "score": 11,
-          "sensitive": true
-        },
-        {
-          "keyword": "인스타",
-          "rank": 22,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "미국",
-          "rank": 23,
-          "score": 9,
-          "sensitive": true
-        },
-        {
-          "keyword": "다이아",
-          "rank": 24,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 25,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "오버워치",
-          "rank": 26,
-          "score": 5,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-12T01:31:44.946Z",
       "keywords": [
         {
@@ -7292,6 +7131,155 @@
           "keyword": "일본",
           "rank": 22,
           "score": 6,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-15T21:31:47.162Z",
+      "keywords": [
+        {
+          "keyword": "모두의ai",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 99,
+          "sensitive": false
+        },
+        {
+          "keyword": "G20",
+          "rank": 3,
+          "score": 62,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 4,
+          "score": 51,
+          "sensitive": true
+        },
+        {
+          "keyword": "주식",
+          "rank": 5,
+          "score": 49,
+          "sensitive": false
+        },
+        {
+          "keyword": "박상용",
+          "rank": 6,
+          "score": 42,
+          "sensitive": true
+        },
+        {
+          "keyword": "가챠겜",
+          "rank": 7,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "KTX",
+          "rank": 8,
+          "score": 36,
+          "sensitive": true
+        },
+        {
+          "keyword": "고양이",
+          "rank": 9,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "연세대",
+          "rank": 10,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "학부모",
+          "rank": 11,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "닌텐도",
+          "rank": 12,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "김어준",
+          "rank": 13,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 14,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "정형돈",
+          "rank": 15,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "블랙보조",
+          "rank": 16,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "실버팰리스",
+          "rank": 17,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 18,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 19,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "젠지",
+          "rank": 20,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 21,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "캡콤",
+          "rank": 22,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 23,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 24,
+          "score": 9,
           "sensitive": false
         }
       ]
