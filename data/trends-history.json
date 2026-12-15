@@ -1,137 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-11T03:32:07.190Z",
-      "keywords": [
-        {
-          "keyword": "탄핵",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "한준호",
-          "rank": 2,
-          "score": 59,
-          "sensitive": true
-        },
-        {
-          "keyword": "국힘",
-          "rank": 3,
-          "score": 43,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 4,
-          "score": 38,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재용",
-          "rank": 5,
-          "score": 34,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 6,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "성폭행고소",
-          "rank": 7,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "푸드트럭",
-          "rank": 8,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 9,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 10,
-          "score": 24,
-          "sensitive": true
-        },
-        {
-          "keyword": "기부",
-          "rank": 11,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 12,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "경찰",
-          "rank": 13,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "모바일 신분증",
-          "rank": 14,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "대법원장",
-          "rank": 15,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "물도둑",
-          "rank": 16,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "시국선언",
-          "rank": 17,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 18,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 19,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "수능",
-          "rank": 20,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국인",
-          "rank": 21,
-          "score": 11,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-11T05:31:49.420Z",
       "keywords": [
         {
@@ -7238,6 +7107,137 @@
           "keyword": "트릭컬",
           "rank": 22,
           "score": 11,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-15T01:31:47.396Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 2,
+          "score": 44,
+          "sensitive": true
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 3,
+          "score": 40,
+          "sensitive": true
+        },
+        {
+          "keyword": "실버팰리스",
+          "rank": 4,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "김어준",
+          "rank": 5,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주주의",
+          "rank": 6,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "크린토피아",
+          "rank": 7,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "아파트",
+          "rank": 8,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "토스트",
+          "rank": 9,
+          "score": 15,
+          "sensitive": true
+        },
+        {
+          "keyword": "청담동",
+          "rank": 10,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "세입자",
+          "rank": 11,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "지능",
+          "rank": 12,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "국정원",
+          "rank": 13,
+          "score": 13,
+          "sensitive": true
+        },
+        {
+          "keyword": "지지율",
+          "rank": 14,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 15,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 16,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 17,
+          "score": 10,
+          "sensitive": true
+        },
+        {
+          "keyword": "보조",
+          "rank": 18,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 19,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "어셈블",
+          "rank": 20,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "테섭",
+          "rank": 21,
+          "score": 6,
           "sensitive": false
         }
       ]
