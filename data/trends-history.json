@@ -1,149 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-11T05:31:49.420Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 2,
-          "score": 79,
-          "sensitive": true
-        },
-        {
-          "keyword": "대법원장",
-          "rank": 3,
-          "score": 66,
-          "sensitive": true
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 4,
-          "score": 57,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 5,
-          "score": 55,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 6,
-          "score": 48,
-          "sensitive": true
-        },
-        {
-          "keyword": "TGA",
-          "rank": 7,
-          "score": 46,
-          "sensitive": false
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 8,
-          "score": 42,
-          "sensitive": true
-        },
-        {
-          "keyword": "성폭행고소",
-          "rank": 9,
-          "score": 40,
-          "sensitive": true
-        },
-        {
-          "keyword": "맥날",
-          "rank": 10,
-          "score": 37,
-          "sensitive": true
-        },
-        {
-          "keyword": "김수현",
-          "rank": 11,
-          "score": 37,
-          "sensitive": true
-        },
-        {
-          "keyword": "수능",
-          "rank": 12,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 13,
-          "score": 34,
-          "sensitive": true
-        },
-        {
-          "keyword": "물도둑",
-          "rank": 14,
-          "score": 32,
-          "sensitive": true
-        },
-        {
-          "keyword": "약사",
-          "rank": 15,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "포에버",
-          "rank": 16,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "썬데이",
-          "rank": 17,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "정떡",
-          "rank": 18,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 19,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 20,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본인",
-          "rank": 21,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "원신",
-          "rank": 22,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 23,
-          "score": 8,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-11T07:31:56.683Z",
       "keywords": [
         {
@@ -7238,6 +7095,131 @@
           "keyword": "테섭",
           "rank": 21,
           "score": 6,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-15T03:31:53.228Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "한준호",
+          "rank": 2,
+          "score": 44,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 3,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 4,
+          "score": 21,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 5,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "실버팰리스",
+          "rank": 6,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 7,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "하정우",
+          "rank": 8,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "김어준",
+          "rank": 9,
+          "score": 11,
+          "sensitive": true
+        },
+        {
+          "keyword": "국정원",
+          "rank": 10,
+          "score": 10,
+          "sensitive": true
+        },
+        {
+          "keyword": "국힘",
+          "rank": 11,
+          "score": 10,
+          "sensitive": true
+        },
+        {
+          "keyword": "지지율",
+          "rank": 12,
+          "score": 9,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI 안경",
+          "rank": 13,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "홍역",
+          "rank": 14,
+          "score": 6,
+          "sensitive": false
+        },
+        {
+          "keyword": "지피티",
+          "rank": 15,
+          "score": 6,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 16,
+          "score": 6,
+          "sensitive": false
+        },
+        {
+          "keyword": "보조",
+          "rank": 17,
+          "score": 6,
+          "sensitive": false
+        },
+        {
+          "keyword": "검사",
+          "rank": 18,
+          "score": 4,
+          "sensitive": true
+        },
+        {
+          "keyword": "아파트",
+          "rank": 19,
+          "score": 4,
+          "sensitive": false
+        },
+        {
+          "keyword": "오라클",
+          "rank": 20,
+          "score": 4,
           "sensitive": false
         }
       ]
