@@ -1,43 +1,6 @@
 {
-  "generatedAt": "2026-12-14T09:15:47.576Z",
+  "generatedAt": "2026-12-15T15:10:41.492Z",
   "events": [
-    {
-      "id": "11f59bcbc041d14e10b2",
-      "title": "Next Week on XBOX: New Games for November 30 to December 4",
-      "titleKo": "Xbox 위클리: 11월 30일~12월 4일 신규 게임",
-      "category": "게임",
-      "tags": [],
-      "series": "Next Week on XBOX",
-      "startsAt": "2026-11-30T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "release-window",
-      "datePrecision": "date",
-      "confidence": "expected",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/",
-      "reason": "공식 주간 코너에서 11월 30일부터 12월 4일까지 나올 신규 게임을 소개한다고 안내합니다."
-    },
-    {
-      "id": "4f317775550a11f5d602",
-      "title": "How Remedies Shape Progression in Hela: Of Mice & Magic",
-      "category": "게임",
-      "tags": [
-        "Hela: Of Mice & Magic",
-        "Game Pass",
-        "출시",
-        "Day one",
-        "브루잉 & 레미디스"
-      ],
-      "series": "Hela: Of Mice & Magic",
-      "startsAt": "2026-12-01T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "release-window",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/09/18/how-remedies-shape-progression-in-hela-of-mice-magic/",
-      "reason": "본문에서 Hela: Of Mice & Magic이 2026년 12월 1일에 Xbox Game Pass에 출시된다고 명시되어 있다."
-    },
     {
       "id": "3a1a161b4bcb3c613d29",
       "title": "The Outer Worlds 2’s first DLC arrives December 2",
@@ -425,12 +388,14 @@
     },
     {
       "id": "d12cc30bed20b7089eb4",
-      "title": "PFL Lyon 메인이벤트: Lapilus vs McKee (12/19)",
+      "title": "PFL Lyon: PFL 배너 마지막—바텀급 월드 타이틀",
+      "titleKo": "PFL Lyon: PFL 마지막—바텀급 월드 타이틀",
       "category": "격투기",
       "tags": [
         "PFL",
-        "MMA",
-        "월드 챔피언십"
+        "Lyon",
+        "바텀웨이트",
+        "월드 타이틀"
       ],
       "series": "PFL",
       "startsAt": "2026-12-19T12:00:00+09:00",
@@ -440,7 +405,7 @@
       "confidence": "confirmed",
       "source": "PFL",
       "sourceUrl": "https://pflmma.com/news/history-on-the-line-in-lyon-as-taylor-lapilus-and-mitch-mckee-battle-for-inaugural-pfl-bantamweight-world-title",
-      "reason": "PFL 공식 뉴스에서 ‘December 19’에 PFL Lyon 메인이벤트로 명시. 시간은 미기재로 12:00:00+09:00 처리."
+      "reason": "공식 PFL 보도자료에서 2026년 12월 19일(현지 경기) PFL Lyon 메인이 개시되며(시간 미기재), 해당 날짜 기준으로 일정 카드 반영."
     },
     {
       "id": "ec15e8cbcf5fc02f3310",
@@ -520,6 +485,25 @@
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/11/17/introducing-hounded-crafting-the-dog-adventure-coming-to-ps5-in-2027/",
       "reason": "Hounded가 PS5에 2027년에 출시된다고 예고한다."
+    },
+    {
+      "id": "d00e061990ded4f75e07",
+      "title": "Judas – A Fresh Look at Ken Levine’s Next Game Coming to XBOX in 2027",
+      "titleKo": "Judas 2027년 XBOX 출시",
+      "category": "게임",
+      "tags": [
+        "Judas",
+        "Ken Levine"
+      ],
+      "series": "Judas",
+      "startsAt": "2027-01-01T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
+      "reason": "해당 글에서 Judas가 2027년에 Xbox Series X|S로 출시된다고 언급한다."
     },
     {
       "id": "dc433f6fc34d10ac6305",
@@ -934,6 +918,28 @@
       "source": "ONE Championship",
       "sourceUrl": "https://www.onefc.com/events/one174",
       "reason": "ONE Championship 공식 이벤트 페이지에 ‘Friday, March 26, 2027’로 날짜가 명시됨."
+    },
+    {
+      "id": "eea96f79cff44fdbb8ae",
+      "title": "UFC 일본 복귀: 나고야 Fight Night (ROAD TO UFC 포함)",
+      "titleKo": "UFC 일본 복귀: 나고야 Fight Night(ROAD TO UFC 포함)",
+      "category": "격투기",
+      "tags": [
+        "UFC",
+        "일본",
+        "나고야",
+        "Fight Night",
+        "ROAD TO UFC"
+      ],
+      "series": "UFC",
+      "startsAt": "2027-03-28T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "UFC",
+      "sourceUrl": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
+      "reason": "UFC가 2027년 3월 27-28일 나고야에서 ROAD TO UFC와 UFC FIGHT NIGHT를 개최한다고 공식 발표(일자 범위 내에서 메인 이벤트인 3/28 기준으로 고정)."
     },
     {
       "id": "361b0696c299509c9854",
