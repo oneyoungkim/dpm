@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:32:01.602Z",
+  "generatedAt": "2026-12-16T11:31:51.705Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 64,
+      "posts": 63,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 18,
+      "posts": 20,
       "ok": true
     }
   ],
@@ -61,12 +61,12 @@
       "sources": [
         "dcinside",
         "dogdrip",
+        "inven",
         "ruliweb"
       ],
       "delta": 0,
-      "streak": 6,
+      "streak": 7,
       "spark": [
-        16,
         10,
         46,
         28,
@@ -77,83 +77,107 @@
         100,
         100,
         100,
+        100,
         100
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "둠스데이 해외평가 근황",
-          "url": "https://www.dogdrip.net/739854715",
+          "title": "MCU) 둠스데이가 망할 것은 자명했다.",
+          "url": "https://www.dogdrip.net/739869016",
           "source": "dogdrip"
         },
         {
-          "title": "MCU)스포) 둠스데이로 짐작해보는 판4 쿠키영상",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758036",
-          "source": "ruliweb"
+          "title": "둠스데이 별로네.",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489503",
+          "source": "dcinside"
         },
         {
-          "title": "스포) 둠스데이 보고왔다 후기+평가한다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489442",
-          "source": "dcinside"
+          "title": "둠스데이는 망할거 같았는게",
+          "url": "https://www.inven.co.kr/board/maple/5974/7549964",
+          "source": "inven"
         }
       ]
     },
     {
       "rank": 2,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 56,
-      "mentions": 3,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 72,
+      "mentions": 8,
       "sources": [
+        "bobaedream",
         "clien",
-        "dcinside",
-        "dogdrip"
+        "dcinside"
       ],
-      "delta": 4,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        79,
-        100,
-        18,
-        39,
-        22,
-        99,
-        20,
-        72,
-        53,
+        46,
         0,
-        23,
-        56
+        0,
+        0,
+        0,
+        42,
+        0,
+        21,
+        30,
+        52,
+        0,
+        72
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 3,
+      "keyword": "mcu",
+      "category": "연예",
+      "score": 62,
+      "mentions": 5,
+      "sources": [
+        "dcinside",
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        62
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "보통 이맘때쯤이면... AI 할인 행사 하지 않나요?",
-          "url": "https://www.clien.net/service/board/park/19309325",
-          "source": "clien"
+          "title": "MCU) 둠스데이가 망할 것은 자명했다.",
+          "url": "https://www.dogdrip.net/739869016",
+          "source": "dogdrip"
         },
         {
-          "title": "아직 AI가 레거시 PD를 못따라가는 이유",
-          "url": "https://www.dogdrip.net/739917661",
-          "source": "dogdrip"
+          "title": "mcu) 스포) 근데 닥터둠은 원작고증 나름 잘 된 건 맞음",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77759679",
+          "source": "ruliweb"
+        },
+        {
+          "title": "걍 mcu원탑고트 빌런이면 개추ㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489650",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "챗GPT",
       "category": "테크",
-      "score": 51,
-      "mentions": 5,
+      "score": 48,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "dcinside",
         "dogdrip"
       ],
-      "delta": 6,
-      "streak": 2,
+      "delta": 0,
+      "streak": 3,
       "spark": [
-        15,
         24,
         38,
         26,
@@ -164,168 +188,87 @@
         47,
         0,
         9,
-        51
+        51,
+        48
       ],
       "sensitive": false,
       "samples": [
-        {
-          "title": "ChatGPT 사용량 절반으로 너프됨",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489556",
-          "source": "dcinside"
-        },
         {
           "title": "챗지피티가 최고인 이유",
           "url": "https://www.bobaedream.co.kr/view?code=best&No=1055636",
           "source": "bobaedream"
         },
         {
-          "title": "gpt 가이드라인은 자기 마음대로네 ㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489559",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "keyword": "신현송",
-      "category": "시사",
-      "score": 42,
-      "mentions": 3,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        42
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[속보]신현송, 한은 지방 이전에 반대...'심장을 몸에서 분리하는 것'",
-          "url": "https://www.clien.net/service/board/park/19309339",
-          "source": "clien"
-        },
-        {
-          "title": "신현송, 지방이전설에 반기 \"심장 몸에서 분리하나\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489601",
+          "title": "ChatGPT 사용량 절반으로 너프됨",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489556",
           "source": "dcinside"
         },
         {
-          "title": "신현송 총재 \"한국은행 지방 이전, 대외 신뢰 훼손“",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489606",
+          "title": "GPT한테 말해봤다",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489595",
           "source": "dcinside"
         }
       ]
     },
     {
       "rank": 5,
-      "keyword": "아시아나",
-      "category": "기타",
-      "score": 41,
-      "mentions": 2,
+      "keyword": "윤석열",
+      "category": "시사",
+      "score": 40,
+      "mentions": 3,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": 0,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        33,
-        41
+        40
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 6,
-      "keyword": "MCU",
-      "category": "연예",
-      "score": 39,
-      "mentions": 3,
-      "sources": [
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        27,
-        46,
-        53,
-        51,
-        0,
-        39
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "MCU) 둠스데이가 망할 것은 자명했다.",
-          "url": "https://www.dogdrip.net/739869016",
-          "source": "dogdrip"
-        },
-        {
-          "title": "MCU)스포) 둠스데이로 짐작해보는 판4 쿠키영상",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758036",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU) 유퀴즈 찍고 갔다고?",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758105",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "블루아카이브",
-      "category": "게임",
+      "keyword": "아시아나",
+      "category": "기타",
       "score": 36,
-      "mentions": 5,
+      "mentions": 4,
       "sources": [
-        "inven",
+        "clien",
         "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 3,
       "spark": [
-        9,
-        50,
-        20,
-        0,
-        27,
-        48,
         33,
-        12,
-        0,
-        0,
+        41,
         36
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "블루아카) 올해 내 픽시브 사람들이 가장많이 본 그림은..!!",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758156",
-          "source": "ruliweb"
+          "title": "오늘의 아시아나 찐막차 찾기(2)",
+          "url": "https://www.clien.net/service/board/park/19309390",
+          "source": "clien"
         },
         {
-          "title": "블루아카) 유부녀 와카모 Manhwa",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758052",
-          "source": "ruliweb"
+          "title": "아시아나 마지막 비행기 방금 출발했네요...",
+          "url": "https://www.clien.net/service/board/park/19309401",
+          "source": "clien"
         },
         {
-          "title": "블루아카) 모닝글 정실",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77750708",
-          "source": "ruliweb"
+          "title": "아시아나 NRT- ICN OZ1073 나리타 이륙...",
+          "url": "https://www.clien.net/service/board/park/19309399",
+          "source": "clien"
         }
       ]
     },
     {
-      "rank": 8,
-      "keyword": "이삭토스트",
+      "rank": 7,
+      "keyword": "한준호",
       "category": "시사",
-      "score": 35,
+      "score": 31,
       "mentions": 2,
       "sources": [
         "bobaedream",
@@ -334,278 +277,291 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        48,
+        42,
+        25,
+        0,
+        87,
+        0,
+        13,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        35
+        31
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 9,
-      "keyword": "CBS",
+      "rank": 8,
+      "keyword": "여권",
       "category": "시사",
-      "score": 32,
+      "score": 25,
       "mentions": 2,
       "sources": [
-        "clien",
-        "dogdrip"
+        "bobaedream",
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        32
+        25
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "이 여권 들고 대사관 가면 집 주고 돈도 줌",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77759715",
+          "source": "ruliweb"
+        },
+        {
+          "title": "의외로 가치가 높은 여권",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055691",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "G20",
+      "category": "시사",
+      "score": 24,
+      "mentions": 4,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": 13,
+      "streak": 4,
+      "spark": [
+        62,
+        0,
+        14,
+        0,
+        7,
+        14,
+        10,
+        24
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 10,
-      "keyword": "FSD",
-      "category": "자동차",
-      "score": 29,
-      "mentions": 2,
-      "sources": [
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        29
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "현토부 FSD 관련 팩트",
-          "url": "https://www.dogdrip.net/739859255",
-          "source": "dogdrip"
-        },
-        {
-          "title": "FSD 켜놓고 꿀잠잔 사람 근황ㅋㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758154",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "크리스 햄스워스",
-      "category": "연예",
-      "score": 27,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": -3,
-      "streak": 3,
-      "spark": [
-        17,
-        26,
-        27
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "싱글벙글 크리스 햄스워스 내한 행사 후 한국 스케쥴 ㄷㄷ",
-          "url": "https://www.dogdrip.net/739890095",
-          "source": "dogdrip"
-        },
-        {
-          "title": "싱글벙글 크리스 햄스워스가 내한해서 한일",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489473",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "keyword": "작가",
-      "category": "연예",
-      "score": 26,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        26
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "소개글에 프롬포트 넣은 작가가 있네 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489629",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "keyword": "트럼프",
+      "keyword": "김민석",
       "category": "시사",
-      "score": 25,
-      "mentions": 3,
+      "score": 24,
+      "mentions": 2,
       "sources": [
         "bobaedream",
-        "dcinside"
+        "clien"
       ],
-      "delta": 2,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        88,
-        17,
-        0,
-        13,
-        25
+        24
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 14,
-      "keyword": "트위터",
+      "rank": 11,
+      "keyword": "AI",
       "category": "테크",
       "score": 24,
       "mentions": 2,
       "sources": [
-        "dogdrip",
-        "ruliweb"
+        "bobaedream",
+        "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -4,
+      "streak": 3,
       "spark": [
+        100,
+        18,
+        39,
+        22,
+        99,
+        20,
+        72,
+        53,
+        0,
+        23,
+        56,
         24
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "현재 일본 트위터 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758188",
-          "source": "ruliweb"
+          "title": "아직 AI가 레거시 PD를 못따라가는 이유",
+          "url": "https://www.dogdrip.net/739917661",
+          "source": "dogdrip"
         },
         {
-          "title": "트위터 바벨탑 이후 느낀점",
-          "url": "https://www.dogdrip.net/739870346",
-          "source": "dogdrip"
+          "title": "파쇄기로 찢은 문서 4장 AI로 20분만에 복원 ㄷㄷㄷ",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055705",
+          "source": "bobaedream"
         }
       ]
     },
     {
-      "rank": 15,
-      "keyword": "중국",
-      "category": "시사",
-      "score": 24,
-      "mentions": 4,
-      "sources": [
-        "dcinside",
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": -2,
-      "streak": 2,
-      "spark": [
-        13,
-        0,
-        0,
-        9,
-        0,
-        10,
-        5,
-        0,
-        17,
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "한국인 말살 작전중이라는 중국 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77756266",
-          "source": "ruliweb"
-        },
-        {
-          "title": "도와주세요! 중국의 한국인 몰살 작전.jpg",
-          "url": "https://www.dogdrip.net/739927830",
-          "source": "dogdrip"
-        },
-        {
-          "title": "X) 중국 각지에서 인민들이 일어나는 중",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489565",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "keyword": "국세청",
+      "rank": 12,
+      "keyword": "지지율",
       "category": "시사",
       "score": 23,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        23
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "고액 체납자 털고 있는 국세청 근황",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055590",
-          "source": "bobaedream"
-        },
-        {
-          "title": "고액 체납자 털고 있는 국세청 근황..jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489638",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "keyword": "대통령",
-      "category": "시사",
-      "score": 22,
-      "mentions": 2,
+      "mentions": 3,
       "sources": [
         "clien"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        22
+        23
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 18,
-      "keyword": "블랙보조",
-      "category": "게임",
-      "score": 20,
-      "mentions": 9,
+      "rank": 13,
+      "keyword": "모두의AI",
+      "category": "테크",
+      "score": 21,
+      "mentions": 2,
       "sources": [
-        "inven"
+        "dcinside",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        22,
+        39,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "국민 AI 모두의AI 근황.jpg",
+          "url": "https://www.dogdrip.net/739883989",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "버튜버",
+      "category": "연예",
+      "score": 20,
+      "mentions": 11,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        20,
+        19,
+        0,
+        0,
+        0,
+        0,
+        20
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "버튜버) 직감했다, 파루는 '진짜' 다......",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77759674",
+          "source": "ruliweb"
+        },
+        {
+          "title": "버튜버) 팡슈아 티저 나왔다.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77759553",
+          "source": "ruliweb"
+        },
+        {
+          "title": "버튜버) 라이브루리2기 트러블리 2번째멤버 팡슈아 PV 공개!!!!!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77759521",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "이혜영",
+      "category": "시사",
+      "score": 20,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        27,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 16,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 17,
+      "mentions": 4,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        20,
+        0,
+        35,
+        24,
+        51,
+        57,
+        14,
+        0,
+        0,
+        34,
+        0,
+        17
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 17,
+      "keyword": "블랙보조",
+      "category": "게임",
+      "score": 17,
+      "mentions": 7,
+      "sources": [
+        "inven"
+      ],
+      "delta": 4,
+      "streak": 2,
+      "spark": [
         12,
         29,
         21,
@@ -616,7 +572,8 @@
         12,
         15,
         0,
-        20
+        20,
+        17
       ],
       "sensitive": false,
       "samples": [
@@ -638,105 +595,232 @@
       ]
     },
     {
-      "rank": 19,
-      "keyword": "트릭컬",
+      "rank": 18,
+      "keyword": "실버팰리스",
       "category": "게임",
-      "score": 14,
-      "mentions": 3,
+      "score": 17,
+      "mentions": 5,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        29,
+        23,
+        53,
+        46,
         0,
-        0,
-        12,
-        0,
-        0,
+        20,
         22,
-        15,
-        12,
-        12,
+        17,
+        10,
         0,
-        14
+        0,
+        0,
+        17
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "트릭컬)AGF때 자판기가 롯데꺼 였는데",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758102",
+          "title": "실버팰리스) \"집라인 카메라 금지는 검열이다!!\"",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77759738",
           "source": "ruliweb"
         },
         {
-          "title": "트릭컬) 이거 진짜 극장에 나오는거였네",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758050",
+          "title": "실버팰리스)인증서 발급됨",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77759761",
           "source": "ruliweb"
         },
         {
-          "title": "트릭컬) 크레페 어사이드는 이거 맞지?",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77757474",
+          "title": "실버팰리스)터지는게 앙스타와 똑같다던데",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758707",
           "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "keyword": "OZ1073",
+      "category": "기타",
+      "score": 17,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        17
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "OZ1073편 (2)",
+          "url": "https://www.clien.net/service/board/park/19309367",
+          "source": "clien"
+        },
+        {
+          "title": "아시아나 NRT- ICN OZ1073 나리타 이륙...",
+          "url": "https://www.clien.net/service/board/park/19309399",
+          "source": "clien"
         }
       ]
     },
     {
       "rank": 20,
-      "keyword": "소전2",
+      "keyword": "아파트",
+      "category": "돈",
+      "score": 16,
+      "mentions": 2,
+      "sources": [
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "칸코쿠노 아파트 수준 보시므니다",
+          "url": "https://www.dogdrip.net/739908000",
+          "source": "dogdrip"
+        },
+        {
+          "title": "서울 최상급 아파트끼리 싸움 남",
+          "url": "https://www.dogdrip.net/739863638",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "keyword": "블루아카이브",
       "category": "게임",
-      "score": 12,
-      "mentions": 3,
+      "score": 15,
+      "mentions": 2,
+      "sources": [
+        "inven",
+        "ruliweb"
+      ],
+      "delta": -7,
+      "streak": 2,
+      "spark": [
+        9,
+        50,
+        20,
+        0,
+        27,
+        48,
+        33,
+        12,
+        0,
+        0,
+        36,
+        15
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "블아) 하레의 트러블.Manhwa",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77759576",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "keyword": "트럼프",
+      "category": "시사",
+      "score": 11,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -9,
+      "streak": 3,
+      "spark": [
+        88,
+        17,
+        0,
+        13,
+        25,
+        11
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 23,
+      "keyword": "명조",
+      "category": "게임",
+      "score": 10,
+      "mentions": 2,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        10,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        12
+        10
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "소전2가 다른게임이랑 달랐구나",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77755438",
+          "title": "[명조] 4.0 버전 업데이트 점검 사전 공지",
+          "url": "https://bbs.ruliweb.com/best/board/300001/read/2368451",
           "source": "ruliweb"
         },
         {
-          "title": "소전2) 중섭 스포) 우중이한테 화가 난다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77757816",
-          "source": "ruliweb"
-        },
-        {
-          "title": "소전2)공식 4컷 만화 음악회를 열다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77755168",
+          "title": "(블아)(아주르)(명조)흑발적안미녀 그림.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77759722",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 21,
+      "rank": 24,
+      "keyword": "중국",
+      "category": "시사",
+      "score": 9,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": -9,
+      "streak": 3,
+      "spark": [
+        13,
+        0,
+        0,
+        9,
+        0,
+        10,
+        5,
+        0,
+        17,
+        24,
+        9
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 25,
       "keyword": "룬워드",
       "category": "게임",
-      "score": 11,
-      "mentions": 7,
+      "score": 9,
+      "mentions": 6,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 1,
+      "streak": 2,
       "spark": [
-        11
+        11,
+        9
       ],
       "sensitive": false,
       "samples": [
@@ -746,75 +830,14 @@
           "source": "inven"
         },
         {
-          "title": "룬워드 돌아오면 현재 세팅들 다 대격변이겠네요",
-          "url": "https://www.inven.co.kr/board/diablo4/6025/270078",
-          "source": "inven"
-        },
-        {
           "title": "룬워드 추가했다길래 드랍률 어떤가 봤는데..",
           "url": "https://www.inven.co.kr/board/diablo4/6025/270091",
           "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 22,
-      "keyword": "G20",
-      "category": "시사",
-      "score": 10,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": -8,
-      "streak": 3,
-      "spark": [
-        62,
-        0,
-        14,
-        0,
-        7,
-        14,
-        10
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 23,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 6,
-      "mentions": 2,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": -5,
-      "streak": 11,
-      "spark": [
-        11,
-        13,
-        38,
-        6,
-        10,
-        15,
-        11,
-        3,
-        15,
-        6,
-        6
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "왜 한국인은 일본 90년대 작품을 고전으로 볼까?",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77756627",
-          "source": "ruliweb"
         },
         {
-          "title": "현재 일본 트위터 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77758188",
-          "source": "ruliweb"
+          "title": "시즌 16 깜짝 룬워드 편입의 추정 사유",
+          "url": "https://www.inven.co.kr/board/diablo4/6025/270093",
+          "source": "inven"
         }
       ]
     }
