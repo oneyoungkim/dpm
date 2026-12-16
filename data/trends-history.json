@@ -1,143 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-12T07:31:48.397Z",
-      "keywords": [
-        {
-          "keyword": "챗GPT",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 2,
-          "score": 83,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 3,
-          "score": 77,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 4,
-          "score": 71,
-          "sensitive": true
-        },
-        {
-          "keyword": "대법원장",
-          "rank": 5,
-          "score": 60,
-          "sensitive": true
-        },
-        {
-          "keyword": "동양인",
-          "rank": 6,
-          "score": 51,
-          "sensitive": true
-        },
-        {
-          "keyword": "아스트라",
-          "rank": 7,
-          "score": 50,
-          "sensitive": false
-        },
-        {
-          "keyword": "조희대",
-          "rank": 8,
-          "score": 48,
-          "sensitive": true
-        },
-        {
-          "keyword": "국힘",
-          "rank": 9,
-          "score": 48,
-          "sensitive": true
-        },
-        {
-          "keyword": "미국",
-          "rank": 10,
-          "score": 40,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 11,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 12,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "아파트",
-          "rank": 13,
-          "score": 32,
-          "sensitive": false
-        },
-        {
-          "keyword": "쇼케이스",
-          "rank": 14,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "글자",
-          "rank": 15,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "MCU",
-          "rank": 16,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "오버워치",
-          "rank": 17,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 18,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "서울대",
-          "rank": 19,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 20,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "문재인",
-          "rank": 21,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "Astra",
-          "rank": 22,
-          "score": 12,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-12T09:31:47.155Z",
       "keywords": [
         {
@@ -7437,6 +7300,119 @@
           "rank": 32,
           "score": 3,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-16T05:31:49.488Z",
+      "keywords": [
+        {
+          "keyword": "둠스데이",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 2,
+          "score": 51,
+          "sensitive": false
+        },
+        {
+          "keyword": "모두의ai",
+          "rank": 3,
+          "score": 45,
+          "sensitive": false
+        },
+        {
+          "keyword": "연세대",
+          "rank": 4,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "국힘",
+          "rank": 5,
+          "score": 33,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 6,
+          "score": 30,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 7,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "그타냥이",
+          "rank": 8,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "이순채",
+          "rank": 9,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "마시멜로 실험",
+          "rank": 10,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "개추",
+          "rank": 11,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "크리스 햄스워스",
+          "rank": 12,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 13,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "블랙보조",
+          "rank": 14,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 15,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "영남대",
+          "rank": 16,
+          "score": 9,
+          "sensitive": true
+        },
+        {
+          "keyword": "검사",
+          "rank": 17,
+          "score": 9,
+          "sensitive": true
+        },
+        {
+          "keyword": "G20",
+          "rank": 18,
+          "score": 7,
+          "sensitive": true
         }
       ]
     }
