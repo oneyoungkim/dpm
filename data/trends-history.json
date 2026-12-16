@@ -1,131 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-12T23:31:43.116Z",
-      "keywords": [
-        {
-          "keyword": "이재명",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "한준호",
-          "rank": 2,
-          "score": 69,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 3,
-          "score": 40,
-          "sensitive": true
-        },
-        {
-          "keyword": "국힘",
-          "rank": 4,
-          "score": 38,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 5,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "정부",
-          "rank": 6,
-          "score": 32,
-          "sensitive": true
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 7,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국인 요리사",
-          "rank": 8,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "버스",
-          "rank": 9,
-          "score": 24,
-          "sensitive": true
-        },
-        {
-          "keyword": "백종원",
-          "rank": 10,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "시국선언문",
-          "rank": 11,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 12,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "유게이",
-          "rank": 13,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "신창섭",
-          "rank": 14,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "쇼케",
-          "rank": 15,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "북한",
-          "rank": 16,
-          "score": 13,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 17,
-          "score": 13,
-          "sensitive": true
-        },
-        {
-          "keyword": "문재인",
-          "rank": 18,
-          "score": 12,
-          "sensitive": true
-        },
-        {
-          "keyword": "유시민",
-          "rank": 19,
-          "score": 12,
-          "sensitive": true
-        },
-        {
-          "keyword": "OAI",
-          "rank": 20,
-          "score": 8,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-13T01:31:53.372Z",
       "keywords": [
         {
@@ -7370,6 +7245,179 @@
           "keyword": "제미나이",
           "rank": 25,
           "score": 7,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-16T21:32:04.605Z",
+      "keywords": [
+        {
+          "keyword": "둠스데이",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 2,
+          "score": 99,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 3,
+          "score": 82,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 4,
+          "score": 80,
+          "sensitive": true
+        },
+        {
+          "keyword": "아시아나",
+          "rank": 5,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 6,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "김민석",
+          "rank": 7,
+          "score": 33,
+          "sensitive": true
+        },
+        {
+          "keyword": "이동형",
+          "rank": 8,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 9,
+          "score": 31,
+          "sensitive": true
+        },
+        {
+          "keyword": "국토부",
+          "rank": 10,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "뉴욕",
+          "rank": 11,
+          "score": 27,
+          "sensitive": true
+        },
+        {
+          "keyword": "모두의 ai",
+          "rank": 12,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "변호사",
+          "rank": 13,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "유비",
+          "rank": 14,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "이론",
+          "rank": 15,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "도로롱",
+          "rank": 16,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "지지율",
+          "rank": 17,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 18,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "G20",
+          "rank": 19,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "메카닉",
+          "rank": 20,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "애플",
+          "rank": 21,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 22,
+          "score": 10,
+          "sensitive": true
+        },
+        {
+          "keyword": "룬워드",
+          "rank": 23,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 24,
+          "score": 9,
+          "sensitive": true
+        },
+        {
+          "keyword": "수수",
+          "rank": 25,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 26,
+          "score": 8,
+          "sensitive": true
+        },
+        {
+          "keyword": "제미나이",
+          "rank": 27,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 28,
+          "score": 6,
           "sensitive": false
         }
       ]
