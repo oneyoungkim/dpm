@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:32:07.857Z",
+  "generatedAt": "2026-12-17T01:31:56.186Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,14 +19,14 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 0,
-      "ok": false
+      "posts": 63,
+      "ok": true
     },
     {
       "id": "bobaedream",
       "name": "보배드림",
       "url": "https://www.bobaedream.co.kr/list?code=best",
-      "posts": 58,
+      "posts": 60,
       "ok": true
     },
     {
@@ -47,24 +47,116 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 20,
+      "posts": 19,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "이재명",
+      "keyword": "국민의힘",
       "category": "시사",
       "score": 100,
-      "mentions": 14,
+      "mentions": 3,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
-      "delta": 3,
-      "streak": 7,
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        100
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 2,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 85,
+      "mentions": 3,
+      "sources": [
+        "clien",
+        "dogdrip"
+      ],
+      "delta": 0,
+      "streak": 10,
+      "spark": [
+        53,
+        0,
+        23,
+        56,
+        24,
+        66,
+        92,
+        100,
+        85,
+        82,
+        79,
+        85
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "AI로 만들어 본 타이베이 2박 3일 가족여행 일정 공유",
+          "url": "https://www.clien.net/service/board/park/19309650",
+          "source": "clien"
+        },
+        {
+          "title": "AI로 수학 풀다가 우주의 소스코드까지 온 근황.... “빛이 곧 시공간이다”",
+          "url": "https://www.dogdrip.net/739974203",
+          "source": "dogdrip"
+        },
+        {
+          "title": "참 모순적이라는 AI 담론",
+          "url": "https://www.dogdrip.net/740012558",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "keyword": "한동훈",
+      "category": "시사",
+      "score": 77,
+      "mentions": 5,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": 12,
+      "streak": 3,
+      "spark": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        10,
+        77
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 4,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 70,
+      "mentions": 6,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": -3,
+      "streak": 8,
       "spark": [
         21,
         30,
@@ -76,117 +168,25 @@
         10,
         39,
         80,
-        100
+        100,
+        70
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 2,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 79,
-      "mentions": 7,
-      "sources": [
-        "clien",
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 1,
-      "streak": 9,
-      "spark": [
-        72,
-        53,
-        0,
-        23,
-        56,
-        24,
-        66,
-        92,
-        100,
-        85,
-        82,
-        79
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "“변호사 3명 꺾고” AI로 소송 이겼다...대형 보험사 상대 1심 승소",
-          "url": "https://www.clien.net/service/board/park/19309566",
-          "source": "clien"
-        },
-        {
-          "title": "AI로 수학 풀다가 우주의 소스코드까지 온 근황.... “빛이 곧 시공간이다”",
-          "url": "https://www.dogdrip.net/739974203",
-          "source": "dogdrip"
-        },
-        {
-          "title": "??:한국 AI 3등이라면서 성능 처참하노ㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489861",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "둠스데이",
-      "category": "게임",
-      "score": 35,
-      "mentions": 4,
-      "sources": [
-        "dcinside",
-        "dogdrip",
-        "inven"
-      ],
-      "delta": -1,
-      "streak": 13,
-      "spark": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        66,
-        100,
-        100,
-        35
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "둠스데이에서 제일 쓸모없는 포스터.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489829",
-          "source": "dcinside"
-        },
-        {
-          "title": "둠스데이는 망할거 같았는게",
-          "url": "https://www.inven.co.kr/board/maple/5974/7549964",
-          "source": "inven"
-        },
-        {
-          "title": "둠스데이 약팔기 시작한 마블코리아 ㅋㅋㅋㅋㅋㅋ.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489887",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "keyword": "트럼프",
       "category": "시사",
-      "score": 28,
+      "score": 65,
       "mentions": 4,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
-      "delta": 5,
-      "streak": 3,
+      "delta": -1,
+      "streak": 4,
       "spark": [
-        88,
         17,
         0,
         13,
@@ -197,43 +197,206 @@
         0,
         23,
         31,
-        28
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 5,
-      "keyword": "오바마",
-      "category": "시사",
-      "score": 21,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        21
+        28,
+        65
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 6,
-      "keyword": "MCU",
+      "keyword": "둠스데이",
       "category": "연예",
-      "score": 21,
+      "score": 54,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "inven",
+        "ruliweb"
+      ],
+      "delta": 0,
+      "streak": 14,
+      "spark": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        66,
+        100,
+        100,
+        35,
+        54
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "둠스데이 약팔기 시작한 마블코리아 ㅋㅋㅋㅋㅋㅋ.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489887",
+          "source": "dcinside"
+        },
+        {
+          "title": "둠스데이는 망할거 같았는게",
+          "url": "https://www.inven.co.kr/board/maple/5974/7549964",
+          "source": "inven"
+        },
+        {
+          "title": "MCU) 스포) 둠스데이 액션신 디테일 개지린다 싶었던 부분",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77762562",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "현대차",
+      "category": "자동차",
+      "score": 45,
       "mentions": 2,
       "sources": [
-        "clien",
+        "bobaedream",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        45
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "'차값이 너무 비싸?'...현대차 결국 '중대 결단'",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77764888",
+          "source": "ruliweb"
+        },
+        {
+          "title": "현대차 직원의 걱정",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055850",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "LA 한인타운",
+      "category": "시사",
+      "score": 35,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
         "dogdrip"
       ],
-      "delta": 1,
+      "delta": 3,
+      "streak": 2,
+      "spark": [
+        12,
+        35
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 9,
+      "keyword": "유시민",
+      "category": "시사",
+      "score": 32,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 10,
+      "keyword": "대통령",
+      "category": "시사",
+      "score": 32,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        22,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 11,
+      "keyword": "메카닉",
+      "category": "게임",
+      "score": 28,
+      "mentions": 5,
+      "sources": [
+        "inven"
+      ],
+      "delta": 2,
       "streak": 6,
       "spark": [
-        46,
+        8,
+        8,
+        15,
+        14,
+        12,
+        28
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "수정2) KMS 1.2.422 메카닉 고간포 외형 변경",
+          "url": "https://www.inven.co.kr/board/maple/5974/7554702",
+          "source": "inven"
+        },
+        {
+          "title": "[1.2.422] 메카닉을 잘 아는",
+          "url": "https://www.inven.co.kr/board/maple/5974/7554710",
+          "source": "inven"
+        },
+        {
+          "title": "격하게 흔드는 메카닉.gif",
+          "url": "https://www.inven.co.kr/board/maple/5974/7551362",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "MCU",
+      "category": "연예",
+      "score": 28,
+      "mentions": 6,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": -2,
+      "streak": 7,
+      "spark": [
         53,
         51,
         0,
@@ -244,248 +407,166 @@
         23,
         69,
         33,
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[토마토] 영화 어벤져스 : 둠스데이 - 역대 MCU 영화 최저 로튼토마토 지수 기록",
-          "url": "https://www.clien.net/service/board/park/19309575",
-          "source": "clien"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 20,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -5,
-      "streak": 7,
-      "spark": [
-        14,
-        0,
-        0,
-        34,
-        0,
-        17,
-        25,
-        11,
-        44,
-        76,
-        99,
-        20
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 8,
-      "keyword": "도깨비",
-      "category": "연예",
-      "score": 20,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        29,
-        0,
         21,
-        0,
-        20
+        28
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "도깨비를 다시 시작할 모양입니다.",
-          "url": "https://www.clien.net/service/board/park/19309570",
-          "source": "clien"
+          "title": "MCU) 아이언맨 :: 시빌 워",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765566",
+          "source": "ruliweb"
         },
         {
-          "title": "도깨비 플레이 영상, 이거 생각났우...webp",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489865",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "정청래",
-      "category": "시사",
-      "score": 20,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": 13,
-      "streak": 4,
-      "spark": [
-        12,
-        33,
-        10,
-        20
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "방이동",
-      "category": "시사",
-      "score": 16,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        16
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "방이동 봉추찜닭.",
-          "url": "https://www.clien.net/service/board/park/19309588",
-          "source": "clien"
+          "title": "MCU)일단 어떻게든 확실하게 나와야 했던 영화",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765596",
+          "source": "ruliweb"
         },
         {
-          "title": "■선 넘지 말라고! 작심발언한 이동형",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055753",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "LA 한인타운",
-      "category": "시사",
-      "score": 12,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        12
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
-      "keyword": "메카닉",
-      "category": "게임",
-      "score": 12,
-      "mentions": 4,
-      "sources": [
-        "inven"
-      ],
-      "delta": 5,
-      "streak": 5,
-      "spark": [
-        8,
-        8,
-        15,
-        14,
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "격하게 흔드는 메카닉.gif",
-          "url": "https://www.inven.co.kr/board/maple/5974/7551362",
-          "source": "inven"
-        },
-        {
-          "title": "수정2) KMS 1.2.422 메카닉 고간포 외형 변경",
-          "url": "https://www.inven.co.kr/board/maple/5974/7554702",
-          "source": "inven"
+          "title": "[버라이어티] 어벤져스:둠스데이, MCU 영화 중 역대 최저 평점 기록",
+          "url": "https://bbs.ruliweb.com/best/board/300013/read/3838525",
+          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 13,
-      "keyword": "김민석",
-      "category": "시사",
-      "score": 11,
-      "mentions": 2,
+      "keyword": "실버팰리스",
+      "category": "게임",
+      "score": 26,
+      "mentions": 4,
       "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -6,
-      "streak": 5,
-      "spark": [
-        24,
-        0,
-        24,
-        18,
-        38,
-        33,
-        11
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 14,
-      "keyword": "아시아나항공",
-      "category": "기타",
-      "score": 11,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        59,
+        10,
         0,
-        11
+        0,
+        0,
+        17,
+        0,
+        10,
+        5,
+        0,
+        0,
+        0,
+        26
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "아시아나 항공 공식 홈페이지 근황...gif",
-          "url": "https://www.dogdrip.net/739997465",
-          "source": "dogdrip"
+          "title": "실버팰리스) 운영 하는 꼬라지보면 길게 못감",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765617",
+          "source": "ruliweb"
         },
         {
-          "title": "아시아나항공 D-1 \"공식\" 기내방송멘트 메뉴얼",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489783",
-          "source": "dcinside"
+          "title": "실버팰리스)일본인이 진단하는 장점과단점",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765482",
+          "source": "ruliweb"
+        },
+        {
+          "title": "실버팰리스)알프는 매우 똑똑합니다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77754583",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "버튜버",
+      "category": "연예",
+      "score": 24,
+      "mentions": 4,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        20,
+        11,
+        10,
+        10,
+        0,
+        0,
+        0,
+        24
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "버튜버) 빠루 화면전환 보고",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765518",
+          "source": "ruliweb"
+        },
+        {
+          "title": "버튜버) 서브컬처 지식으로 어설프게 수녀복을 입을경우",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765691",
+          "source": "ruliweb"
+        },
+        {
+          "title": "버튜버) 파루 이틀차에 6시간 채웠으니까",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765715",
+          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 15,
-      "keyword": "한동훈",
+      "keyword": "소전2",
+      "category": "게임",
+      "score": 22,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "소전2) 메이링 개쪼그만함;",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765499",
+          "source": "ruliweb"
+        },
+        {
+          "title": "소전2) 권력자들이 인간 쓰레기인 윌리엄을 포기 못하는 이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765519",
+          "source": "ruliweb"
+        },
+        {
+          "title": "소전2) 돌연히 지휘관의 머릿속에서 흘러넘치는",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765652",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "keyword": "국힘",
       "category": "시사",
-      "score": 10,
+      "score": 22,
       "mentions": 3,
       "sources": [
         "dcinside"
       ],
-      "delta": 11,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        14,
-        5,
+        33,
         0,
         0,
         0,
@@ -494,33 +575,34 @@
         0,
         0,
         0,
-        8,
-        10
+        0,
+        22
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 16,
+      "rank": 17,
       "keyword": "메이플스토리",
       "category": "게임",
-      "score": 9,
+      "score": 21,
       "mentions": 2,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
         9,
         0,
         0,
-        9
+        9,
+        21
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "ㅂㄱ)요즘 메이플 하면 다쓰는 ㄹㅇ 개쩌는거",
+          "title": "요즘 메이플 하면 다쓰는 ㄹㅇ 개쩌는거",
           "url": "https://www.inven.co.kr/board/maple/5974/7553967",
           "source": "inven"
         },
@@ -532,16 +614,106 @@
       ]
     },
     {
-      "rank": 17,
-      "keyword": "룬워드",
+      "rank": 18,
+      "keyword": "일본",
+      "category": "시사",
+      "score": 19,
+      "mentions": 4,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        3,
+        15,
+        6,
+        6,
+        0,
+        4,
+        0,
+        4,
+        0,
+        6,
+        0,
+        19
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "해외 여행자가 이 부분은 한국이 일본보다 나았다고 말하면 바로 소환되는 사람들",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765717",
+          "source": "ruliweb"
+        },
+        {
+          "title": "일본 4년제졸 청년 완전고용...클리앙 반응",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490020",
+          "source": "dcinside"
+        },
+        {
+          "title": "역사적으로 일본보다 한국이 강한 이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765679",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "keyword": "노무현",
+      "category": "시사",
+      "score": 17,
+      "mentions": 3,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        17
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 20,
+      "keyword": "KMS",
       "category": "게임",
-      "score": 7,
-      "mentions": 7,
+      "score": 16,
+      "mentions": 2,
       "sources": [
         "inven"
       ],
-      "delta": 4,
-      "streak": 8,
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "수정2) KMS 1.2.422 메카닉 고간포 외형 변경",
+          "url": "https://www.inven.co.kr/board/maple/5974/7554702",
+          "source": "inven"
+        },
+        {
+          "title": "KMS 1.2.422 본섭 변경사항 툴팁",
+          "url": "https://www.inven.co.kr/board/maple/5974/7554655",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "keyword": "룬워드",
+      "category": "게임",
+      "score": 16,
+      "mentions": 5,
+      "sources": [
+        "inven"
+      ],
+      "delta": -3,
+      "streak": 9,
       "spark": [
         11,
         9,
@@ -550,10 +722,16 @@
         5,
         10,
         10,
-        7
+        7,
+        16
       ],
       "sensitive": false,
       "samples": [
+        {
+          "title": "룬워드 아이템 제작 됩니다.",
+          "url": "https://www.inven.co.kr/board/diablo4/6025/270087",
+          "source": "inven"
+        },
         {
           "title": "룬워드 돌아오면 현재 세팅들 다 대격변이겠네요",
           "url": "https://www.inven.co.kr/board/diablo4/6025/270078",
@@ -563,67 +741,28 @@
           "title": "룬워드 추가했다길래 드랍률 어떤가 봤는데..",
           "url": "https://www.inven.co.kr/board/diablo4/6025/270091",
           "source": "inven"
-        },
-        {
-          "title": "시즌 16 깜짝 룬워드 편입의 추정 사유",
-          "url": "https://www.inven.co.kr/board/diablo4/6025/270093",
-          "source": "inven"
         }
       ]
     },
     {
-      "rank": 18,
-      "keyword": "제미나이",
-      "category": "테크",
-      "score": 7,
-      "mentions": 3,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": 5,
-      "streak": 3,
-      "spark": [
-        7,
-        7,
-        7
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "Gemini 티타늄 모델 공개",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489821",
-          "source": "dcinside"
-        },
-        {
-          "title": "제미나이) 이제, 컴퓨터 유즈 공짜",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489883",
-          "source": "dcinside"
-        },
-        {
-          "title": "제미나이 4 : \"빠르면 2035년 역노화 가능\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489967",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 19,
+      "rank": 22,
       "keyword": "수수",
       "category": "게임",
-      "score": 7,
+      "score": 15,
       "mentions": 5,
       "sources": [
         "inven"
       ],
-      "delta": 3,
-      "streak": 3,
+      "delta": -2,
+      "streak": 4,
       "spark": [
         5,
         5,
         0,
         8,
         9,
-        7
+        7,
+        15
       ],
       "sensitive": false,
       "samples": [
@@ -638,9 +777,153 @@
           "source": "inven"
         },
         {
-          "title": "수수 제작되면 부캐로 뭐 하면 좋아요?",
-          "url": "https://www.inven.co.kr/board/diablo4/6025/270108",
+          "title": "헐!! 수수 일시적으로 비활성화 되어서 착용 못한다고 나오네요",
+          "url": "https://www.inven.co.kr/board/diablo4/6025/270134",
           "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "keyword": "트릭컬",
+      "category": "게임",
+      "score": 12,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        12,
+        12,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "트릭컬) 리뉴아 안고 자면 기분 좋을 것 같다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77764729",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬) 잘 모르겠지만 아내인거 같음",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77765504",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "keyword": "제미나이",
+      "category": "테크",
+      "score": 12,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -5,
+      "streak": 4,
+      "spark": [
+        7,
+        7,
+        7,
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "제미나이) 이제, 컴퓨터 유즈 공짜",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489883",
+          "source": "dcinside"
+        },
+        {
+          "title": "제미나이 4 : \"빠르면 2035년 역노화 가능\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489967",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "keyword": "일본인",
+      "category": "게임",
+      "score": 12,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        12
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 26,
+      "keyword": "앤트로픽",
+      "category": "테크",
+      "score": 11,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        11
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "속보) 前 오픈AI / 앤트로픽 / 메타 직원 안전 폭로",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489987",
+          "source": "dcinside"
+        },
+        {
+          "title": "아스트라 익스플로잇 60→90% · 앤트로픽 R&D 위험등급 상향 · \"특이점은 여름에 시작\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489935",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "keyword": "메타",
+      "category": "테크",
+      "score": 11,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        11
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "속보) 前 오픈AI / 앤트로픽 / 메타 직원 안전 폭로",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489987",
+          "source": "dcinside"
+        },
+        {
+          "title": "메타 영상 2세대, 나오자마자 아레나 랭킹 1위",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489965",
+          "source": "dcinside"
         }
       ]
     }
