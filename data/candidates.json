@@ -1,45 +1,6 @@
 {
-  "generatedAt": "2026-12-15T15:10:41.492Z",
+  "generatedAt": "2026-12-17T01:39:58.341Z",
   "events": [
-    {
-      "id": "3a1a161b4bcb3c613d29",
-      "title": "The Outer Worlds 2’s first DLC arrives December 2",
-      "category": "게임",
-      "tags": [
-        "The Outer Worlds 2",
-        "Side Effects Guaranteed",
-        "DLC"
-      ],
-      "series": "The Outer Worlds 2",
-      "startsAt": "2026-12-02T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "release-window",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "PlayStation Blog",
-      "sourceUrl": "https://blog.playstation.com/2026/11/10/the-outer-worlds-2s-first-dlc-arrives-december-2/",
-      "reason": "The Outer Worlds 2의 첫 DLC Side Effects Guaranteed가 2026년 12월 2일에 도착한다고 안내했습니다."
-    },
-    {
-      "id": "466ad67af201a0670f10",
-      "title": "ONE SAMURAI 6 (야마하마)",
-      "category": "격투기",
-      "tags": [
-        "ONE Championship",
-        "MMA",
-        "킥복싱",
-        "무에타이"
-      ],
-      "series": "ONE SAMURAI 6",
-      "startsAt": "2026-12-02T21:30:00+09:00",
-      "timeTbd": false,
-      "eventMode": "scheduled",
-      "datePrecision": "time",
-      "confidence": "confirmed",
-      "source": "ONE Championship",
-      "sourceUrl": "https://www.onefc.com/events/one-samurai-6",
-      "reason": "주최사 ONE 공식 행사 페이지에 2026-12-02(수) 8:30AM UTC 및 ONE SAMURAI 6 개최가 명시됨."
-    },
     {
       "id": "c3ab91d804377d00ccd6",
       "title": "Football Manager and other hit franchises headline Apple Arcade’s holiday lineup",
@@ -367,6 +328,26 @@
       "reason": "Apple Newsroom은 Sneaky Sasquatch의 Apple Arcade 홀리데이 업데이트가 12월 15일 공개된다고 밝혔다."
     },
     {
+      "id": "583957296daef984f968",
+      "title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
+      "titleKo": "PBA Pro Bowling 2027 12월 17일 PS5 출시",
+      "category": "게임",
+      "tags": [
+        "PBA Pro Bowling 2027",
+        "PS5",
+        "볼링"
+      ],
+      "series": "PBA Pro Bowling",
+      "startsAt": "2026-12-17T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
+      "reason": "PBA Pro Bowling 2027이 12월 17일 PS5로 출시된다고 안내되어 있다."
+    },
+    {
       "id": "c6f47e7520af0c6a03b6",
       "title": "ONE Fight Night 50 (ONE: X)",
       "category": "격투기",
@@ -406,6 +387,46 @@
       "source": "PFL",
       "sourceUrl": "https://pflmma.com/news/history-on-the-line-in-lyon-as-taylor-lapilus-and-mitch-mckee-battle-for-inaugural-pfl-bantamweight-world-title",
       "reason": "공식 PFL 보도자료에서 2026년 12월 19일(현지 경기) PFL Lyon 메인이 개시되며(시간 미기재), 해당 날짜 기준으로 일정 카드 반영."
+    },
+    {
+      "id": "da68d9bf5c329f1c8a68",
+      "title": "PFL Lyon",
+      "titleKo": "PFL Lyon",
+      "category": "격투기",
+      "tags": [
+        "PFL",
+        "MMA",
+        "격투기"
+      ],
+      "series": "PFL",
+      "startsAt": "2026-12-19T23:00:00+09:00",
+      "timeTbd": false,
+      "eventMode": "scheduled",
+      "datePrecision": "time",
+      "confidence": "expected",
+      "source": "PFL",
+      "sourceUrl": "https://pflmma.com/?method=schedule",
+      "reason": "공식 스케줄 페이지에 Dec 19, 11:00am ET로 표기된 이벤트가 확인되며 KST 변환값으로 일정 표기."
+    },
+    {
+      "id": "de3710bc922cd7f0b173",
+      "title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
+      "titleKo": "Cast n Chill 12월 21일 PS5 출시",
+      "category": "게임",
+      "tags": [
+        "Cast n Chill",
+        "PS5",
+        "낚시"
+      ],
+      "series": "Cast n Chill",
+      "startsAt": "2026-12-21T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+      "reason": "Cast n Chill이 12월 21일 PS5에 출시된다고 명시되어 있다."
     },
     {
       "id": "ec15e8cbcf5fc02f3310",
@@ -563,6 +584,66 @@
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/11/12/vindictus-defying-fate-comes-to-ps5-next-year/",
       "reason": "Vindictus: Defying Fate가 내년에 PS5로 온다고 발표했다."
+    },
+    {
+      "id": "d1f9a56deb7802db2a94",
+      "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+      "titleKo": "CES 2027에서 삼성 새 키친 라인업 공개",
+      "category": "테크",
+      "tags": [
+        "CES 2027",
+        "전시",
+        "가전"
+      ],
+      "series": "CES 2027",
+      "startsAt": "2027-01-05T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Samsung Global Newsroom",
+      "sourceUrl": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+      "reason": "삼성은 CES 2027 전시공간에서 북미 시장용 새 키친 라인업을 공개한다고 밝혔다."
+    },
+    {
+      "id": "97d72e492c74f7359de6",
+      "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+      "titleKo": "CES 2027에서 삼성 새 키친 라인업 공개",
+      "category": "테크",
+      "tags": [
+        "CES 2027",
+        "전시",
+        "가전"
+      ],
+      "series": "CES 2027",
+      "startsAt": "2027-01-06T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Samsung Global Newsroom",
+      "sourceUrl": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+      "reason": "삼성은 CES 2027 기간 동안 전시공간에서 새 키친 라인업을 선보인다고 밝혔다."
+    },
+    {
+      "id": "9110faa3b21eb03c06d3",
+      "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+      "titleKo": "CES 2027에서 삼성 새 키친 라인업 공개",
+      "category": "테크",
+      "tags": [
+        "CES 2027",
+        "전시",
+        "가전"
+      ],
+      "series": "CES 2027",
+      "startsAt": "2027-01-07T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Samsung Global Newsroom",
+      "sourceUrl": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+      "reason": "삼성은 CES 2027 전시가 1월 7일까지 이어진다고 명시했다."
     },
     {
       "id": "18911932d4d1f6aac7fc",
@@ -859,6 +940,25 @@
       "reason": "ONE 공식 보도자료에서 ‘2027년 3월부터’ 카타르에서 ONE 이벤트를 개최한다고 명시했으나, 해당 페이지에 정확한 일자가 없어 ‘3월’ 수준으로는 확정 불가라서 날짜는 timeTbd 처리."
     },
     {
+      "id": "079501de0e48b649fafb",
+      "title": "Saturday Night’s Main Event",
+      "titleKo": "Saturday Night’s Main Event",
+      "category": "빅 스포츠",
+      "tags": [
+        "WWE",
+        "레슬링"
+      ],
+      "series": "WWE",
+      "startsAt": "2027-03-06T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "WWE",
+      "sourceUrl": "https://corporate.wwe.com/about/news/2026/12-15-2026-0",
+      "reason": "공식 WWE Corporate 공지에 2027년 3월 6일 개최가 명시되어 기간 조건에 해당(시간은 본문에서 확정 표기가 없어 Tbd 처리)."
+    },
+    {
       "id": "2153b6072c1b70aa5cd1",
       "title": "ONE Friday Fights 147 (3/20)",
       "category": "격투기",
@@ -995,6 +1095,45 @@
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/09/03/final-fantasy-vii-revelation-launches-on-ps5-april-8-2027/",
       "reason": "Final Fantasy VII Revelation이 2027년 4월 8일 PS5에 출시된다고 확정합니다."
+    },
+    {
+      "id": "15362942d3e5cb3cc735",
+      "title": "WrestleMania 43",
+      "titleKo": "WrestleMania 43",
+      "category": "빅 스포츠",
+      "tags": [
+        "WWE",
+        "레슬링"
+      ],
+      "series": "WWE WrestleMania",
+      "startsAt": "2027-04-10T05:00:00+09:00",
+      "timeTbd": false,
+      "eventMode": "scheduled",
+      "datePrecision": "time",
+      "confidence": "expected",
+      "source": "WWE",
+      "sourceUrl": "https://www.wwe.com/wrestlemania-43-april-10-11-riyadh-saudi-arabia",
+      "reason": "공식 WWE 페이지에 WrestleMania 43이 2027년 4월 10일(토) 시작 5pm ET로 명시되어 기간 조건에 해당."
+    },
+    {
+      "id": "cdccdb63366a52f92789",
+      "title": "Mega Man: Dual Override launches April 23 on PS5 &#038; PS4",
+      "titleKo": "Mega Man: Dual Override 4월 23일 PS5·PS4 출시",
+      "category": "게임",
+      "tags": [
+        "Mega Man: Dual Override",
+        "PS5",
+        "PS4"
+      ],
+      "series": "Mega Man",
+      "startsAt": "2027-04-23T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+      "reason": "Mega Man: Dual Override가 4월 23일 PS5와 PS4로 출시된다고 안내되어 있다."
     },
     {
       "id": "201314ed88ea8248562a",
