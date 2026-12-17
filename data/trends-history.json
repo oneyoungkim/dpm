@@ -1,143 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-13T19:31:42.707Z",
-      "keywords": [
-        {
-          "keyword": "이재명",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "구글",
-          "rank": 2,
-          "score": 96,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 3,
-          "score": 82,
-          "sensitive": true
-        },
-        {
-          "keyword": "부동산",
-          "rank": 4,
-          "score": 52,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 5,
-          "score": 51,
-          "sensitive": false
-        },
-        {
-          "keyword": "해외 원조",
-          "rank": 6,
-          "score": 51,
-          "sensitive": true
-        },
-        {
-          "keyword": "떠발이 시공",
-          "rank": 7,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 8,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "야겜",
-          "rank": 9,
-          "score": 36,
-          "sensitive": true
-        },
-        {
-          "keyword": "챗GPT",
-          "rank": 10,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 11,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "어셈블",
-          "rank": 12,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 13,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "유시민",
-          "rank": 14,
-          "score": 24,
-          "sensitive": true
-        },
-        {
-          "keyword": "메카닉",
-          "rank": 15,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "윤석열",
-          "rank": 16,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "페레이라",
-          "rank": 17,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "카이스트",
-          "rank": 18,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "명조",
-          "rank": 19,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "인스타",
-          "rank": 20,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "오픈AI",
-          "rank": 21,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "한동훈",
-          "rank": 22,
-          "score": 13,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-13T21:31:35.781Z",
       "keywords": [
         {
@@ -7286,6 +7149,191 @@
           "keyword": "이재명",
           "rank": 16,
           "score": 17,
+          "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-17T19:31:47.355Z",
+      "keywords": [
+        {
+          "keyword": "탄핵",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 2,
+          "score": 88,
+          "sensitive": true
+        },
+        {
+          "keyword": "고려대",
+          "rank": 3,
+          "score": 78,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 4,
+          "score": 74,
+          "sensitive": false
+        },
+        {
+          "keyword": "김어준",
+          "rank": 5,
+          "score": 62,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 6,
+          "score": 60,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 7,
+          "score": 49,
+          "sensitive": true
+        },
+        {
+          "keyword": "작가",
+          "rank": 8,
+          "score": 45,
+          "sensitive": true
+        },
+        {
+          "keyword": "상온초전도체",
+          "rank": 9,
+          "score": 45,
+          "sensitive": false
+        },
+        {
+          "keyword": "아시아나",
+          "rank": 10,
+          "score": 45,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 11,
+          "score": 45,
+          "sensitive": true
+        },
+        {
+          "keyword": "파친코 작가",
+          "rank": 12,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "흑인",
+          "rank": 13,
+          "score": 40,
+          "sensitive": true
+        },
+        {
+          "keyword": "짚불 삼겹살",
+          "rank": 14,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "김민석",
+          "rank": 15,
+          "score": 34,
+          "sensitive": true
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 16,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 17,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "부동산",
+          "rank": 18,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "횟집사장",
+          "rank": 19,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "세계사",
+          "rank": 20,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "멜주",
+          "rank": 21,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 22,
+          "score": 27,
+          "sensitive": true
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 23,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "KMS",
+          "rank": 24,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 25,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "스팀",
+          "rank": 26,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 27,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 28,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "한국어",
+          "rank": 29,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 30,
+          "score": 6,
           "sensitive": true
         }
       ]
