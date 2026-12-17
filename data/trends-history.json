@@ -1,197 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-13T15:25:40.125Z",
-      "keywords": [
-        {
-          "keyword": "맘다니",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 2,
-          "score": 67,
-          "sensitive": true
-        },
-        {
-          "keyword": "한준호",
-          "rank": 3,
-          "score": 65,
-          "sensitive": true
-        },
-        {
-          "keyword": "구글",
-          "rank": 4,
-          "score": 64,
-          "sensitive": false
-        },
-        {
-          "keyword": "윤석열",
-          "rank": 5,
-          "score": 52,
-          "sensitive": true
-        },
-        {
-          "keyword": "카페",
-          "rank": 6,
-          "score": 47,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 7,
-          "score": 43,
-          "sensitive": false
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 8,
-          "score": 42,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 9,
-          "score": 40,
-          "sensitive": true
-        },
-        {
-          "keyword": "올리브영",
-          "rank": 10,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "해외 원조",
-          "rank": 11,
-          "score": 34,
-          "sensitive": true
-        },
-        {
-          "keyword": "아스트라",
-          "rank": 12,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "챗GPT",
-          "rank": 13,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "어셈블",
-          "rank": 14,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "명조",
-          "rank": 15,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "대통령",
-          "rank": 16,
-          "score": 26,
-          "sensitive": true
-        },
-        {
-          "keyword": "죠죠",
-          "rank": 17,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "조희대",
-          "rank": 18,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "시국선언",
-          "rank": 19,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "유시민",
-          "rank": 20,
-          "score": 19,
-          "sensitive": true
-        },
-        {
-          "keyword": "스팀",
-          "rank": 21,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 22,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "메카닉",
-          "rank": 23,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본인",
-          "rank": 24,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 25,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 26,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "니케",
-          "rank": 27,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "대장장이",
-          "rank": 28,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 29,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "인스타",
-          "rank": 30,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "미국",
-          "rank": 31,
-          "score": 10,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-13T15:31:44.491Z",
       "keywords": [
         {
@@ -7460,6 +7269,149 @@
           "keyword": "일본",
           "rank": 15,
           "score": 6,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-17T13:31:56.602Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 2,
+          "score": 52,
+          "sensitive": false
+        },
+        {
+          "keyword": "아시아나",
+          "rank": 3,
+          "score": 45,
+          "sensitive": false
+        },
+        {
+          "keyword": "아파트",
+          "rank": 4,
+          "score": 39,
+          "sensitive": false
+        },
+        {
+          "keyword": "리센느",
+          "rank": 5,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "대한항공",
+          "rank": 6,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 7,
+          "score": 27,
+          "sensitive": true
+        },
+        {
+          "keyword": "작가",
+          "rank": 8,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "직원들",
+          "rank": 9,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "음주운전",
+          "rank": 10,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 11,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "마블",
+          "rank": 12,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "실버팰리스",
+          "rank": 13,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 14,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "멜주",
+          "rank": 15,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 16,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "메카닉",
+          "rank": 17,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "블랙보조",
+          "rank": 18,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 19,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "소전2",
+          "rank": 20,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 21,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "KMS",
+          "rank": 22,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 23,
+          "score": 9,
           "sensitive": false
         }
       ]
