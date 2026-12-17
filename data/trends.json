@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:31:56.602Z",
+  "generatedAt": "2026-12-17T15:32:18.516Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,8 +19,8 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 63,
-      "ok": true
+      "posts": 0,
+      "ok": false
     },
     {
       "id": "bobaedream",
@@ -47,72 +47,24 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 22,
+      "posts": 20,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 100,
-      "mentions": 7,
-      "sources": [
-        "bobaedream",
-        "dcinside",
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": 1,
-      "streak": 16,
-      "spark": [
-        92,
-        100,
-        85,
-        82,
-        79,
-        85,
-        100,
-        59,
-        55,
-        17,
-        59,
-        100
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "인류를 지배하려는 AI",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055980",
-          "source": "bobaedream"
-        },
-        {
-          "title": "현재 속 터지는 Ai 근황",
-          "url": "https://www.dogdrip.net/740090437",
-          "source": "dogdrip"
-        },
-        {
-          "title": "AI의 컨텐츠 제작 옹호하기.gif",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490172",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "keyword": "둠스데이",
       "category": "연예",
-      "score": 52,
+      "score": 100,
       "mentions": 6,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": -1,
-      "streak": 20,
+      "delta": 1,
+      "streak": 21,
       "spark": [
-        100,
         66,
         100,
         100,
@@ -123,44 +75,187 @@
         100,
         100,
         100,
-        52
+        52,
+        100
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "[속보] 둠스데이 반응에 마블 케빈 파이기 긴급 회의 돌입",
-          "url": "https://www.dogdrip.net/740081577",
+          "title": "둠스데이 진짜 솔직한 감상.jpg",
+          "url": "https://www.dogdrip.net/740099518",
           "source": "dogdrip"
         },
         {
-          "title": "훌쩍훌쩍 결국 끝까지 가버린 둠스데이",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490197",
+          "title": "둠스데이 ㅈㄴ 의외였던 점",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490318",
           "source": "dcinside"
         },
         {
-          "title": "둠스데이 진짜 솔직한 감상.jpg",
-          "url": "https://www.dogdrip.net/740099518",
+          "title": "[속보] 둠스데이 반응에 마블 케빈 파이기 긴급 회의 돌입",
+          "url": "https://www.dogdrip.net/740081577",
           "source": "dogdrip"
         }
       ]
     },
     {
-      "rank": 3,
-      "keyword": "아시아나",
-      "category": "자동차",
-      "score": 45,
-      "mentions": 3,
+      "rank": 2,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 72,
+      "mentions": 4,
       "sources": [
         "bobaedream",
+        "dogdrip"
+      ],
+      "delta": -1,
+      "streak": 17,
+      "spark": [
+        100,
+        85,
+        82,
+        79,
+        85,
+        100,
+        59,
+        55,
+        17,
+        59,
+        100,
+        72
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "드디어 법조계가 무너진다 ai",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056044",
+          "source": "bobaedream"
+        },
+        {
+          "title": "현재 속 터지는 Ai 근황",
+          "url": "https://www.dogdrip.net/740090437",
+          "source": "dogdrip"
+        },
+        {
+          "title": "인류를 지배하려는 AI",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055980",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "keyword": "천룡인",
+      "category": "기타",
+      "score": 65,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        24,
+        0,
+        0,
+        0,
+        65
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "강남 '천룡인' 아파트로 직접 배달해본 기자.jpg",
+          "url": "https://www.dogdrip.net/740086399",
+          "source": "dogdrip"
+        },
+        {
+          "title": "강남 ‘천룡인’ 아파트에 직접 배달해 본 기자",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1055958",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "keyword": "트럼프",
+      "category": "시사",
+      "score": 64,
+      "mentions": 2,
+      "sources": [
         "clien",
         "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
+        23,
+        31,
+        28,
+        65,
+        24,
+        0,
+        16,
         14,
+        30,
+        0,
+        64
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 5,
+      "keyword": "대한항공",
+      "category": "시사",
+      "score": 57,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": 2,
+      "streak": 2,
+      "spark": [
+        40,
+        84,
+        50,
         0,
         0,
+        28,
+        57
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라...찐댄인 척 역겹다\" 조롱.news",
+          "url": "https://www.dogdrip.net/740085970",
+          "source": "dogdrip"
+        },
+        {
+          "title": "대한항공 직원들 선 넘은 조롱 난무",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056005",
+          "source": "bobaedream"
+        },
+        {
+          "title": "꼴값 떠는 대한항공 직원들",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056045",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "keyword": "아시아나",
+      "category": "자동차",
+      "score": 43,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": -2,
+      "streak": 2,
+      "spark": [
         35,
         0,
         0,
@@ -169,405 +264,67 @@
         0,
         0,
         0,
-        45
+        45,
+        43
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "아시아나 사진 챌린지.jpg",
-          "url": "https://www.clien.net/service/board/park/19310049",
-          "source": "clien"
+          "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라...찐댄인 척 역겹다\" 조롱.news",
+          "url": "https://www.dogdrip.net/740085970",
+          "source": "dogdrip"
         },
         {
           "title": "Good bye 아시아나. 그동안 고마웠다.",
           "url": "https://www.bobaedream.co.kr/view?code=best&No=1056026",
-          "source": "bobaedream"
-        },
-        {
-          "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라...찐댄인 척 역겹다\" 조롱.news",
-          "url": "https://www.dogdrip.net/740085970",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "keyword": "아파트",
-      "category": "돈",
-      "score": 39,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dogdrip"
-      ],
-      "delta": -1,
-      "streak": 3,
-      "spark": [
-        21,
-        37,
-        39
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "아파트가 아니고 에피트?",
-          "url": "https://www.clien.net/service/board/park/19310019",
-          "source": "clien"
-        },
-        {
-          "title": "강남 '천룡인' 아파트로 직접 배달해본 기자.jpg",
-          "url": "https://www.dogdrip.net/740086399",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "리센느",
-      "category": "테크",
-      "score": 35,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        35
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[박제] 리센느 - omdoctor",
-          "url": "https://www.clien.net/service/board/park/19310020",
-          "source": "clien"
-        },
-        {
-          "title": "리센느가 뮤즈라는 신규 런칭 향수를 araboja.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490201",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "대한항공",
-      "category": "자동차",
-      "score": 28,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        40,
-        84,
-        50,
-        0,
-        0,
-        28
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "대한항공 직원들 선 넘은 조롱 난무",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056005",
-          "source": "bobaedream"
-        },
-        {
-          "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라...찐댄인 척 역겹다\" 조롱.news",
-          "url": "https://www.dogdrip.net/740085970",
-          "source": "dogdrip"
-        },
-        {
-          "title": "꼴값 떠는 대한항공 직원들",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056045",
           "source": "bobaedream"
         }
       ]
     },
     {
       "rank": 7,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 27,
+      "keyword": "무안",
+      "category": "기타",
+      "score": 28,
       "mentions": 2,
       "sources": [
-        "clien"
+        "dcinside",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        40,
-        10,
-        39,
-        80,
-        100,
-        70,
-        38,
-        29,
-        28,
-        23,
-        0,
-        27
+        28
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "무안 원조 짚불 삼겹살 구이집.jpg",
+          "url": "https://www.dogdrip.net/740154067",
+          "source": "dogdrip"
+        },
+        {
+          "title": "무안 원조 짚불 삼겹살 구이집.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490391",
+          "source": "dcinside"
+        }
+      ]
     },
     {
       "rank": 8,
-      "keyword": "작가",
-      "category": "연예",
-      "score": 27,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        11,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        27
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "파친코 작가 인터뷰 보니까 이건 더 골때리는데 ㅋㅋㅋㅋㅋㅋ",
-          "url": "https://www.dogdrip.net/740131451",
-          "source": "dogdrip"
-        },
-        {
-          "title": "위암 걸린 작가를 정색하게 만든 댓글",
-          "url": "https://www.dogdrip.net/740098610",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "직원들",
-      "category": "자동차",
-      "score": 26,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        26
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "대한항공 직원들 선 넘은 조롱 난무",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056005",
-          "source": "bobaedream"
-        },
-        {
-          "title": "앤트로픽 직원) 직원들이 게을러지고 있다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490157",
-          "source": "dcinside"
-        },
-        {
-          "title": "꼴값 떠는 대한항공 직원들",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056045",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "keyword": "음주운전",
-      "category": "연예",
-      "score": 25,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        25
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 11,
-      "keyword": "GTA6",
-      "category": "게임",
-      "score": 19,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        13,
-        0,
-        11,
-        0,
-        0,
-        19
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이게 개쳐망한 GTA6 근황이우",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490290",
-          "source": "dcinside"
-        },
-        {
-          "title": "GTA 6 깔끔하게 보석상 터는 방법",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77743237",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "keyword": "마블",
-      "category": "연예",
-      "score": 18,
-      "mentions": 2,
-      "sources": [
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        18,
-        0,
-        0,
-        9,
-        0,
-        18
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[속보] 둠스데이 반응에 마블 케빈 파이기 긴급 회의 돌입",
-          "url": "https://www.dogdrip.net/740081577",
-          "source": "dogdrip"
-        },
-        {
-          "title": "모두가 공감하는 마블 히어로 영화의 현 상황",
-          "url": "https://www.dogdrip.net/740087171",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "keyword": "실버팰리스",
-      "category": "게임",
-      "score": 17,
-      "mentions": 5,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        10,
-        5,
-        0,
-        0,
-        0,
-        26,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "실버팰리스)다시 보는 신작게임 평가시 필요한 공지",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77773064",
-          "source": "ruliweb"
-        },
-        {
-          "title": "실버팰리스) 지금 이 상황 익숙한데...?",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77743280",
-          "source": "ruliweb"
-        },
-        {
-          "title": "실버팰리스) 그라티아 팬아트 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77743364",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "keyword": "미국",
-      "category": "시사",
-      "score": 17,
-      "mentions": 3,
-      "sources": [
-        "clien",
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        17
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "연봉 8천만 원인데 혈장을 399번 팔았다.미국.일상",
-          "url": "https://www.clien.net/service/board/park/19310029",
-          "source": "clien"
-        },
-        {
-          "title": "풍요로운 국가 미국.webp",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77743435",
-          "source": "ruliweb"
-        },
-        {
-          "title": "미국 핵전력이 30분만에 박살났던 사례",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490292",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 15,
       "keyword": "멜주",
       "category": "게임",
-      "score": 14,
+      "score": 28,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": -9,
-      "streak": 2,
+      "delta": 6,
+      "streak": 3,
       "spark": [
         17,
-        14
+        14,
+        28
       ],
       "sensitive": false,
       "samples": [
@@ -589,101 +346,17 @@
       ]
     },
     {
-      "rank": 16,
-      "keyword": "MCU",
-      "category": "연예",
-      "score": 14,
-      "mentions": 3,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        28,
-        23,
-        69,
-        33,
-        21,
-        28,
-        22,
-        14,
-        0,
-        11,
-        0,
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "MCU) 진짜 개싫음 (스포)",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77772714",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU) 시크릿 워즈에서 다시 보게될거 같은 장면",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77773156",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "keyword": "메카닉",
-      "category": "게임",
-      "score": 14,
-      "mentions": 3,
-      "sources": [
-        "inven"
-      ],
-      "delta": -10,
-      "streak": 2,
-      "spark": [
-        8,
-        8,
-        15,
-        14,
-        12,
-        28,
-        17,
-        17,
-        15,
-        0,
-        15,
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "수정2) KMS 1.2.422 메카닉 고간포 외형 변경",
-          "url": "https://www.inven.co.kr/board/maple/5974/7554702",
-          "source": "inven"
-        },
-        {
-          "title": "[1.2.422] 메카닉을 잘 아는",
-          "url": "https://www.inven.co.kr/board/maple/5974/7554710",
-          "source": "inven"
-        },
-        {
-          "title": "메카닉 송하나 짤이 뭔지 궁금해서 몇 분 찾아봤는데",
-          "url": "https://www.inven.co.kr/board/maple/5974/7553074",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 18,
+      "rank": 9,
       "keyword": "블랙보조",
       "category": "게임",
-      "score": 13,
+      "score": 26,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 8,
+      "streak": 2,
       "spark": [
-        9,
         8,
         14,
         0,
@@ -694,7 +367,8 @@
         10,
         8,
         0,
-        13
+        13,
+        26
       ],
       "sensitive": false,
       "samples": [
@@ -716,16 +390,16 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 10,
       "keyword": "메이플스토리",
       "category": "게임",
-      "score": 13,
+      "score": 24,
       "mentions": 2,
       "sources": [
         "inven"
       ],
-      "delta": -11,
-      "streak": 8,
+      "delta": 8,
+      "streak": 9,
       "spark": [
         9,
         0,
@@ -737,7 +411,8 @@
         12,
         7,
         14,
-        13
+        13,
+        24
       ],
       "sensitive": false,
       "samples": [
@@ -747,101 +422,51 @@
           "source": "inven"
         },
         {
-          "title": "[체크리스트] 겨울방학 맞이 메이플 숙제 관리 사이트 소개 + 싸이버거 이벤트",
+          "title": "[체크리스트] 겨울방학 맞이 메이플 숙제 관리 사이트 소개 + 싸이버거 이벤트[마감]",
           "url": "https://www.inven.co.kr/board/maple/5974/7555306",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 20,
-      "keyword": "소전2",
+      "rank": 11,
+      "keyword": "챌섭",
       "category": "게임",
-      "score": 13,
-      "mentions": 5,
+      "score": 23,
+      "mentions": 3,
       "sources": [
-        "ruliweb"
+        "inven"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        22,
-        12,
-        0,
-        10,
-        0,
-        0,
-        13
+        23
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "소전2) 점점 지휘관 상시 숭배단계에 들어간 후속작 인물",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77772261",
-          "source": "ruliweb"
+          "title": "목금 휴가내고 챌섭 달릴랬는데",
+          "url": "https://www.inven.co.kr/board/maple/5974/7554511",
+          "source": "inven"
         },
         {
-          "title": "소전2)3주년 기념 우중PD 인터뷰 2부(스압)",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77773229",
-          "source": "ruliweb"
-        },
-        {
-          "title": "소전2) 위풍당당 아스테리아",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77743438",
-          "source": "ruliweb"
+          "title": "ㅇㅂ) 방송인 최초 챌섭 261렙",
+          "url": "https://www.inven.co.kr/board/maple/5974/7558790",
+          "source": "inven"
         }
       ]
     },
     {
-      "rank": 21,
-      "keyword": "일본",
-      "category": "시사",
-      "score": 12,
-      "mentions": 3,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": -10,
-      "streak": 3,
-      "spark": [
-        4,
-        0,
-        6,
-        0,
-        19,
-        0,
-        0,
-        0,
-        5,
-        6,
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "마운자로 사러 일본왔습니다",
-          "url": "https://www.clien.net/service/board/park/19310038",
-          "source": "clien"
-        },
-        {
-          "title": "한국은 없는 일본 라인에만 있는 기능.....gif",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490264",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 22,
+      "rank": 12,
       "keyword": "KMS",
       "category": "게임",
-      "score": 11,
+      "score": 22,
       "mentions": 2,
       "sources": [
         "inven"
       ],
-      "delta": -12,
-      "streak": 3,
+      "delta": 9,
+      "streak": 4,
       "spark": [
         16,
         0,
@@ -849,7 +474,8 @@
         0,
         7,
         12,
-        11
+        11,
+        22
       ],
       "sensitive": false,
       "samples": [
@@ -866,37 +492,36 @@
       ]
     },
     {
-      "rank": 23,
-      "keyword": "중국",
+      "rank": 13,
+      "keyword": "일본",
       "category": "시사",
-      "score": 9,
+      "score": 8,
       "mentions": 2,
       "sources": [
-        "dcinside",
-        "dogdrip"
+        "dcinside"
       ],
-      "delta": -9,
+      "delta": 7,
       "streak": 4,
       "spark": [
-        18,
-        5,
-        13,
-        9,
-        0,
-        0,
-        0,
-        0,
-        3,
         4,
-        9,
-        9
+        0,
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        5,
+        6,
+        12,
+        8
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "인터넷에서 중국 드라마 본다는 한국인들의 정체",
-          "url": "https://www.dogdrip.net/740128887",
-          "source": "dogdrip"
+          "title": "한국은 없는 일본 라인에만 있는 기능.....gif",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490264",
+          "source": "dcinside"
         }
       ]
     }
