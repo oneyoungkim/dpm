@@ -1,119 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-14T11:31:44.709Z",
-      "keywords": [
-        {
-          "keyword": "AI",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 2,
-          "score": 73,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 3,
-          "score": 69,
-          "sensitive": true
-        },
-        {
-          "keyword": "이순채",
-          "rank": 4,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "김어준",
-          "rank": 5,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "백종원",
-          "rank": 6,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 7,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "전공의",
-          "rank": 8,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 9,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "쿠팡",
-          "rank": 10,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 11,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "전역",
-          "rank": 12,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "아스트라",
-          "rank": 13,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "공무원",
-          "rank": 14,
-          "score": 11,
-          "sensitive": true
-        },
-        {
-          "keyword": "죠죠",
-          "rank": 15,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "국민연금",
-          "rank": 16,
-          "score": 8,
-          "sensitive": true
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 17,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "북한",
-          "rank": 18,
-          "score": 3,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-14T13:32:11.926Z",
       "keywords": [
         {
@@ -7364,6 +7251,155 @@
           "keyword": "이재명",
           "rank": 28,
           "score": 7,
+          "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-18T09:32:00.103Z",
+      "keywords": [
+        {
+          "keyword": "고려대",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 2,
+          "score": 74,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 3,
+          "score": 64,
+          "sensitive": false
+        },
+        {
+          "keyword": "국힘",
+          "rank": 4,
+          "score": 56,
+          "sensitive": true
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 5,
+          "score": 53,
+          "sensitive": true
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 6,
+          "score": 52,
+          "sensitive": false
+        },
+        {
+          "keyword": "파친코",
+          "rank": 7,
+          "score": 50,
+          "sensitive": false
+        },
+        {
+          "keyword": "서울대학교",
+          "rank": 8,
+          "score": 48,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 9,
+          "score": 46,
+          "sensitive": false
+        },
+        {
+          "keyword": "우크라이나",
+          "rank": 10,
+          "score": 44,
+          "sensitive": true
+        },
+        {
+          "keyword": "스페인",
+          "rank": 11,
+          "score": 43,
+          "sensitive": false
+        },
+        {
+          "keyword": "문어",
+          "rank": 12,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 13,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "실버팰리스",
+          "rank": 14,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "림버스",
+          "rank": 15,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "판사",
+          "rank": 16,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "자석펫",
+          "rank": 17,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 18,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 19,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "싼타페",
+          "rank": 20,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 21,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "원신",
+          "rank": 22,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "다이아",
+          "rank": 23,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "서울",
+          "rank": 24,
+          "score": 12,
           "sensitive": true
         }
       ]
