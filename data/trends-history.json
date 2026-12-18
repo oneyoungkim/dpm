@@ -1,113 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-14T13:32:11.926Z",
-      "keywords": [
-        {
-          "keyword": "이재명",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "이순채",
-          "rank": 2,
-          "score": 94,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 3,
-          "score": 53,
-          "sensitive": true
-        },
-        {
-          "keyword": "김어준",
-          "rank": 4,
-          "score": 49,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 5,
-          "score": 43,
-          "sensitive": false
-        },
-        {
-          "keyword": "백종원",
-          "rank": 6,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "부동산",
-          "rank": 7,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 8,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "스키장",
-          "rank": 9,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "유담",
-          "rank": 10,
-          "score": 19,
-          "sensitive": true
-        },
-        {
-          "keyword": "하정우",
-          "rank": 11,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "어셈블",
-          "rank": 12,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "힐데",
-          "rank": 13,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "테섭",
-          "rank": 14,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "국민연금",
-          "rank": 15,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 16,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 17,
-          "score": 4,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-14T15:32:01.949Z",
       "keywords": [
         {
@@ -7401,6 +7294,137 @@
           "rank": 24,
           "score": 12,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-18T11:32:01.536Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 2,
+          "score": 99,
+          "sensitive": false
+        },
+        {
+          "keyword": "고려대",
+          "rank": 3,
+          "score": 93,
+          "sensitive": false
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 4,
+          "score": 80,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 5,
+          "score": 38,
+          "sensitive": true
+        },
+        {
+          "keyword": "아기 예방접종",
+          "rank": 6,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 7,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "케이크",
+          "rank": 8,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 9,
+          "score": 31,
+          "sensitive": true
+        },
+        {
+          "keyword": "아스트라",
+          "rank": 10,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "SNS",
+          "rank": 11,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 12,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 13,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 14,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 15,
+          "score": 19,
+          "sensitive": true
+        },
+        {
+          "keyword": "실버팰리스",
+          "rank": 16,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 17,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "중국",
+          "rank": 18,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "자석펫",
+          "rank": 19,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "던파",
+          "rank": 20,
+          "score": 16,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본인",
+          "rank": 21,
+          "score": 13,
+          "sensitive": false
         }
       ]
     }
