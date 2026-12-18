@@ -1,155 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-14T15:32:01.949Z",
-      "keywords": [
-        {
-          "keyword": "이순채",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 95,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 3,
-          "score": 65,
-          "sensitive": true
-        },
-        {
-          "keyword": "한준호",
-          "rank": 4,
-          "score": 49,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 5,
-          "score": 45,
-          "sensitive": true
-        },
-        {
-          "keyword": "쿠팡",
-          "rank": 6,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "대통령",
-          "rank": 7,
-          "score": 33,
-          "sensitive": true
-        },
-        {
-          "keyword": "유담",
-          "rank": 8,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 9,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "극우",
-          "rank": 10,
-          "score": 27,
-          "sensitive": true
-        },
-        {
-          "keyword": "김어준",
-          "rank": 11,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 12,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "아스트라",
-          "rank": 13,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "하정우",
-          "rank": 14,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "실버팰리스",
-          "rank": 15,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "어셈블스킬",
-          "rank": 16,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "백종원",
-          "rank": 17,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "메카닉",
-          "rank": 18,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "원신",
-          "rank": 19,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "조국",
-          "rank": 20,
-          "score": 15,
-          "sensitive": true
-        },
-        {
-          "keyword": "힐데",
-          "rank": 21,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 22,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "딥시크",
-          "rank": 23,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 24,
-          "score": 11,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-14T17:31:57.966Z",
       "keywords": [
         {
@@ -7425,6 +7276,149 @@
           "rank": 21,
           "score": 13,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-18T13:32:11.089Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 2,
+          "score": 72,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 3,
+          "score": 69,
+          "sensitive": true
+        },
+        {
+          "keyword": "고대생",
+          "rank": 4,
+          "score": 60,
+          "sensitive": true
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 5,
+          "score": 53,
+          "sensitive": false
+        },
+        {
+          "keyword": "고려대",
+          "rank": 6,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "서울대",
+          "rank": 7,
+          "score": 31,
+          "sensitive": true
+        },
+        {
+          "keyword": "국회",
+          "rank": 8,
+          "score": 31,
+          "sensitive": true
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 9,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 10,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "던파",
+          "rank": 11,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "자영업자",
+          "rank": 12,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "베트남",
+          "rank": 13,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "어벤져스",
+          "rank": 14,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 15,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "블리치",
+          "rank": 16,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "자석펫",
+          "rank": 17,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "버튜버",
+          "rank": 18,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "파루",
+          "rank": 19,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 20,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "리그오브레전드",
+          "rank": 21,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 22,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 23,
+          "score": 5,
+          "sensitive": true
         }
       ]
     }
