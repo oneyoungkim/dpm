@@ -1,66 +1,6 @@
 {
-  "generatedAt": "2026-12-17T01:39:58.341Z",
+  "generatedAt": "2026-12-18T00:02:28.728Z",
   "events": [
-    {
-      "id": "c3ab91d804377d00ccd6",
-      "title": "Football Manager and other hit franchises headline Apple Arcade’s holiday lineup",
-      "titleKo": "Apple 아케이드 겨울 라인업 공개",
-      "category": "게임",
-      "tags": [
-        "Apple Arcade",
-        "Football Manager 27 Touch",
-        "신작"
-      ],
-      "series": "Apple Arcade",
-      "startsAt": "2026-12-03T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "scheduled",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "Apple Newsroom",
-      "sourceUrl": "https://www.apple.com/newsroom/2026/11/football-manager-and-other-hit-franchises-headline-apple-arcades-holiday-lineup/",
-      "reason": "Apple Arcade의 겨울 라인업 신작이 12월 3일 추가된다고 밝혔다."
-    },
-    {
-      "id": "e47ce5068027445e95e6",
-      "title": "Sea of Remnants: Set Sail for the Dawnbreaker Closed Beta on XBOX Series X",
-      "category": "게임",
-      "tags": [
-        "Sea of Remnants",
-        "Dawnbreaker",
-        "Closed Beta",
-        "XBOX Series X",
-        "XBOX Insiders"
-      ],
-      "series": "Sea of Remnants",
-      "startsAt": "2026-12-03T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "release-window",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/11/23/sea-of-remnants-set-sail-for-the-dawnbreaker-closed-beta-on-xbox-series-x/",
-      "reason": "XBOX Series X에서 Dawnbreaker 클로즈드 베타가 12월 3일부터 시작된다고 안내합니다."
-    },
-    {
-      "id": "e2eb7c64e3a072e8c494",
-      "title": "Suit up as Astro Bot in Rayman Legends Retold",
-      "category": "게임",
-      "tags": [
-        "Rayman Legends Retold",
-        "Astro Bot costume",
-        "PS5"
-      ],
-      "series": "Rayman Legends Retold",
-      "startsAt": "2026-12-03T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "release-window",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "PlayStation Blog",
-      "sourceUrl": "https://blog.playstation.com/2026/10/28/suit-up-as-astro-bot-in-rayman-legends-retold/",
-      "reason": "문서에서 Rayman Legends Retold가 12월 3일에 출시된다고 명시되어 있습니다."
-    },
     {
       "id": "6677599810623b440b98",
       "title": "ONE Friday Fights 181",
@@ -348,6 +288,25 @@
       "reason": "PBA Pro Bowling 2027이 12월 17일 PS5로 출시된다고 안내되어 있다."
     },
     {
+      "id": "4f63b6a78997ec8bf1bd",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "titleKo": "MLS Cup 2026 애플TV 생중계",
+      "category": "빅 스포츠",
+      "tags": [
+        "Apple TV",
+        "MLS Cup"
+      ],
+      "series": "MLS Cup",
+      "startsAt": "2026-12-18T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "live-trigger",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Apple Newsroom",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "reason": "원문에서 12월 18일 MLS Cup 결승을 Apple TV로 생중계한다고 명시했다."
+    },
+    {
       "id": "c6f47e7520af0c6a03b6",
       "title": "ONE Fight Night 50 (ONE: X)",
       "category": "격투기",
@@ -409,24 +368,23 @@
       "reason": "공식 스케줄 페이지에 Dec 19, 11:00am ET로 표기된 이벤트가 확인되며 KST 변환값으로 일정 표기."
     },
     {
-      "id": "de3710bc922cd7f0b173",
+      "id": "1f4ea1affb79e2fcb20f",
       "title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
       "titleKo": "Cast n Chill 12월 21일 PS5 출시",
       "category": "게임",
       "tags": [
         "Cast n Chill",
-        "PS5",
-        "낚시"
+        "PS5"
       ],
       "series": "Cast n Chill",
-      "startsAt": "2026-12-21T12:00:00+09:00",
+      "startsAt": "2026-12-21T00:00:00+09:00",
       "timeTbd": true,
       "eventMode": "release-window",
       "datePrecision": "date",
-      "confidence": "expected",
+      "confidence": "confirmed",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
-      "reason": "Cast n Chill이 12월 21일 PS5에 출시된다고 명시되어 있다."
+      "reason": "공식 블로그에서 Cast n Chill이 12월 21일 PS5로 출시된다고 밝혔다."
     },
     {
       "id": "ec15e8cbcf5fc02f3310",
@@ -1116,24 +1074,24 @@
       "reason": "공식 WWE 페이지에 WrestleMania 43이 2027년 4월 10일(토) 시작 5pm ET로 명시되어 기간 조건에 해당."
     },
     {
-      "id": "cdccdb63366a52f92789",
+      "id": "ecb706f67584ff382d7d",
       "title": "Mega Man: Dual Override launches April 23 on PS5 &#038; PS4",
-      "titleKo": "Mega Man: Dual Override 4월 23일 PS5·PS4 출시",
+      "titleKo": "Mega Man: Dual Override 4월 23일 PS5/PS4 출시",
       "category": "게임",
       "tags": [
         "Mega Man: Dual Override",
         "PS5",
         "PS4"
       ],
-      "series": "Mega Man",
+      "series": "Mega Man: Dual Override",
       "startsAt": "2027-04-23T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "release-window",
       "datePrecision": "date",
-      "confidence": "expected",
+      "confidence": "confirmed",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-      "reason": "Mega Man: Dual Override가 4월 23일 PS5와 PS4로 출시된다고 안내되어 있다."
+      "reason": "공식 블로그에서 Mega Man: Dual Override의 4월 23일 PS5 및 PS4 출시를 공지했다."
     },
     {
       "id": "201314ed88ea8248562a",
