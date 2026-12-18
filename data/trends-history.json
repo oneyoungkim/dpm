@@ -1,137 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-15T01:31:47.396Z",
-      "keywords": [
-        {
-          "keyword": "AI",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 2,
-          "score": 44,
-          "sensitive": true
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 3,
-          "score": 40,
-          "sensitive": true
-        },
-        {
-          "keyword": "실버팰리스",
-          "rank": 4,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "김어준",
-          "rank": 5,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주주의",
-          "rank": 6,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "크린토피아",
-          "rank": 7,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "아파트",
-          "rank": 8,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "토스트",
-          "rank": 9,
-          "score": 15,
-          "sensitive": true
-        },
-        {
-          "keyword": "청담동",
-          "rank": 10,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "세입자",
-          "rank": 11,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "지능",
-          "rank": 12,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "국정원",
-          "rank": 13,
-          "score": 13,
-          "sensitive": true
-        },
-        {
-          "keyword": "지지율",
-          "rank": 14,
-          "score": 12,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 15,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 16,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 17,
-          "score": 10,
-          "sensitive": true
-        },
-        {
-          "keyword": "보조",
-          "rank": 18,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "MCU",
-          "rank": 19,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "어셈블",
-          "rank": 20,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "테섭",
-          "rank": 21,
-          "score": 6,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-15T03:31:53.228Z",
       "keywords": [
         {
@@ -7395,6 +7264,143 @@
           "rank": 16,
           "score": 9,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-18T23:31:56.860Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 2,
+          "score": 72,
+          "sensitive": true
+        },
+        {
+          "keyword": "어벤져스",
+          "rank": 3,
+          "score": 69,
+          "sensitive": false
+        },
+        {
+          "keyword": "고려대",
+          "rank": 4,
+          "score": 68,
+          "sensitive": false
+        },
+        {
+          "keyword": "서울대",
+          "rank": 5,
+          "score": 55,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 6,
+          "score": 47,
+          "sensitive": true
+        },
+        {
+          "keyword": "챗GPT",
+          "rank": 7,
+          "score": 47,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 8,
+          "score": 44,
+          "sensitive": true
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 9,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 10,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "머스크",
+          "rank": 11,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "대구",
+          "rank": 12,
+          "score": 33,
+          "sensitive": false
+        },
+        {
+          "keyword": "블리치",
+          "rank": 13,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "찰리 콕스",
+          "rank": 14,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 15,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 16,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "MVP",
+          "rank": 17,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 18,
+          "score": 15,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본",
+          "rank": 19,
+          "score": 15,
+          "sensitive": true
+        },
+        {
+          "keyword": "자석펫",
+          "rank": 20,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "제미나이",
+          "rank": 21,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "원신",
+          "rank": 22,
+          "score": 12,
+          "sensitive": false
         }
       ]
     }
