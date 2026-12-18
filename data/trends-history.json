@@ -1,125 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-14T21:31:50.427Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 99,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 3,
-          "score": 46,
-          "sensitive": true
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 4,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "키스",
-          "rank": 5,
-          "score": 27,
-          "sensitive": true
-        },
-        {
-          "keyword": "실버팰리스",
-          "rank": 6,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "쿠팡",
-          "rank": 7,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "이순채",
-          "rank": 8,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "유담",
-          "rank": 9,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 10,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "아스트라",
-          "rank": 11,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "원신",
-          "rank": 12,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 13,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "오픈AI",
-          "rank": 14,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "김어준",
-          "rank": 15,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 16,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "브레인악셀",
-          "rank": 17,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "딥시크",
-          "rank": 18,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "구자욱",
-          "rank": 19,
-          "score": 8,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-14T23:31:54.623Z",
       "keywords": [
         {
@@ -7395,6 +7276,161 @@
           "rank": 24,
           "score": 9,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-18T19:32:00.541Z",
+      "keywords": [
+        {
+          "keyword": "이순채",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 2,
+          "score": 99,
+          "sensitive": true
+        },
+        {
+          "keyword": "고려대",
+          "rank": 3,
+          "score": 83,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 4,
+          "score": 78,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 5,
+          "score": 77,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 6,
+          "score": 60,
+          "sensitive": false
+        },
+        {
+          "keyword": "고대",
+          "rank": 7,
+          "score": 56,
+          "sensitive": false
+        },
+        {
+          "keyword": "아파트",
+          "rank": 8,
+          "score": 55,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 9,
+          "score": 52,
+          "sensitive": false
+        },
+        {
+          "keyword": "블리치",
+          "rank": 10,
+          "score": 50,
+          "sensitive": false
+        },
+        {
+          "keyword": "서울대",
+          "rank": 11,
+          "score": 49,
+          "sensitive": true
+        },
+        {
+          "keyword": "고대생",
+          "rank": 12,
+          "score": 48,
+          "sensitive": true
+        },
+        {
+          "keyword": "대학",
+          "rank": 13,
+          "score": 42,
+          "sensitive": true
+        },
+        {
+          "keyword": "괴물쥐",
+          "rank": 14,
+          "score": 41,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 15,
+          "score": 41,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동숙",
+          "rank": 16,
+          "score": 39,
+          "sensitive": false
+        },
+        {
+          "keyword": "원신",
+          "rank": 17,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 18,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "고양이",
+          "rank": 19,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 20,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "사기",
+          "rank": 21,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 22,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "토스",
+          "rank": 23,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "자석펫",
+          "rank": 24,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 25,
+          "score": 9,
+          "sensitive": true
         }
       ]
     }
