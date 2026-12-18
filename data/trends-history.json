@@ -1,167 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-14T07:31:51.848Z",
-      "keywords": [
-        {
-          "keyword": "이재명",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "한준호",
-          "rank": 2,
-          "score": 76,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 3,
-          "score": 50,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 4,
-          "score": 47,
-          "sensitive": false
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 5,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 6,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "실버팰리스",
-          "rank": 7,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "시국선언",
-          "rank": 8,
-          "score": 27,
-          "sensitive": true
-        },
-        {
-          "keyword": "삼성",
-          "rank": 9,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "유승민",
-          "rank": 10,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "쿠팡 배달기사",
-          "rank": 11,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "李대통령",
-          "rank": 12,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "비건",
-          "rank": 13,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "여론조사",
-          "rank": 14,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "한동훈",
-          "rank": 15,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "여론",
-          "rank": 16,
-          "score": 15,
-          "sensitive": true
-        },
-        {
-          "keyword": "서울중앙지법",
-          "rank": 17,
-          "score": 15,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 18,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "어셈블",
-          "rank": 19,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "메카닉",
-          "rank": 20,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "어셈블스킬",
-          "rank": 21,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "조국",
-          "rank": 22,
-          "score": 8,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본인",
-          "rank": 23,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "법사",
-          "rank": 24,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 25,
-          "score": 6,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 26,
-          "score": 6,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-14T09:32:04.506Z",
       "keywords": [
         {
@@ -7328,6 +7167,161 @@
           "keyword": "일본",
           "rank": 29,
           "score": 7,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-18T05:32:25.199Z",
+      "keywords": [
+        {
+          "keyword": "민주당",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "파친코",
+          "rank": 2,
+          "score": 99,
+          "sensitive": false
+        },
+        {
+          "keyword": "박지성",
+          "rank": 3,
+          "score": 99,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 4,
+          "score": 97,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 5,
+          "score": 95,
+          "sensitive": true
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 6,
+          "score": 93,
+          "sensitive": true
+        },
+        {
+          "keyword": "박대기 기자",
+          "rank": 7,
+          "score": 87,
+          "sensitive": false
+        },
+        {
+          "keyword": "흑인",
+          "rank": 8,
+          "score": 86,
+          "sensitive": true
+        },
+        {
+          "keyword": "한준호",
+          "rank": 9,
+          "score": 83,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 10,
+          "score": 73,
+          "sensitive": true
+        },
+        {
+          "keyword": "시진핑",
+          "rank": 11,
+          "score": 67,
+          "sensitive": true
+        },
+        {
+          "keyword": "정청래",
+          "rank": 12,
+          "score": 53,
+          "sensitive": true
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 13,
+          "score": 48,
+          "sensitive": false
+        },
+        {
+          "keyword": "페이커",
+          "rank": 14,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "자석펫",
+          "rank": 15,
+          "score": 43,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 16,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "경매장",
+          "rank": 17,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 18,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 19,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 20,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "조각",
+          "rank": 21,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "국힘",
+          "rank": 22,
+          "score": 35,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본인",
+          "rank": 23,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 24,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본",
+          "rank": 25,
+          "score": 19,
           "sensitive": false
         }
       ]
