@@ -1,161 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-15T07:32:10.760Z",
-      "keywords": [
-        {
-          "keyword": "한준호",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 2,
-          "score": 81,
-          "sensitive": true
-        },
-        {
-          "keyword": "모두의 AI",
-          "rank": 3,
-          "score": 81,
-          "sensitive": false
-        },
-        {
-          "keyword": "재키 량",
-          "rank": 4,
-          "score": 76,
-          "sensitive": true
-        },
-        {
-          "keyword": "이순채",
-          "rank": 5,
-          "score": 63,
-          "sensitive": true
-        },
-        {
-          "keyword": "이혜영",
-          "rank": 6,
-          "score": 62,
-          "sensitive": false
-        },
-        {
-          "keyword": "수돗물 온도",
-          "rank": 7,
-          "score": 55,
-          "sensitive": true
-        },
-        {
-          "keyword": "김어준",
-          "rank": 8,
-          "score": 54,
-          "sensitive": true
-        },
-        {
-          "keyword": "청담동 아파트",
-          "rank": 9,
-          "score": 51,
-          "sensitive": true
-        },
-        {
-          "keyword": "이동경",
-          "rank": 10,
-          "score": 40,
-          "sensitive": false
-        },
-        {
-          "keyword": "넥슨",
-          "rank": 11,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "실버팰리스",
-          "rank": 12,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 13,
-          "score": 27,
-          "sensitive": true
-        },
-        {
-          "keyword": "버튜버",
-          "rank": 14,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "신해조",
-          "rank": 15,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "어벤져스",
-          "rank": 16,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "트위터",
-          "rank": 17,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 18,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "소전2",
-          "rank": 19,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 20,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "강은호",
-          "rank": 21,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "챗GPT",
-          "rank": 22,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "G20",
-          "rank": 23,
-          "score": 18,
-          "sensitive": true
-        },
-        {
-          "keyword": "오라클",
-          "rank": 24,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 25,
-          "score": 13,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-15T09:32:04.076Z",
       "keywords": [
         {
@@ -7340,6 +7185,179 @@
           "keyword": "일본",
           "rank": 16,
           "score": 6,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-19T05:31:46.389Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 2,
+          "score": 91,
+          "sensitive": true
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 3,
+          "score": 76,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 4,
+          "score": 64,
+          "sensitive": true
+        },
+        {
+          "keyword": "이삭토스트",
+          "rank": 5,
+          "score": 63,
+          "sensitive": false
+        },
+        {
+          "keyword": "머스크",
+          "rank": 6,
+          "score": 57,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 7,
+          "score": 54,
+          "sensitive": false
+        },
+        {
+          "keyword": "대법관",
+          "rank": 8,
+          "score": 54,
+          "sensitive": true
+        },
+        {
+          "keyword": "병무청",
+          "rank": 9,
+          "score": 52,
+          "sensitive": false
+        },
+        {
+          "keyword": "루이지 만지오네",
+          "rank": 10,
+          "score": 49,
+          "sensitive": true
+        },
+        {
+          "keyword": "대한항공",
+          "rank": 11,
+          "score": 49,
+          "sensitive": false
+        },
+        {
+          "keyword": "챗GPT",
+          "rank": 12,
+          "score": 48,
+          "sensitive": false
+        },
+        {
+          "keyword": "교통사고",
+          "rank": 13,
+          "score": 47,
+          "sensitive": true
+        },
+        {
+          "keyword": "콜라보",
+          "rank": 14,
+          "score": 45,
+          "sensitive": false
+        },
+        {
+          "keyword": "징거더블다운맥스",
+          "rank": 15,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "국적회복",
+          "rank": 16,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 17,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "마오쩌둥",
+          "rank": 18,
+          "score": 41,
+          "sensitive": true
+        },
+        {
+          "keyword": "어벤져스",
+          "rank": 19,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "BYD",
+          "rank": 20,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "산악회",
+          "rank": 21,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 22,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 23,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 24,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 25,
+          "score": 19,
+          "sensitive": true
+        },
+        {
+          "keyword": "앤트로픽",
+          "rank": 26,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "마카체프",
+          "rank": 27,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 28,
+          "score": 7,
           "sensitive": false
         }
       ]
