@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:32:24.407Z",
+  "generatedAt": "2026-12-19T17:31:49.253Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,8 +19,8 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 0,
-      "ok": false
+      "posts": 64,
+      "ok": true
     },
     {
       "id": "bobaedream",
@@ -47,100 +47,25 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 21,
+      "posts": 23,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "조희대",
-      "category": "시사",
-      "score": 100,
-      "mentions": 6,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 2,
-      "streak": 10,
-      "spark": [
-        22,
-        0,
-        15,
-        52,
-        15,
-        91,
-        71,
-        67,
-        30,
-        16,
-        68,
-        100
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 2,
-      "keyword": "로스트아크",
-      "category": "게임",
-      "score": 92,
-      "mentions": 15,
-      "sources": [
-        "dogdrip",
-        "inven"
-      ],
-      "delta": 1,
-      "streak": 15,
-      "spark": [
-        27,
-        15,
-        22,
-        12,
-        47,
-        76,
-        91,
-        79,
-        100,
-        100,
-        67,
-        92
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "ㅇㅂ) 현재 로스트아크 상황",
-          "url": "https://www.dogdrip.net/740358306",
-          "source": "dogdrip"
-        },
-        {
-          "title": "(정리본) 2026-12-19 로스트아크 2026 WINTER SHOWCASE",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4389817",
-          "source": "inven"
-        },
-        {
-          "title": "진짜 로아 인벤은 벽느껴지네",
-          "url": "https://www.inven.co.kr/board/maple/5974/7573161",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "keyword": "둠스데이",
       "category": "연예",
-      "score": 72,
-      "mentions": 5,
+      "score": 100,
+      "mentions": 9,
       "sources": [
         "clien",
-        "dcinside"
+        "dcinside",
+        "ruliweb"
       ],
       "delta": 1,
-      "streak": 7,
+      "streak": 8,
       "spark": [
-        60,
-        0,
         35,
         16,
         0,
@@ -150,59 +75,69 @@
         19,
         22,
         61,
-        72
+        72,
+        100
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "《어벤져스: 둠스데이》 어느덧 아버지가 된 영웅들 ※ 스포일러 포함",
-          "url": "https://www.clien.net/service/board/park/19311227",
+          "title": "MCU)둠스데이 재밌게 보고왔는데 정말 공감가는 평가",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77794963",
+          "source": "ruliweb"
+        },
+        {
+          "title": "약스포) 둠스데이를 보니, 마블유니버스를 망친 건",
+          "url": "https://www.clien.net/service/board/park/19311211",
           "source": "clien"
         },
         {
           "title": "둠스데이 작가실 단독 공개",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491514",
           "source": "dcinside"
-        },
-        {
-          "title": "약스포) 둠스데이를 보니, 마블유니버스를 망친 건",
-          "url": "https://www.clien.net/service/board/park/19311211",
-          "source": "clien"
         }
       ]
     },
     {
-      "rank": 4,
-      "keyword": "조국",
+      "rank": 2,
+      "keyword": "조희대",
       "category": "시사",
-      "score": 65,
-      "mentions": 2,
+      "score": 62,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 11,
       "spark": [
-        65
+        15,
+        52,
+        15,
+        91,
+        71,
+        67,
+        30,
+        16,
+        68,
+        100,
+        62
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 5,
+      "rank": 3,
       "keyword": "이재명",
       "category": "시사",
-      "score": 65,
-      "mentions": 2,
+      "score": 54,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 2,
+      "streak": 2,
       "spark": [
-        99,
         51,
         47,
         0,
@@ -213,54 +148,70 @@
         60,
         50,
         0,
-        65
+        65,
+        54
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 6,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 51,
-      "mentions": 2,
+      "rank": 4,
+      "keyword": "로스트아크",
+      "category": "게임",
+      "score": 43,
+      "mentions": 14,
       "sources": [
-        "bobaedream",
-        "clien"
+        "inven",
+        "ruliweb"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 16,
       "spark": [
-        78,
-        82,
-        44,
-        46,
-        78,
-        64,
-        33,
-        33,
-        0,
-        36,
-        0,
-        51
+        15,
+        22,
+        12,
+        47,
+        76,
+        91,
+        79,
+        100,
+        100,
+        67,
+        92,
+        43
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "(정리본) 2026-12-19 로스트아크 2026 WINTER SHOWCASE",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4389817",
+          "source": "inven"
+        },
+        {
+          "title": "로아) 게임 쇼케이스 캐스터 아무나 하는거 아니구나",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798024",
+          "source": "ruliweb"
+        },
+        {
+          "title": "ㅇㅂ) 다주: 제가 마지막에 로아를 접었던건",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4389576",
+          "source": "inven"
+        }
+      ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "keyword": "AI",
       "category": "테크",
-      "score": 44,
-      "mentions": 2,
+      "score": 35,
+      "mentions": 3,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": -2,
-      "streak": 43,
+      "delta": 0,
+      "streak": 44,
       "spark": [
-        77,
         100,
         100,
         100,
@@ -271,7 +222,8 @@
         92,
         34,
         81,
-        44
+        44,
+        35
       ],
       "sensitive": false,
       "samples": [
@@ -284,23 +236,69 @@
           "title": "ai로 처음 프로그램 만들었다는 뉴비인데",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491574",
           "source": "dcinside"
+        },
+        {
+          "title": "화들짝. 디시인사이드 인공지능 도입. 역사속으로 사라지는 알바들 ㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491619",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 32,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "GTA6 그래픽은 쩌네요",
+          "url": "https://www.clien.net/service/board/park/19311209",
+          "source": "clien"
+        },
+        {
+          "title": "GTA6 현실과 건물,지형 비교",
+          "url": "https://bbs.ruliweb.com/best/board/300001/read/2368824",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "keyword": "GD",
       "category": "연예",
-      "score": 43,
+      "score": 29,
       "mentions": 2,
       "sources": [
         "dcinside",
         "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
-        43
+        43,
+        29
       ],
       "sensitive": false,
       "samples": [
@@ -317,20 +315,61 @@
       ]
     },
     {
+      "rank": 8,
+      "keyword": "MCU",
+      "category": "연예",
+      "score": 27,
+      "mentions": 8,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        54,
+        26,
+        39,
+        28,
+        25,
+        28,
+        0,
+        27
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "MCU)둠스데이 재밌게 보고왔는데 정말 공감가는 평가",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77794963",
+          "source": "ruliweb"
+        },
+        {
+          "title": "MCU)스포)솔직히 다 똑같이 생각한거",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798325",
+          "source": "ruliweb"
+        },
+        {
+          "title": "MCU) 엔드게임 마지막 장면이 이해가 안가는 외국인.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798353",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
       "rank": 9,
       "keyword": "이병탁",
       "category": "게임",
-      "score": 38,
+      "score": 25,
       "mentions": 2,
       "sources": [
         "dcinside",
         "inven"
       ],
-      "delta": 2,
-      "streak": 2,
+      "delta": -2,
+      "streak": 3,
       "spark": [
         28,
-        38
+        38,
+        25
       ],
       "sensitive": false,
       "samples": [
@@ -348,77 +387,65 @@
     },
     {
       "rank": 10,
-      "keyword": "국힘",
-      "category": "시사",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        29,
-        37
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 11,
-      "keyword": "던파",
+      "keyword": "블루아카이브",
       "category": "게임",
-      "score": 35,
-      "mentions": 2,
+      "score": 22,
+      "mentions": 4,
       "sources": [
-        "dcinside",
-        "inven"
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
+        24,
+        12,
+        0,
+        29,
+        11,
+        13,
+        10,
+        25,
         32,
         0,
-        0,
-        35
+        22
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "던파블리치콜라보 근황",
-          "url": "https://www.inven.co.kr/board/maple/5974/7569777",
-          "source": "inven"
+          "title": "블루아카) 실시간 요스타 최후의 찐빠 ㅋㅋㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77797478",
+          "source": "ruliweb"
         },
         {
-          "title": "던페 대성공한 던파, 현재 PC방 순위 근황.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491578",
-          "source": "dcinside"
+          "title": "블루아카)Amen!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798294",
+          "source": "ruliweb"
+        },
+        {
+          "title": "블루아카)아니 어른은 센세말고 없는거 아니엇어?",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77797848",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 12,
+      "rank": 11,
       "keyword": "로아온",
       "category": "게임",
-      "score": 30,
-      "mentions": 5,
+      "score": 17,
+      "mentions": 4,
       "sources": [
         "inven"
       ],
-      "delta": 3,
-      "streak": 2,
+      "delta": -2,
+      "streak": 3,
       "spark": [
         21,
-        30
+        30,
+        17
       ],
       "sensitive": false,
       "samples": [
-        {
-          "title": "로아온 후기: 접고 꺼지는게 답인듯",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4392374",
-          "source": "inven"
-        },
         {
           "title": "옆동네 로아온 로드맵 결과",
           "url": "https://www.inven.co.kr/board/maple/5974/7573552",
@@ -428,25 +455,31 @@
           "title": "오늘 로아온이 성공해야 하는 이유",
           "url": "https://www.inven.co.kr/board/maple/5974/7570966",
           "source": "inven"
+        },
+        {
+          "title": "[최종] 2026 로아온 윈터 쇼케이스 정리 — Q&A까지 다 넣은 2부 업데이트 총정리",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4393126",
+          "source": "inven"
         }
       ]
     },
     {
-      "rank": 13,
+      "rank": 12,
       "keyword": "다주",
       "category": "게임",
-      "score": 26,
+      "score": 16,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": 3,
-      "streak": 4,
+      "delta": -2,
+      "streak": 5,
       "spark": [
         10,
         14,
         20,
-        26
+        26,
+        16
       ],
       "sensitive": false,
       "samples": [
@@ -461,112 +494,248 @@
           "source": "inven"
         },
         {
-          "title": "ㅇㅂ)다주는 방송키자 마자 우는중ㅜ",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4389535",
+          "title": "ㅇㅂ) 다주 팔찌가 ㄹㅈㄷ긴하네",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4388629",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 14,
+      "rank": 13,
       "keyword": "정부",
       "category": "시사",
-      "score": 23,
+      "score": 16,
       "mentions": 2,
       "sources": [
         "bobaedream"
       ],
-      "delta": 3,
-      "streak": 3,
+      "delta": 1,
+      "streak": 4,
       "spark": [
         10,
         18,
-        23
+        23,
+        16
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 15,
-      "keyword": "르세라핌",
-      "category": "연예",
-      "score": 20,
-      "mentions": 2,
+      "rank": 14,
+      "keyword": "챌섭",
+      "category": "게임",
+      "score": 16,
+      "mentions": 3,
       "sources": [
-        "dcinside"
+        "inven"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        20
+        22,
+        16,
+        16,
+        9,
+        17,
+        0,
+        0,
+        16
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "오늘 열리는 르세라핌 교세라돔 콘서트 충격 근황...jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491421",
-          "source": "dcinside"
+          "title": "챌섭 시즌5 슈퍼챌린저 1등 달성",
+          "url": "https://www.inven.co.kr/board/maple/5974/7573252",
+          "source": "inven"
         },
         {
-          "title": "방금까지 르세라핌 교세라돔 콘 보다 나옴",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491584",
-          "source": "dcinside"
+          "title": "챌섭 핫한 와중에 미안한데",
+          "url": "https://www.inven.co.kr/board/maple/5974/7573721",
+          "source": "inven"
+        },
+        {
+          "title": "이번 챌섭 인기직업 7개",
+          "url": "https://www.inven.co.kr/board/maple/5974/7571201",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "편의점",
+      "category": "시사",
+      "score": 16,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "편의점 장사가 안되는 이유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798253",
+          "source": "ruliweb"
+        },
+        {
+          "title": "사실 편의점 망하는 문제는 유서 깊은 문제임",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798392",
+          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 16,
+      "keyword": "트릭컬",
+      "category": "게임",
+      "score": 15,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        25,
+        15,
+        15,
+        0,
+        8,
+        17,
+        0,
+        15
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "트릭컬 패러디한 애니메이션",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798347",
+          "source": "ruliweb"
+        },
+        {
+          "title": "[트릭컬]스피키MMO 근황",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798339",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬) 오팔 フト合",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77795670",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "마블",
+      "category": "연예",
+      "score": 15,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        15
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "마블 만찬회에서 시무 리우에게 유일하게 말걸어준 사람.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798313",
+          "source": "ruliweb"
+        },
+        {
+          "title": "스포]마블] 이제보니 달라보이는 인터뷰",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798083",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 18,
       "keyword": "한동훈",
       "category": "시사",
-      "score": 20,
+      "score": 14,
       "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -2,
+      "streak": 2,
+      "spark": [
+        20,
+        14
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 19,
+      "keyword": "주식",
+      "category": "돈",
+      "score": 12,
+      "mentions": 2,
       "sources": [
         "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        20
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "주식으로 드뎌 1억 벌었다...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491476",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "keyword": "정청래",
+      "category": "시사",
+      "score": 11,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13,
+        0,
+        0,
+        11
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 17,
-      "keyword": "미국",
-      "category": "시사",
-      "score": 14,
+      "rank": 21,
+      "keyword": "클로드",
+      "category": "테크",
+      "score": 10,
       "mentions": 2,
       "sources": [
-        "dcinside",
-        "dogdrip"
+        "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        9,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        7,
-        8,
-        0,
-        14
+        10
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "음식이 썩어 넘쳤는데 굶어죽는 사람이 생겼던 미국의 대공황 시기",
-          "url": "https://www.dogdrip.net/740377070",
-          "source": "dogdrip"
-        },
-        {
-          "title": "싱글벙글 미국도 캥거루족 급증 중",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491437",
+          "title": "얀르쿤: 클로드 이제 그만 쓸 시간",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491635",
           "source": "dcinside"
         }
       ]
