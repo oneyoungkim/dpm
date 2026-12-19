@@ -1,27 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:02:28.728Z",
+  "generatedAt": "2026-12-19T00:00:19.090Z",
   "events": [
-    {
-      "id": "6677599810623b440b98",
-      "title": "ONE Friday Fights 181",
-      "titleKo": "ONE Friday Fights 181",
-      "category": "격투기",
-      "tags": [
-        "ONE",
-        "MMA",
-        "무에타이",
-        "킥복싱"
-      ],
-      "series": "ONE Championship",
-      "startsAt": "2026-12-04T12:00:00+09:00",
-      "timeTbd": true,
-      "eventMode": "live-trigger",
-      "datePrecision": "date",
-      "confidence": "confirmed",
-      "source": "ONE Championship",
-      "sourceUrl": "https://www.onefc.com/news/full-card-revealed-for-one-friday-fights-181-on-december-4",
-      "reason": "공식 기사에 ONE Friday Fights 181이 2026년 12월 4일(Dec 4) 개최로 명시."
-    },
     {
       "id": "0c19b97ab822d6986baf",
       "title": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
@@ -307,24 +286,26 @@
       "reason": "원문에서 12월 18일 MLS Cup 결승을 Apple TV로 생중계한다고 명시했다."
     },
     {
-      "id": "c6f47e7520af0c6a03b6",
-      "title": "ONE Fight Night 50 (ONE: X)",
+      "id": "af625366170fc2a5f410",
+      "title": "ONE Fight Night 50: Bravo vs Kouyate on Dec 19",
+      "titleKo": "ONE Fight Night 50: 브라보 vs 쿠와야테(12/19)",
       "category": "격투기",
       "tags": [
-        "ONE",
-        "MMA",
-        "무에타이",
-        "킥복싱"
+        "ONE Championship",
+        "Muay Thai",
+        "Fight Night",
+        "Bangkok",
+        "Lumpinee Stadium"
       ],
-      "series": "ONE Championship",
-      "startsAt": "2026-12-19T11:00:00+09:00",
-      "timeTbd": false,
+      "series": "ONE Fight Night 50",
+      "startsAt": "2026-12-19T12:00:00+09:00",
+      "timeTbd": true,
       "eventMode": "scheduled",
-      "datePrecision": "time",
-      "confidence": "expected",
+      "datePrecision": "date",
+      "confidence": "confirmed",
       "source": "ONE Championship",
       "sourceUrl": "https://www.onefc.com/events/onefightnight50",
-      "reason": "ONE 공식 이벤트 페이지에 ONE Fight Night 50의 2026-12-19(지역 UTC 표기 포함) 개최 일정이 명시돼 있음."
+      "reason": "ONE 공식 이벤트 페이지에 12월 19일 개최가 명시되어 있음(시간은 미정)."
     },
     {
       "id": "d12cc30bed20b7089eb4",
@@ -839,6 +820,27 @@
       "reason": "UFC 공식(일본 UFC) 기사에 ‘Sunday 7 February 2027’ 개최 날짜가 명시되어 있음."
     },
     {
+      "id": "2c6aa7ce013dbe378cf3",
+      "title": "UFC Fight Night: Pyfer vs Nickal on Feb 13, 2027",
+      "titleKo": "UFC 피이트 나이트: 파이퍼 vs 닉칼(2/13)",
+      "category": "격투기",
+      "tags": [
+        "UFC",
+        "Fight Night",
+        "Cleveland",
+        "Rocket Arena"
+      ],
+      "series": "UFC Fight Night",
+      "startsAt": "2027-02-13T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "UFC",
+      "sourceUrl": "https://www.ufc.com/news/rising-middleweight-clash-between-6-joe-pyfer-and-13-bo-nickal-headlines-ufc-return-cleveland",
+      "reason": "UFC 공식 기사에 2027년 2월 13일 개최가 명시되어 있음."
+    },
+    {
       "id": "8f702cd428b923ad7a08",
       "title": "God of War Laufey pre-orders available starting September 29, editions detailed",
       "category": "게임",
@@ -935,6 +937,28 @@
       "source": "ONE Championship",
       "sourceUrl": "https://www.onefc.com/news/nong-o-to-face-asadula-imangazaliev-for-the-vacant-one-flyweight-muay-thai-world-title-at-one-friday-fights-147",
       "reason": "ONE 공식 기사에 ‘March 20’ 개최일이 명시됨."
+    },
+    {
+      "id": "fbe376c323c3a4e8d684",
+      "title": "UFC Returns to London at The O2 on March 20",
+      "titleKo": "UFC, 3월 20일 런던 O2로 귀환",
+      "category": "격투기",
+      "tags": [
+        "UFC",
+        "MMA",
+        "Fight Night",
+        "London",
+        "The O2"
+      ],
+      "series": "UFC Fight Night",
+      "startsAt": "2027-03-20T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "UFC",
+      "sourceUrl": "https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20",
+      "reason": "UFC 공식 기사에 2027년 3월 20일 개최가 명시되어 있음."
     },
     {
       "id": "8b81c38ad38b3cb33537",
@@ -1074,16 +1098,16 @@
       "reason": "공식 WWE 페이지에 WrestleMania 43이 2027년 4월 10일(토) 시작 5pm ET로 명시되어 기간 조건에 해당."
     },
     {
-      "id": "ecb706f67584ff382d7d",
+      "id": "cdccdb63366a52f92789",
       "title": "Mega Man: Dual Override launches April 23 on PS5 &#038; PS4",
-      "titleKo": "Mega Man: Dual Override 4월 23일 PS5/PS4 출시",
+      "titleKo": "Mega Man: Dual Override PS5·PS4 4월 23일 출시",
       "category": "게임",
       "tags": [
         "Mega Man: Dual Override",
         "PS5",
         "PS4"
       ],
-      "series": "Mega Man: Dual Override",
+      "series": "Mega Man",
       "startsAt": "2027-04-23T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "release-window",
@@ -1091,7 +1115,7 @@
       "confidence": "confirmed",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-      "reason": "공식 블로그에서 Mega Man: Dual Override의 4월 23일 PS5 및 PS4 출시를 공지했다."
+      "reason": "해당 글에서 Mega Man: Dual Override가 4월 23일 PS5와 PS4에 출시된다고 밝힌다."
     },
     {
       "id": "201314ed88ea8248562a",
