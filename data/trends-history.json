@@ -1,161 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-15T17:31:57.433Z",
-      "keywords": [
-        {
-          "keyword": "김어준",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "박상용",
-          "rank": 2,
-          "score": 87,
-          "sensitive": true
-        },
-        {
-          "keyword": "모두의ai",
-          "rank": 3,
-          "score": 52,
-          "sensitive": false
-        },
-        {
-          "keyword": "자율주행",
-          "rank": 4,
-          "score": 48,
-          "sensitive": false
-        },
-        {
-          "keyword": "실버팰리스",
-          "rank": 5,
-          "score": 46,
-          "sensitive": false
-        },
-        {
-          "keyword": "여자친구",
-          "rank": 6,
-          "score": 43,
-          "sensitive": false
-        },
-        {
-          "keyword": "한준호",
-          "rank": 7,
-          "score": 42,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 8,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 9,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 10,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "KTX",
-          "rank": 11,
-          "score": 32,
-          "sensitive": true
-        },
-        {
-          "keyword": "둠스데이",
-          "rank": 12,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "주식",
-          "rank": 13,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "딥시크",
-          "rank": 14,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "챗GPT",
-          "rank": 15,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "형님들",
-          "rank": 16,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "죠죠",
-          "rank": 17,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "블랙보조",
-          "rank": 18,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "신해조",
-          "rank": 19,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 20,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "영남대",
-          "rank": 21,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "한동훈",
-          "rank": 22,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "루이후이",
-          "rank": 23,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "젠지",
-          "rank": 24,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 25,
-          "score": 12,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-15T19:31:50.087Z",
       "keywords": [
         {
@@ -7466,6 +7311,161 @@
           "keyword": "일본인",
           "rank": 26,
           "score": 7,
+          "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-19T13:31:59.536Z",
+      "keywords": [
+        {
+          "keyword": "전과자",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 81,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 3,
+          "score": 68,
+          "sensitive": true
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 4,
+          "score": 67,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 5,
+          "score": 61,
+          "sensitive": false
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 6,
+          "score": 53,
+          "sensitive": true
+        },
+        {
+          "keyword": "재키량",
+          "rank": 7,
+          "score": 45,
+          "sensitive": true
+        },
+        {
+          "keyword": "대한민국",
+          "rank": 8,
+          "score": 41,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 9,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "국힘",
+          "rank": 10,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "스텔라소라",
+          "rank": 11,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "이병탁",
+          "rank": 12,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 13,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "팔찌",
+          "rank": 14,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "로아온",
+          "rank": 15,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "다주",
+          "rank": 16,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "정부",
+          "rank": 17,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 18,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 19,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "쇼케이스",
+          "rank": 20,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 21,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "원신",
+          "rank": 22,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "앤트로픽",
+          "rank": 23,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "범인",
+          "rank": 24,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "일본",
+          "rank": 25,
+          "score": 5,
           "sensitive": true
         }
       ]
