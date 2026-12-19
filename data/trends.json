@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:31:55.602Z",
+  "generatedAt": "2026-12-19T03:32:10.124Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,8 +19,8 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 63,
-      "ok": true
+      "posts": 0,
+      "ok": false
     },
     {
       "id": "bobaedream",
@@ -47,130 +47,70 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 23,
+      "posts": 24,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "category": "테크",
+      "keyword": "고려대",
+      "category": "기타",
       "score": 100,
-      "mentions": 7,
+      "mentions": 5,
       "sources": [
+        "bobaedream",
         "clien",
-        "dcinside",
-        "dogdrip",
-        "ruliweb"
+        "dcinside"
       ],
-      "delta": 0,
-      "streak": 35,
+      "delta": 1,
+      "streak": 11,
       "spark": [
-        19,
-        97,
+        60,
         100,
-        64,
-        100,
-        100,
-        71,
-        33,
-        77,
-        100,
-        100,
+        93,
+        34,
+        56,
+        74,
+        83,
+        44,
+        68,
+        34,
         100
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "\"AI가 배움의 재미를 앗아갔다\"... 디씨 반응.jpg",
-          "url": "https://www.dogdrip.net/740287890",
-          "source": "dogdrip"
+          "title": "고려대 선택적 분노의 사건",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056377",
+          "source": "bobaedream"
         },
         {
-          "title": "(기사) 거래처에서 Ai로 전화가 왔습니다.",
-          "url": "https://www.clien.net/service/board/park/19310830",
-          "source": "clien"
+          "title": "뭔가 이상함을 감지한 고려대",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056408",
+          "source": "bobaedream"
         },
         {
-          "title": "모두의 AI 사용이 우리 모두의 의무인 이유... jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491120",
-          "source": "dcinside"
+          "title": "고려대 수준이 초등학교 수준만도 못함",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056395",
+          "source": "bobaedream"
         }
       ]
     },
     {
       "rank": 2,
-      "keyword": "조희대",
-      "category": "시사",
-      "score": 52,
-      "mentions": 5,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 16,
-      "streak": 2,
-      "spark": [
-        73,
-        28,
-        0,
-        38,
-        72,
-        44,
-        21,
-        22,
-        0,
-        15,
-        52
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 3,
-      "keyword": "탄핵",
-      "category": "시사",
-      "score": 49,
-      "mentions": 5,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        100,
-        0,
-        0,
-        53,
-        31,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        49
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 4,
       "keyword": "민주당",
       "category": "시사",
-      "score": 46,
+      "score": 78,
       "mentions": 4,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
-      "delta": 4,
-      "streak": 5,
+      "delta": 2,
+      "streak": 6,
       "spark": [
-        82,
         100,
         58,
         74,
@@ -181,62 +121,63 @@
         78,
         82,
         44,
-        46
+        46,
+        78
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 5,
-      "keyword": "고려대",
-      "category": "기타",
-      "score": 34,
-      "mentions": 5,
+      "rank": 3,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 60,
+      "mentions": 4,
       "sources": [
-        "bobaedream",
-        "dcinside"
+        "dcinside",
+        "dogdrip"
       ],
-      "delta": 1,
-      "streak": 10,
+      "delta": -1,
+      "streak": 36,
       "spark": [
-        26,
-        0,
-        60,
+        97,
         100,
-        93,
-        34,
-        56,
-        74,
-        83,
-        44,
-        68,
-        34
+        64,
+        100,
+        100,
+        71,
+        33,
+        77,
+        100,
+        100,
+        100,
+        60
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "고려대 선택적 분노의 사건",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056377",
-          "source": "bobaedream"
+          "title": "빌게이츠 “블루칼라 직종도 4년 남았다, 대중들은 AI 위험성을 이해 못 하고있어”",
+          "url": "https://www.dogdrip.net/740340058",
+          "source": "dogdrip"
         },
         {
-          "title": "고려대ㄲㅋ 윤옥에인 애들..",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056354",
-          "source": "bobaedream"
+          "title": "모두의 AI 사용이 우리 모두의 의무인 이유... jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491120",
+          "source": "dcinside"
         },
         {
-          "title": "뭔가 이상함을 감지한 고려대",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056408",
-          "source": "bobaedream"
+          "title": "\"AI가 배움의 재미를 앗아갔다\"... 디씨 반응.jpg",
+          "url": "https://www.dogdrip.net/740287890",
+          "source": "dogdrip"
         }
       ]
     },
     {
-      "rank": 6,
-      "keyword": "대통령",
+      "rank": 4,
+      "keyword": "이재명",
       "category": "시사",
-      "score": 28,
-      "mentions": 2,
+      "score": 58,
+      "mentions": 3,
       "sources": [
         "clien",
         "dcinside"
@@ -244,37 +185,83 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        20,
+        95,
+        7,
+        17,
+        19,
+        69,
+        64,
+        93,
+        99,
+        51,
+        47,
         0,
-        30,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        28
+        58
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "keyword": "로스트아크",
+      "category": "게임",
+      "score": 47,
+      "mentions": 6,
+      "sources": [
+        "dogdrip",
+        "inven"
+      ],
+      "delta": 5,
+      "streak": 8,
+      "spark": [
+        42,
+        0,
+        0,
+        0,
+        12,
+        21,
+        29,
+        27,
+        15,
+        22,
+        12,
+        47
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "ㅇㅂ) 현재 로스트아크 상황",
+          "url": "https://www.dogdrip.net/740358306",
+          "source": "dogdrip"
+        },
+        {
+          "title": "로스트아크 현재 상황 .jpg",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4386639",
+          "source": "inven"
+        },
+        {
+          "title": "로스트아크 비상이긴했나봐 스트리머들 광고줘서 복귀한다네",
+          "url": "https://www.inven.co.kr/board/maple/5974/7568158",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "keyword": "머스크",
       "category": "테크",
-      "score": 23,
+      "score": 39,
       "mentions": 2,
       "sources": [
         "bobaedream",
         "dogdrip"
       ],
-      "delta": 4,
-      "streak": 2,
+      "delta": -1,
+      "streak": 3,
       "spark": [
         34,
-        23
+        23,
+        39
       ],
       "sensitive": false,
       "samples": [
@@ -291,28 +278,34 @@
       ]
     },
     {
-      "rank": 8,
-      "keyword": "루이지 만지오네",
-      "category": "기타",
-      "score": 19,
+      "rank": 7,
+      "keyword": "부동산",
+      "category": "돈",
+      "score": 34,
       "mentions": 2,
       "sources": [
-        "dcinside",
-        "ruliweb"
+        "bobaedream",
+        "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        19
+        34
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "93주 오른 부동산?",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056375",
+          "source": "bobaedream"
+        }
+      ]
     },
     {
-      "rank": 9,
-      "keyword": "교통사고",
-      "category": "기타",
-      "score": 19,
+      "rank": 8,
+      "keyword": "병무청",
+      "category": "시사",
+      "score": 34,
       "mentions": 2,
       "sources": [
         "bobaedream",
@@ -321,89 +314,49 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        19
+        34
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "병무청 레전드 오브 레전드",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056453",
+          "source": "bobaedream"
+        },
+        {
+          "title": "오늘자 병무청 레전드",
+          "url": "https://www.dogdrip.net/740328410",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "고대",
+      "category": "연예",
+      "score": 31,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": 3,
+      "streak": 2,
+      "spark": [
+        56,
+        0,
+        0,
+        15,
+        31
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 10,
-      "keyword": "파트3",
-      "category": "연예",
-      "score": 18,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        18
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "듄 파트3 꼭 보시길요",
-          "url": "https://www.clien.net/service/board/park/19310850",
-          "source": "clien"
-        },
-        {
-          "title": "메가박스 오리지널 티켓 No.195 '듄: 파트 3' (12/23~)",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491079",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "둠스데이",
-      "category": "연예",
-      "score": 16,
-      "mentions": 6,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": 1,
-      "streak": 2,
-      "spark": [
-        40,
-        37,
-        37,
-        52,
-        99,
-        53,
-        100,
-        69,
-        60,
-        0,
-        35,
-        16
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "Mcu)ㅅㅍ)둠스데이를 관통하는 한마디",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77787937",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU)샹치 배우 시무리우가 공개한 둠스데이 촬영현장",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77788007",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU) 둠스데이 퀄리티랑 상술에 빡친 팬들 드립",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77787985",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "keyword": "고대",
-      "category": "연예",
-      "score": 15,
+      "keyword": "BYD",
+      "category": "자동차",
+      "score": 20,
       "mentions": 2,
       "sources": [
         "bobaedream",
@@ -412,59 +365,68 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        56,
-        0,
-        0,
-        15
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 13,
-      "keyword": "학생총회",
-      "category": "시사",
-      "score": 13,
-      "mentions": 3,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        37,
-        0,
-        0,
-        0,
-        13
+        20
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "속보 ) 연세대학교 학생총회 결정남 ㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491076",
-          "source": "dcinside"
+          "title": "BYD 중국 자동차 어떻게 생각하시나요",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056465",
+          "source": "bobaedream"
         },
         {
-          "title": "서울대, 학생총회 요건 충족...연세대·한양대도 추진",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491046",
+          "title": "[단독] BYD 공조기 패널 먹통 현상에 차주들 패닉 (필독)",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491194",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 14,
-      "keyword": "산악회",
-      "category": "게임",
-      "score": 12,
-      "mentions": 3,
+      "rank": 11,
+      "keyword": "아파트",
+      "category": "돈",
+      "score": 20,
+      "mentions": 2,
       "sources": [
-        "inven"
+        "bobaedream"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        12
+        55,
+        0,
+        0,
+        0,
+        20
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "저희 아파트에는 주차 빌런이 있습니다 도와주세요",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056403",
+          "source": "bobaedream"
+        },
+        {
+          "title": "대구 어떤 아파트 나시남",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056406",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "산악회",
+      "category": "게임",
+      "score": 19,
+      "mentions": 3,
+      "sources": [
+        "inven"
+      ],
+      "delta": -2,
+      "streak": 2,
+      "spark": [
+        12,
+        19
       ],
       "sensitive": false,
       "samples": [
@@ -479,181 +441,51 @@
           "source": "inven"
         },
         {
-          "title": "확실한건 산악회 광고준다는 생각한사람은 이거임",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4386960",
+          "title": "멜젓 진짜 대단하네 자기 얘기 묻으려고 산악회도 부르고",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4386605",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 15,
-      "keyword": "로스트아크",
-      "category": "게임",
-      "score": 12,
-      "mentions": 4,
-      "sources": [
-        "inven"
-      ],
-      "delta": 4,
-      "streak": 7,
-      "spark": [
-        42,
-        0,
-        0,
-        0,
-        12,
-        21,
-        29,
-        27,
-        15,
-        22,
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "로스트아크 현재 상황 .jpg",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4386639",
-          "source": "inven"
-        },
-        {
-          "title": "로스트아크 비상이긴했나봐 스트리머들 광고줘서 복귀한다네",
-          "url": "https://www.inven.co.kr/board/maple/5974/7568158",
-          "source": "inven"
-        },
-        {
-          "title": "괴물쥐 \" 로아 이번에 하면 끝까지갈거다\"",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4386677",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 12,
-      "mentions": 4,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": 2,
-      "streak": 2,
-      "spark": [
-        16,
-        0,
-        11,
-        18,
-        22,
-        0,
-        15,
-        25,
-        0,
-        0,
-        24,
-        12
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블루아카] 기여운거면 아침먹음",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77787871",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카)착한일 많이하면 찾아온다는 산타",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77787750",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카) 유게로 배운 이치카",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77787824",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "keyword": "중국",
+      "rank": 13,
+      "keyword": "조희대",
       "category": "시사",
-      "score": 9,
+      "score": 15,
       "mentions": 2,
       "sources": [
-        "clien",
-        "dogdrip"
+        "bobaedream"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -11,
+      "streak": 3,
       "spark": [
-        10,
-        37,
-        16,
+        73,
+        28,
+        0,
+        38,
+        72,
+        44,
+        21,
         22,
-        17,
-        12,
-        20,
-        9,
         0,
-        9,
-        0,
-        9
+        15,
+        52,
+        15
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 18,
-      "keyword": "실버팰리스",
-      "category": "기타",
-      "score": 9,
-      "mentions": 3,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        17,
-        27,
-        18,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        9
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "실버팰리스 스킬 설명",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77787157",
-          "source": "ruliweb"
-        },
-        {
-          "title": "실버팰리스) 스토리 즐기는 용으로 강력 추천함",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77786683",
-          "source": "ruliweb"
-        },
-        {
-          "title": "실버팰리스) 의외로 메이드의 업무인거",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77786662",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 19,
+      "rank": 14,
       "keyword": "트럼프",
       "category": "시사",
-      "score": 9,
+      "score": 13,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": -17,
-      "streak": 2,
+      "delta": 5,
+      "streak": 3,
       "spark": [
         29,
         11,
@@ -665,97 +497,52 @@
         0,
         0,
         72,
-        9
+        9,
+        13
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 20,
-      "keyword": "자석펫",
-      "category": "게임",
-      "score": 8,
-      "mentions": 3,
-      "sources": [
-        "inven"
-      ],
-      "delta": 3,
-      "streak": 15,
-      "spark": [
-        14,
-        43,
-        14,
-        23,
-        16,
-        14,
-        21,
-        20,
-        19,
-        10,
-        14,
-        8
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "어제 자석펫 215억에 샀지만 괜찮은 이유",
-          "url": "https://www.inven.co.kr/board/maple/5974/7565601",
-          "source": "inven"
-        },
-        {
-          "title": "스카니아 자석펫 지금 돈복사 개꿀통같은데????",
-          "url": "https://www.inven.co.kr/board/maple/5974/7566293",
-          "source": "inven"
-        },
-        {
-          "title": "ㅇㅂ) 팡이요: 자석펫 이따가 3천만원치 합니다",
-          "url": "https://www.inven.co.kr/board/maple/5974/7566032",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 21,
-      "keyword": "제미나이",
-      "category": "테크",
+      "rank": 15,
+      "keyword": "마카체프",
+      "category": "격투기",
       "score": 8,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": 3,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        14,
         8
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "뉴스) 구글, 제미나이 헬륨 출시",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491056",
+          "title": "마카체프랑RAF에서 붙고싶다는 치마예프",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491293",
           "source": "dcinside"
         },
         {
-          "title": "공식 제미나이 헬륨 벤치 (AA index 기준 5.5오푸스 / 카본과 동급)",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491202",
+          "title": "마카체프 RAF 계약",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491104",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 22,
+      "rank": 16,
       "keyword": "일본",
       "category": "시사",
-      "score": 4,
+      "score": 6,
       "mentions": 3,
       "sources": [
         "dcinside"
       ],
-      "delta": -3,
-      "streak": 9,
+      "delta": 2,
+      "streak": 10,
       "spark": [
-        7,
         19,
         0,
         33,
@@ -766,7 +553,8 @@
         41,
         25,
         15,
-        4
+        4,
+        6
       ],
       "sensitive": false,
       "samples": [
