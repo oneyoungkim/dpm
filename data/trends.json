@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:31:55.460Z",
+  "generatedAt": "2026-12-20T15:31:53.769Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,7 +19,7 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 62,
+      "posts": 63,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 17,
+      "posts": 22,
       "ok": true
     }
   ],
@@ -57,16 +57,15 @@
       "keyword": "AI",
       "category": "테크",
       "score": 100,
-      "mentions": 4,
+      "mentions": 5,
       "sources": [
         "clien",
         "dcinside",
-        "ruliweb"
+        "dogdrip"
       ],
-      "delta": 2,
+      "delta": 0,
       "streak": 49,
       "spark": [
-        44,
         35,
         100,
         42,
@@ -77,194 +76,99 @@
         12,
         18,
         82,
+        100,
         100
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "AI 바이브 코딩 디자인 슬롭을 피하는 스킬도 이미 많네요.",
-          "url": "https://www.clien.net/service/board/park/19311654",
+          "title": "더이상 ai를 배울 필요가 없는 이유",
+          "url": "https://www.clien.net/service/board/park/19311719",
           "source": "clien"
+        },
+        {
+          "title": "수능 강사 \"AI시대에 공부 왜하냐 질문에 해줄말이 없다\"",
+          "url": "https://www.dogdrip.net/740505427",
+          "source": "dogdrip"
         },
         {
           "title": "2030이 4050보다 AI를 잘쓴다는 근거가 뭐임?ㅋㅋㅋ",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492098",
           "source": "dcinside"
-        },
-        {
-          "title": "블루아카/AI) 사유리 애니메이션",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77806902",
-          "source": "ruliweb"
         }
       ]
     },
     {
       "rank": 2,
-      "keyword": "둠스데이",
-      "category": "연예",
-      "score": 72,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 84,
       "mentions": 5,
       "sources": [
-        "inven",
-        "ruliweb"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
-        72,
-        100,
-        81,
-        83,
-        23,
-        29,
-        27,
-        56,
-        23,
-        0,
-        99,
-        72
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "어벤저스 둠스데이 보고 왔네요.",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77803893",
-          "source": "ruliweb"
-        },
-        {
-          "title": "스포)둠스데이 보고 오니까 다시 보이는",
-          "url": "https://www.inven.co.kr/board/maple/5974/7577673",
-          "source": "inven"
-        },
-        {
-          "title": "이동진 둠스데이 별점에 네티즌 분노...\"좀 더 공부해라\"",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807052",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "클로드",
-      "category": "테크",
-      "score": 53,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 2,
-      "streak": 3,
-      "spark": [
-        10,
-        14,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        76,
-        44,
-        53
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "사다리 걷어찬 클로드 근황 ㅋㅋㅋㅋㅋ",
-          "url": "https://www.dogdrip.net/740523378",
-          "source": "dogdrip"
-        },
-        {
-          "title": "클로드가 지금 욕먹는 이유.jpg",
-          "url": "https://www.dogdrip.net/740528945",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "keyword": "대한항공",
-      "category": "자동차",
-      "score": 51,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 2,
-      "streak": 3,
-      "spark": [
-        32,
-        40,
-        51
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "대한항공 내 아시아나 승무원 취급",
-          "url": "https://www.dogdrip.net/740549513",
-          "source": "dogdrip"
-        },
-        {
-          "title": "오싹오싹 대한항공 독점 시작 ㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491967",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "허지웅",
-      "category": "시사",
-      "score": 49,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
+        "bobaedream",
+        "clien"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        49
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 6,
-      "keyword": "전라도",
-      "category": "시사",
-      "score": 49,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": 4,
-      "streak": 3,
-      "spark": [
+        54,
+        97,
         100,
         43,
-        49
+        46,
+        100,
+        100,
+        100,
+        49,
+        64,
+        0,
+        84
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 7,
+      "rank": 3,
+      "keyword": "조희대",
+      "category": "시사",
+      "score": 60,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        62,
+        57,
+        48,
+        100,
+        100,
+        29,
+        29,
+        71,
+        0,
+        58,
+        0,
+        60
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 4,
       "keyword": "로스트아크",
       "category": "게임",
       "score": 48,
-      "mentions": 3,
+      "mentions": 4,
       "sources": [
         "dcinside",
         "inven"
       ],
-      "delta": -1,
-      "streak": 26,
+      "delta": 3,
+      "streak": 27,
       "spark": [
-        92,
         43,
         28,
         25,
@@ -275,6 +179,7 @@
         19,
         48,
         53,
+        48,
         48
       ],
       "sensitive": false,
@@ -297,10 +202,50 @@
       ]
     },
     {
-      "rank": 8,
-      "keyword": "현대차",
+      "rank": 5,
+      "keyword": "클로드",
+      "category": "테크",
+      "score": 45,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 0,
+      "streak": 4,
+      "spark": [
+        10,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        76,
+        44,
+        53,
+        45
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "사다리 걷어찬 클로드 근황 ㅋㅋㅋㅋㅋ",
+          "url": "https://www.dogdrip.net/740523378",
+          "source": "dogdrip"
+        },
+        {
+          "title": "클로드가 지금 욕먹는 이유.jpg",
+          "url": "https://www.dogdrip.net/740528945",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "keyword": "오토바이",
       "category": "자동차",
-      "score": 48,
+      "score": 38,
       "mentions": 2,
       "sources": [
         "bobaedream",
@@ -309,175 +254,90 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        19,
+        36,
         0,
-        48
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "판매량 급감한 현대차 근황",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056667",
-          "source": "bobaedream"
-        },
-        {
-          "title": "현대자동차가 미래가 어두운 이유",
-          "url": "https://www.dogdrip.net/740526612",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "한국은행",
-      "category": "시사",
-      "score": 43,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -8,
-      "streak": 4,
-      "spark": [
-        19,
-        32,
-        100,
-        43
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "한동훈",
-      "category": "시사",
-      "score": 42,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": 2,
-      "streak": 6,
-      "spark": [
-        20,
-        14,
-        19,
-        17,
-        13,
-        0,
-        23,
-        24,
-        24,
-        45,
-        39,
-        42
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 11,
-      "keyword": "한은",
-      "category": "돈",
-      "score": 42,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": 3,
-      "streak": 2,
-      "spark": [
-        33,
-        42
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 42,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        51,
-        0,
-        0,
-        0,
-        0,
-        0,
-        31,
-        30,
-        0,
-        32,
-        0,
-        42
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 13,
-      "keyword": "트릭컬",
-      "category": "게임",
-      "score": 38,
-      "mentions": 9,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": 5,
-      "streak": 2,
-      "spark": [
-        15,
-        0,
-        0,
-        21,
-        0,
-        16,
-        12,
-        0,
-        0,
-        23,
         38
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "트릭컬)인방) 아 오늘 개웃기네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807082",
-          "source": "ruliweb"
+          "title": "배우 김민이 아버지가 물려준 오토바이를 계속 고치며 타는 이유",
+          "url": "https://www.dogdrip.net/740521203",
+          "source": "dogdrip"
         },
         {
-          "title": "트릭컬) 벨라맘 한번 더 오열할 예정",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807103",
-          "source": "ruliweb"
-        },
-        {
-          "title": "트릭컬,버튜버) 클릭 한번이면 되는데",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807022",
-          "source": "ruliweb"
+          "title": "사거리 신호위반 오토바이 사고 장면",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056742",
+          "source": "bobaedream"
         }
       ]
     },
     {
-      "rank": 14,
-      "keyword": "MCU",
+      "rank": 7,
+      "keyword": "리센느",
       "category": "연예",
-      "score": 34,
-      "mentions": 3,
+      "score": 32,
+      "mentions": 2,
       "sources": [
-        "ruliweb"
+        "dcinside",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
+      "spark": [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 8,
+      "keyword": "연애의 조건",
+      "category": "기타",
+      "score": 32,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        32
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "연애의 조건 무대에 전현무 유튜브 댓글 상황 ㅋㅋㅋ",
+          "url": "https://www.dogdrip.net/740556651",
+          "source": "dogdrip"
+        },
+        {
+          "title": "AI) 연애의 조건 해례본",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492176",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "MCU",
+      "category": "연예",
+      "score": 31,
+      "mentions": 7,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": 2,
+      "streak": 2,
       "spark": [
         27,
         16,
@@ -489,38 +349,39 @@
         0,
         0,
         0,
-        34
+        34,
+        31
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "MCU) 스포) 저격) 할건 해야죠? 바로 스포충 박제 들어가겠습니다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807011",
+          "title": "어줍잖게 MCU 따라하다 추하게 망한 시리즈",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807798",
           "source": "ruliweb"
         },
         {
-          "title": "MCU)스포/ 둠스데이에서 밥관련 젤 좋았던 부분",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807073",
+          "title": "MCU) 난 인피니티워가 엔드게임보다 완성도 높은 영화라 생각함",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808326",
           "source": "ruliweb"
         },
         {
-          "title": "MCU) 둠스데이 혹평은 MCU를 도중에 빼먹고 봐서 그래",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807032",
+          "title": "MCU) 스타로드는 '모든' 우주를 구하러 돌아올 것이다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808371",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 15,
+      "rank": 10,
       "keyword": "블루아카이브",
       "category": "게임",
-      "score": 34,
-      "mentions": 7,
+      "score": 28,
+      "mentions": 5,
       "sources": [
         "ruliweb"
       ],
-      "delta": -1,
-      "streak": 2,
+      "delta": 2,
+      "streak": 3,
       "spark": [
         22,
         25,
@@ -532,82 +393,166 @@
         0,
         0,
         33,
-        34
+        34,
+        28
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "블루아카) 잔화태도 쓰는 코하루 그렸어",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807001",
+          "title": "블루아카) 트위터 짤 나오는게 싹 뒤져버렸네...",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808285",
           "source": "ruliweb"
         },
         {
-          "title": "블루아카/AI) 사유리 애니메이션",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77806902",
+          "title": "블루아카) 용사 힘멜이라면 그렇게 했을테니까",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808305",
           "source": "ruliweb"
         },
         {
-          "title": "블루아카) 수박맛 쿠키로 수박이 두개생긴 호시노 짤",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77806944",
+          "title": "[블루아카] 잘 알아두세요. 선생님은 앞으로 아이를 가질 수가 없습니다.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808318",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 16,
-      "keyword": "로아온",
-      "category": "게임",
-      "score": 30,
-      "mentions": 10,
+      "rank": 11,
+      "keyword": "알중악마",
+      "category": "기타",
+      "score": 27,
+      "mentions": 2,
       "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        27
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 12,
+      "keyword": "산악회",
+      "category": "게임",
+      "score": 26,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
         "inven"
       ],
-      "delta": 0,
-      "streak": 13,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        30,
-        17,
-        18,
-        22,
-        19,
-        20,
-        17,
-        18,
-        16,
-        27,
-        27,
-        30
+        26
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "ㅇㅂ) 로아온 무대난입까지 성공한 방송인",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4396398",
-          "source": "inven"
+          "title": "산악회 까는 메이플의 역겨운 프로모션.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492088",
+          "source": "dcinside"
         },
         {
-          "title": "로아온 개대박났는데 아직도 무지성점프공격점프공격2D플래시똥피하기국가공인사기겜 하는 애들은 뭐냐 ㅋㅋㅋㅋㅋㅋ 좀 접어라",
-          "url": "https://www.inven.co.kr/board/maple/5974/7574746",
-          "source": "inven"
-        },
-        {
-          "title": "(스압) 로아온 현장 코스프레분들 사진 투척",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4394024",
+          "title": "산악회랑 로아온땜에 묻혀져간 멜젓 업데이트하자면",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4396483",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 17,
-      "keyword": "실버팰리스",
-      "category": "게임",
-      "score": 28,
+      "rank": 13,
+      "keyword": "둠스데이",
+      "category": "연예",
+      "score": 23,
       "mentions": 3,
+      "sources": [
+        "dcinside",
+        "inven"
+      ],
+      "delta": -7,
+      "streak": 3,
+      "spark": [
+        100,
+        81,
+        83,
+        23,
+        29,
+        27,
+        56,
+        23,
+        0,
+        99,
+        72,
+        23
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "스포)둠스데이 보고 오니까 다시 보이는",
+          "url": "https://www.inven.co.kr/board/maple/5974/7577673",
+          "source": "inven"
+        },
+        {
+          "title": "히동진 둠스데이 평점 기념 마블 주요작 평점모음.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492182",
+          "source": "dcinside"
+        },
+        {
+          "title": "어벤져스: 둠스데이' 개봉 4일 차 200만 관객...올해 최단 기록",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492185",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "버튜버",
+      "category": "연예",
+      "score": 23,
+      "mentions": 4,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
+      "spark": [
+        23,
+        0,
+        23
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "버튜버)하꼬 방송은 처음 봐왔는데 원래 갑자기 공지도 없이 방접하기도 해?",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808188",
+          "source": "ruliweb"
+        },
+        {
+          "title": "버튜버) 방송에서 그만 울어버린 파루 만화",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808411",
+          "source": "ruliweb"
+        },
+        {
+          "title": "버튜버) 전통의 3분할의 삵을 봐라 ㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805236",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "실버팰리스",
+      "category": "게임",
+      "score": 21,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": 0,
+      "streak": 2,
       "spark": [
         21,
         0,
@@ -618,35 +563,86 @@
         0,
         0,
         0,
-        28
+        28,
+        21
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "실버팰리스) 겜 시작하자마자 고추 터질뻔했던거",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807114",
+          "title": "실버팰리스) 어흐",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808321",
           "source": "ruliweb"
         },
         {
-          "title": "실버팰리스,스포)로른의 시말서가 추가 되었다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77806959",
+          "title": "실버팰리스)모르는 사람과 아는 사람의 갭차이가 심한 장면",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808337",
+          "source": "ruliweb"
+        },
+        {
+          "title": "실버팰리스) 엔딩 후기(스포X)",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77806851",
           "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 18,
+      "rank": 16,
+      "keyword": "로아온",
+      "category": "게임",
+      "score": 21,
+      "mentions": 5,
+      "sources": [
+        "inven"
+      ],
+      "delta": -2,
+      "streak": 14,
+      "spark": [
+        17,
+        18,
+        22,
+        19,
+        20,
+        17,
+        18,
+        16,
+        27,
+        27,
+        30,
+        21
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "ㅇㅂ) 로아온 무대난입까지 성공한 방송인",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4396398",
+          "source": "inven"
+        },
+        {
+          "title": "로아온에 나온 젓가락 소독(개선사항)",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4395279",
+          "source": "inven"
+        },
+        {
+          "title": "어제 로아온 갔다오면서 다시 느꼈다",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4395150",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 17,
       "keyword": "팡이요",
       "category": "게임",
-      "score": 23,
+      "score": 18,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -1,
+      "streak": 2,
       "spark": [
-        23
+        23,
+        18
       ],
       "sensitive": false,
       "samples": [
@@ -668,111 +664,98 @@
       ]
     },
     {
-      "rank": 19,
-      "keyword": "쁘띠플래닛",
+      "rank": 18,
+      "keyword": "원신",
       "category": "게임",
-      "score": 19,
-      "mentions": 3,
+      "score": 14,
+      "mentions": 2,
       "sources": [
         "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        19
+        9,
+        12,
+        0,
+        0,
+        13,
+        0,
+        14
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "쁘띠플래닛) 하트 보내니까 스턴 걸리네 ㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796331",
+          "title": "원신) 일본 사는 유게이들아",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808183",
           "source": "ruliweb"
         },
         {
-          "title": "쁘띠플래닛) 옷 드디어 나왔네",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77798734",
-          "source": "ruliweb"
-        },
-        {
-          "title": "쁘띠플래닛)오늘도 집 확장은 물 건너 갔다",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77785587",
+          "title": "원신)ai) 오잉? 페이몬의 상태가?",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77802482",
           "source": "ruliweb"
         }
       ]
     },
     {
+      "rank": 19,
+      "keyword": "청와대",
+      "category": "시사",
+      "score": 12,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        12
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
       "rank": 20,
-      "keyword": "앤트로픽",
+      "keyword": "오픈AI",
       "category": "테크",
-      "score": 18,
+      "score": 11,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": -1,
-      "streak": 4,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        9,
-        44,
-        21,
-        18
+        11
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "앤트로픽 연구중단 입갤ㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491976",
+          "title": "OAI연구원) 오픈AI 입사했을때 악당 편에 섰다며 욕먹었는데",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492003",
           "source": "dcinside"
         },
         {
-          "title": "앤트로픽 주가 근황",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492052",
+          "title": "오픈AI 보치엑 자렘바 : \"산술 텐서 기하학은 알파고 37수다\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492187",
           "source": "dcinside"
         }
       ]
     },
     {
       "rank": 21,
-      "keyword": "부산",
-      "category": "기타",
-      "score": 14,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "싱글벙글 부산 진짜로 이해 어려운거...",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492048",
-          "source": "dcinside"
-        },
-        {
-          "title": "부산 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77807109",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 22,
       "keyword": "UFC",
       "category": "격투기",
-      "score": 13,
+      "score": 11,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
-        13
+        13,
+        11
       ],
       "sensitive": false,
       "samples": [
