@@ -1,131 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-16T13:31:54.152Z",
-      "keywords": [
-        {
-          "keyword": "둠스데이",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 66,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 3,
-          "score": 36,
-          "sensitive": true
-        },
-        {
-          "keyword": "MCU",
-          "rank": 4,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 5,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "챗GPT",
-          "rank": 6,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "아시아나",
-          "rank": 7,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "유시민",
-          "rank": 8,
-          "score": 15,
-          "sensitive": true
-        },
-        {
-          "keyword": "변호사",
-          "rank": 9,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "모두의AI",
-          "rank": 10,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "버스",
-          "rank": 11,
-          "score": 12,
-          "sensitive": true
-        },
-        {
-          "keyword": "버튜버",
-          "rank": 12,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "블랙보조",
-          "rank": 13,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "한문철",
-          "rank": 14,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 15,
-          "score": 6,
-          "sensitive": true
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 16,
-          "score": 6,
-          "sensitive": true
-        },
-        {
-          "keyword": "원신",
-          "rank": 17,
-          "score": 6,
-          "sensitive": false
-        },
-        {
-          "keyword": "룬워드",
-          "rank": 18,
-          "score": 6,
-          "sensitive": false
-        },
-        {
-          "keyword": "수수",
-          "rank": 19,
-          "score": 5,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 20,
-          "score": 4,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-16T15:32:17.737Z",
       "keywords": [
         {
@@ -7214,6 +7089,107 @@
           "keyword": "미국",
           "rank": 14,
           "score": 7,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-20T09:32:24.699Z",
+      "keywords": [
+        {
+          "keyword": "전라도",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "클로드",
+          "rank": 2,
+          "score": 76,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 3,
+          "score": 49,
+          "sensitive": true
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 4,
+          "score": 48,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 5,
+          "score": 45,
+          "sensitive": true
+        },
+        {
+          "keyword": "앤트로픽",
+          "rank": 6,
+          "score": 44,
+          "sensitive": false
+        },
+        {
+          "keyword": "교회",
+          "rank": 7,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "대한항공",
+          "rank": 8,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "한국은행",
+          "rank": 9,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 10,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "연세대",
+          "rank": 11,
+          "score": 30,
+          "sensitive": true
+        },
+        {
+          "keyword": "아시아나",
+          "rank": 12,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "로아온",
+          "rank": 13,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "현대차",
+          "rank": 14,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 15,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 16,
+          "score": 18,
           "sensitive": false
         }
       ]
