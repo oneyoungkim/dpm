@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:32:24.699Z",
+  "generatedAt": "2026-12-20T11:31:50.120Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -12,15 +12,15 @@
       "id": "dcinside",
       "name": "디시인사이드",
       "url": "https://gall.dcinside.com/board/lists/?id=dcbest",
-      "posts": 98,
+      "posts": 99,
       "ok": true
     },
     {
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 0,
-      "ok": false
+      "posts": 63,
+      "ok": true
     },
     {
       "id": "bobaedream",
@@ -47,14 +47,14 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 19,
+      "posts": 20,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "전라도",
+      "keyword": "한국은행",
       "category": "시사",
       "score": 100,
       "mentions": 3,
@@ -63,72 +63,160 @@
         "clien",
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 8,
+      "streak": 3,
       "spark": [
+        19,
+        32,
         100
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 2,
-      "keyword": "클로드",
-      "category": "테크",
-      "score": 76,
-      "mentions": 4,
-      "sources": [
-        "clien",
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        10,
-        14,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        76
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
-          "url": "https://www.clien.net/service/board/park/19311559",
+          "title": "한국은행이 수도권 집중의 원인을 밝혀냈다",
+          "url": "https://www.clien.net/service/board/park/19311589",
           "source": "clien"
         },
         {
-          "title": "사다리 걷어찬 클로드 근황 ㅋㅋㅋㅋㅋ",
-          "url": "https://www.dogdrip.net/740523378",
+          "title": "한국은행 세종 이전 쟁점 사항",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491901",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "keyword": "둠스데이",
+      "category": "연예",
+      "score": 99,
+      "mentions": 4,
+      "sources": [
+        "clien",
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        61,
+        72,
+        100,
+        81,
+        83,
+        23,
+        29,
+        27,
+        56,
+        23,
+        0,
+        99
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "어쨌든 200만은 돌파한 어벤져스 둠스데이",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805777",
+          "source": "ruliweb"
+        },
+        {
+          "title": "둠스데이 평가가 처박는데 가장큰이유",
+          "url": "https://www.dogdrip.net/740431690",
           "source": "dogdrip"
         },
         {
-          "title": "클로드가 지금 욕먹는 이유.jpg",
-          "url": "https://www.dogdrip.net/740528945",
-          "source": "dogdrip"
+          "title": "둠스데이 후기(노스포)",
+          "url": "https://www.clien.net/service/board/park/19311587",
+          "source": "clien"
         }
       ]
     },
     {
       "rank": 3,
-      "keyword": "이재명",
+      "keyword": "AI",
+      "category": "테크",
+      "score": 82,
+      "mentions": 5,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": 6,
+      "streak": 49,
+      "spark": [
+        81,
+        44,
+        35,
+        100,
+        42,
+        67,
+        64,
+        95,
+        81,
+        12,
+        18,
+        82
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "2-3년 전만 해도 AI가 어떻게 컴퓨터를 다루냐고 했었죠",
+          "url": "https://www.clien.net/service/board/park/19311578",
+          "source": "clien"
+        },
+        {
+          "title": "싱글벙글 미국 핵 시설마저 뚫는 기존보다 100배 빠른 ai 해킹",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491918",
+          "source": "dcinside"
+        },
+        {
+          "title": "대 AI시대 인간의 대응법",
+          "url": "https://www.clien.net/service/board/park/19311596",
+          "source": "clien"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "keyword": "탄핵",
       "category": "시사",
-      "score": 49,
+      "score": 79,
       "mentions": 3,
       "sources": [
         "bobaedream",
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33,
+        0,
+        0,
+        0,
+        0,
+        79
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 5,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 64,
+      "mentions": 2,
+      "sources": [
+        "clien",
         "dcinside"
       ],
       "delta": -2,
-      "streak": 10,
+      "streak": 11,
       "spark": [
-        50,
-        0,
         65,
         54,
         97,
@@ -138,25 +226,54 @@
         100,
         100,
         100,
-        49
+        49,
+        64
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 4,
+      "rank": 6,
+      "keyword": "조희대",
+      "category": "시사",
+      "score": 58,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        68,
+        100,
+        62,
+        57,
+        48,
+        100,
+        100,
+        29,
+        29,
+        71,
+        0,
+        58
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 7,
       "keyword": "로스트아크",
       "category": "게임",
-      "score": 48,
-      "mentions": 8,
+      "score": 53,
+      "mentions": 5,
       "sources": [
         "dcinside",
         "inven"
       ],
-      "delta": 0,
-      "streak": 24,
+      "delta": -2,
+      "streak": 25,
       "spark": [
-        100,
         67,
         92,
         43,
@@ -167,13 +284,14 @@
         22,
         22,
         19,
-        48
+        48,
+        53
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "로아온 후기: 접고 꺼지는게 답인듯",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4392374",
+          "title": "와 로아 진짜 많이 개선해줬네",
+          "url": "https://www.inven.co.kr/board/maple/5974/7577239",
           "source": "inven"
         },
         {
@@ -189,17 +307,128 @@
       ]
     },
     {
-      "rank": 5,
-      "keyword": "한동훈",
+      "rank": 8,
+      "keyword": "고려대",
       "category": "시사",
-      "score": 45,
-      "mentions": 4,
+      "score": 50,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        25,
+        26,
+        0,
+        0,
+        0,
+        0,
+        50
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 9,
+      "keyword": "클로드",
+      "category": "테크",
+      "score": 44,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": -4,
+      "streak": 2,
+      "spark": [
+        10,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        76,
+        44
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "사다리 걷어찬 클로드 근황 ㅋㅋㅋㅋㅋ",
+          "url": "https://www.dogdrip.net/740523378",
+          "source": "dogdrip"
+        },
+        {
+          "title": "클로드가 지금 욕먹는 이유.jpg",
+          "url": "https://www.dogdrip.net/740528945",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "전라도",
+      "category": "시사",
+      "score": 43,
+      "mentions": 2,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
+      "delta": -9,
+      "streak": 2,
+      "spark": [
+        100,
+        43
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 11,
+      "keyword": "대한항공",
+      "category": "자동차",
+      "score": 40,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
       "delta": -1,
-      "streak": 4,
+      "streak": 2,
+      "spark": [
+        32,
+        40
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "대한항공 내 아시아나 승무원 취급",
+          "url": "https://www.dogdrip.net/740549513",
+          "source": "dogdrip"
+        },
+        {
+          "title": "오싹오싹 대한항공 독점 시작 ㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491967",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "한동훈",
+      "category": "시사",
+      "score": 39,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": -7,
+      "streak": 5,
       "spark": [
         20,
         14,
@@ -210,219 +439,168 @@
         23,
         24,
         24,
-        45
+        45,
+        39
       ],
       "sensitive": true,
       "samples": []
-    },
-    {
-      "rank": 6,
-      "keyword": "앤트로픽",
-      "category": "테크",
-      "score": 44,
-      "mentions": 3,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": 3,
-      "streak": 2,
-      "spark": [
-        11,
-        13,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        9,
-        44
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
-          "url": "https://www.clien.net/service/board/park/19311559",
-          "source": "clien"
-        },
-        {
-          "title": "앤트로픽 창업자들 현재 상황",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491931",
-          "source": "dcinside"
-        },
-        {
-          "title": "앤트로픽 연구중단 입갤ㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491976",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "교회",
-      "category": "기타",
-      "score": 42,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        42
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "교회에서 은근히 흔하다는 모습들",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056648",
-          "source": "bobaedream"
-        },
-        {
-          "title": "은근히 교회에 흔하다는 모습들",
-          "url": "https://www.dogdrip.net/740461937",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "대한항공",
-      "category": "자동차",
-      "score": 32,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        32
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "오싹오싹 대한항공 독점 시작 ㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491967",
-          "source": "dcinside"
-        },
-        {
-          "title": "[뉴스'함'] 대한항공 상상이상 '텃세' '전 아시아나' 직원들 격분",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056681",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "한국은행",
-      "category": "시사",
-      "score": 32,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -3,
-      "streak": 2,
-      "spark": [
-        19,
-        32
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 32,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        36,
-        0,
-        51,
-        0,
-        0,
-        0,
-        0,
-        0,
-        31,
-        30,
-        0,
-        32
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 11,
-      "keyword": "연세대",
-      "category": "시사",
-      "score": 30,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        30
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
-      "keyword": "아시아나",
-      "category": "연예",
-      "score": 29,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        29
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블라인드 아시아나 조롱보고 궁금한점",
-          "url": "https://www.dogdrip.net/740539173",
-          "source": "dogdrip"
-        },
-        {
-          "title": "[뉴스'함'] 대한항공 상상이상 '텃세' '전 아시아나' 직원들 격분",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056681",
-          "source": "bobaedream"
-        }
-      ]
     },
     {
       "rank": 13,
+      "keyword": "오토바이",
+      "category": "자동차",
+      "score": 36,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        36
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 14,
+      "keyword": "한은",
+      "category": "돈",
+      "score": 33,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        33
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "한은 세종도 아니고 전라북도 가는거 알고있었냐???",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491955",
+          "source": "dcinside"
+        },
+        {
+          "title": "지방 이전한다고 한은이 흔들린다?",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056734",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "블루아카이브",
+      "category": "게임",
+      "score": 33,
+      "mentions": 7,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        32,
+        0,
+        22,
+        25,
+        26,
+        18,
+        0,
+        24,
+        21,
+        0,
+        0,
+        33
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "블루아카) 공장장님 시저스 코하루",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805663",
+          "source": "ruliweb"
+        },
+        {
+          "title": "[블루아카] 자기 인형을 본떠 만든 선생님",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805677",
+          "source": "ruliweb"
+        },
+        {
+          "title": "주인 놀래켜 주려고 대기타는 블루아카 골댕이",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805763",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "keyword": "소전2",
+      "category": "게임",
+      "score": 30,
+      "mentions": 7,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16,
+        0,
+        0,
+        0,
+        30
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "(소전2) 우중이가 내 앞 블록에 앉았어!!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805637",
+          "source": "ruliweb"
+        },
+        {
+          "title": "소전2) ??? : 아니 소전2 음악회인데 소전1 왤케 많어",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805578",
+          "source": "ruliweb"
+        },
+        {
+          "title": "소전2) 음악회 후기",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805778",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "김민석",
+      "category": "시사",
+      "score": 28,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        28
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 18,
       "keyword": "로아온",
       "category": "게임",
       "score": 27,
-      "mentions": 13,
+      "mentions": 10,
       "sources": [
         "inven"
       ],
-      "delta": -4,
-      "streak": 11,
+      "delta": -3,
+      "streak": 12,
       "spark": [
         21,
         30,
@@ -434,134 +612,212 @@
         17,
         18,
         16,
+        27,
         27
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "로아온 후기: 접고 꺼지는게 답인듯",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4392374",
+          "title": "[최종] 2026 로아온 윈터 쇼케이스 정리 — Q&A까지 다 넣은 2부 업데이트 총정리",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4393126",
           "source": "inven"
         },
         {
-          "title": "옆동네 로아온 로드맵 결과",
-          "url": "https://www.inven.co.kr/board/maple/5974/7573552",
+          "title": "로아온에서 져지메이드 코스프레하고 왔습니당",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4393929",
           "source": "inven"
         },
         {
-          "title": "로아온 홀나 입니다",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4393519",
+          "title": "로아온 개대박났는데 아직도 무지성점프공격점프공격2D플래시똥피하기국가공인사기겜 하는 애들은 뭐냐 ㅋㅋㅋㅋㅋㅋ 좀 접어라",
+          "url": "https://www.inven.co.kr/board/maple/5974/7574746",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 14,
-      "keyword": "현대차",
-      "category": "자동차",
-      "score": 19,
-      "mentions": 2,
+      "rank": 19,
+      "keyword": "버튜버",
+      "category": "연예",
+      "score": 23,
+      "mentions": 3,
       "sources": [
-        "bobaedream"
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        19
+        23
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "판매량 급감한 현대차 근황",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056667",
-          "source": "bobaedream"
+          "title": "버튜버) 눅눅한 칡촑칩",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805550",
+          "source": "ruliweb"
         },
         {
-          "title": "현대차의 중국 가격과 판매량",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056717",
-          "source": "bobaedream"
+          "title": "버튜버)빠루가 죵니 귀여운 이유가 뭘까 생각해봄",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805759",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬,버튜버) 철학은 고통에서 나온다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805770",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 15,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 18,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": -4,
-      "streak": 49,
-      "spark": [
-        34,
-        81,
-        44,
-        35,
-        100,
-        42,
-        67,
-        64,
-        95,
-        81,
-        12,
-        18
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "싱글벙글..AI에게 남편을 부자처럼 보이게 바꿔달라고 했을때",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491863",
-          "source": "dcinside"
-        },
-        {
-          "title": "싱글벙글 해외에서 칭찬받는 모두의 AI",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491883",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "keyword": "챌섭",
+      "rank": 20,
+      "keyword": "트릭컬",
       "category": "게임",
-      "score": 18,
+      "score": 23,
       "mentions": 3,
       "sources": [
-        "inven"
+        "ruliweb"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
         17,
         0,
+        15,
+        0,
+        0,
+        21,
         0,
         16,
-        19,
-        0,
-        18,
+        12,
         0,
         0,
-        0,
-        0,
-        18
+        23
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "챌섭 핫한 와중에 미안한데",
-          "url": "https://www.inven.co.kr/board/maple/5974/7573721",
+          "title": "트릭컬] 키디언 피라 떡인지 등장인물 소개.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805568",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬,버튜버) 철학은 고통에서 나온다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805770",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬] 호바치 구~ 만화.manga",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77805634",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "keyword": "앤트로픽",
+      "category": "테크",
+      "score": 21,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": -10,
+      "streak": 3,
+      "spark": [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        44,
+        21
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "앤트로픽 연구중단 입갤ㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491976",
+          "source": "dcinside"
+        },
+        {
+          "title": "앤트로픽 창업자들 현재 상황",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491931",
+          "source": "dcinside"
+        },
+        {
+          "title": "앤트로픽 주가 근황",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492052",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "keyword": "원신",
+      "category": "게임",
+      "score": 13,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        12,
+        0,
+        0,
+        13
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "원신) ??? : 뭐 어쩌라고",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77803279",
+          "source": "ruliweb"
+        },
+        {
+          "title": "원신?) 김장하는 달개화 커플",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77803903",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "keyword": "검은사막",
+      "category": "게임",
+      "score": 10,
+      "mentions": 2,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        10
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "내가 족같은 검은사막 처접는 이유",
+          "url": "https://www.inven.co.kr/board/black/3583/2029293",
           "source": "inven"
         },
         {
-          "title": "ㅇㅂ) 팡이요 챌섭 2번째 슈퍼챌린저 달성",
-          "url": "https://www.inven.co.kr/board/maple/5974/7575409",
-          "source": "inven"
-        },
-        {
-          "title": "챌섭 사냥터 현황",
-          "url": "https://www.inven.co.kr/board/maple/5974/7574802",
+          "title": "검은사막 진입장벽은 이거지",
+          "url": "https://www.inven.co.kr/board/black/3583/2029290",
           "source": "inven"
         }
       ]
