@@ -1,149 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-16T09:32:01.602Z",
-      "keywords": [
-        {
-          "keyword": "둠스데이",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 56,
-          "sensitive": false
-        },
-        {
-          "keyword": "챗GPT",
-          "rank": 3,
-          "score": 51,
-          "sensitive": false
-        },
-        {
-          "keyword": "신현송",
-          "rank": 4,
-          "score": 42,
-          "sensitive": false
-        },
-        {
-          "keyword": "아시아나",
-          "rank": 5,
-          "score": 41,
-          "sensitive": true
-        },
-        {
-          "keyword": "MCU",
-          "rank": 6,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 7,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "이삭토스트",
-          "rank": 8,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "CBS",
-          "rank": 9,
-          "score": 32,
-          "sensitive": true
-        },
-        {
-          "keyword": "FSD",
-          "rank": 10,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "크리스 햄스워스",
-          "rank": 11,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "작가",
-          "rank": 12,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 13,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "트위터",
-          "rank": 14,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 15,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "국세청",
-          "rank": 16,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "대통령",
-          "rank": 17,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "블랙보조",
-          "rank": 18,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 19,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "소전2",
-          "rank": 20,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "룬워드",
-          "rank": 21,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "G20",
-          "rank": 22,
-          "score": 10,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 23,
-          "score": 6,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-16T11:31:51.705Z",
       "keywords": [
         {
@@ -7280,6 +7137,149 @@
           "keyword": "미국",
           "rank": 25,
           "score": 9,
+          "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-20T03:31:50.873Z",
+      "keywords": [
+        {
+          "keyword": "이재명",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 81,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 3,
+          "score": 56,
+          "sensitive": false
+        },
+        {
+          "keyword": "롯데",
+          "rank": 4,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 5,
+          "score": 30,
+          "sensitive": true
+        },
+        {
+          "keyword": "사법부",
+          "rank": 6,
+          "score": 30,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 7,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "샹치",
+          "rank": 8,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "검머외",
+          "rank": 9,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "고대 총학",
+          "rank": 10,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "금강선",
+          "rank": 11,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 12,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 13,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 14,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 15,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "네타냐후",
+          "rank": 16,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "로아온",
+          "rank": 17,
+          "score": 18,
+          "sensitive": false
+        },
+        {
+          "keyword": "마블",
+          "rank": 18,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "백종원",
+          "rank": 19,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 20,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "원신",
+          "rank": 21,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 22,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 23,
+          "score": 10,
           "sensitive": true
         }
       ]
