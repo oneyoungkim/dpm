@@ -1,125 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-16T23:32:07.857Z",
-      "keywords": [
-        {
-          "keyword": "이재명",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 79,
-          "sensitive": false
-        },
-        {
-          "keyword": "둠스데이",
-          "rank": 3,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 4,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "오바마",
-          "rank": 5,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "MCU",
-          "rank": 6,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 7,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "도깨비",
-          "rank": 8,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "정청래",
-          "rank": 9,
-          "score": 20,
-          "sensitive": true
-        },
-        {
-          "keyword": "방이동",
-          "rank": 10,
-          "score": 16,
-          "sensitive": false
-        },
-        {
-          "keyword": "LA 한인타운",
-          "rank": 11,
-          "score": 12,
-          "sensitive": true
-        },
-        {
-          "keyword": "메카닉",
-          "rank": 12,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "김민석",
-          "rank": 13,
-          "score": 11,
-          "sensitive": true
-        },
-        {
-          "keyword": "아시아나항공",
-          "rank": 14,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "한동훈",
-          "rank": 15,
-          "score": 10,
-          "sensitive": true
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 16,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "룬워드",
-          "rank": 17,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "제미나이",
-          "rank": 18,
-          "score": 7,
-          "sensitive": false
-        },
-        {
-          "keyword": "수수",
-          "rank": 19,
-          "score": 7,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-17T01:31:56.186Z",
       "keywords": [
         {
@@ -7034,6 +6915,161 @@
           "keyword": "블루아카이브",
           "rank": 20,
           "score": 13,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-20T19:31:45.504Z",
+      "keywords": [
+        {
+          "keyword": "클로드",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 2,
+          "score": 81,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 3,
+          "score": 73,
+          "sensitive": true
+        },
+        {
+          "keyword": "한국은행",
+          "rank": 4,
+          "score": 72,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 5,
+          "score": 55,
+          "sensitive": false
+        },
+        {
+          "keyword": "리센느",
+          "rank": 6,
+          "score": 55,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 7,
+          "score": 54,
+          "sensitive": true
+        },
+        {
+          "keyword": "연애의 조건",
+          "rank": 8,
+          "score": 42,
+          "sensitive": false
+        },
+        {
+          "keyword": "총학생회",
+          "rank": 9,
+          "score": 39,
+          "sensitive": false
+        },
+        {
+          "keyword": "닥터둠",
+          "rank": 10,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 11,
+          "score": 31,
+          "sensitive": false
+        },
+        {
+          "keyword": "고려대",
+          "rank": 12,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 13,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 14,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 15,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "AI",
+          "rank": 16,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "원신",
+          "rank": 17,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "메포",
+          "rank": 18,
+          "score": 23,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 19,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 20,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "청와대",
+          "rank": 21,
+          "score": 19,
+          "sensitive": true
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 22,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 23,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "사우나",
+          "rank": 24,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "엔비디아",
+          "rank": 25,
+          "score": 14,
           "sensitive": false
         }
       ]
