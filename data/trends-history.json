@@ -1,119 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-16T07:31:54.908Z",
-      "keywords": [
-        {
-          "keyword": "둠스데이",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 2,
-          "score": 52,
-          "sensitive": true
-        },
-        {
-          "keyword": "부동산",
-          "rank": 3,
-          "score": 49,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 4,
-          "score": 34,
-          "sensitive": true
-        },
-        {
-          "keyword": "아시아나",
-          "rank": 5,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "집값",
-          "rank": 6,
-          "score": 30,
-          "sensitive": false
-        },
-        {
-          "keyword": "크리스 햄스워스",
-          "rank": 7,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "뉴욕",
-          "rank": 8,
-          "score": 26,
-          "sensitive": true
-        },
-        {
-          "keyword": "내한",
-          "rank": 9,
-          "score": 26,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 10,
-          "score": 24,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 11,
-          "score": 23,
-          "sensitive": false
-        },
-        {
-          "keyword": "금리",
-          "rank": 12,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 13,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "G20",
-          "rank": 14,
-          "score": 14,
-          "sensitive": true
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 15,
-          "score": 13,
-          "sensitive": true
-        },
-        {
-          "keyword": "어벤져스",
-          "rank": 16,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "챗GPT",
-          "rank": 17,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 18,
-          "score": 6,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-16T09:32:01.602Z",
       "keywords": [
         {
@@ -7239,6 +7126,161 @@
           "rank": 20,
           "score": 9,
           "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-20T03:20:45.456Z",
+      "keywords": [
+        {
+          "keyword": "이재명",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 2,
+          "score": 95,
+          "sensitive": false
+        },
+        {
+          "keyword": "검머외",
+          "rank": 3,
+          "score": 38,
+          "sensitive": false
+        },
+        {
+          "keyword": "유당불내증",
+          "rank": 4,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "싼타페",
+          "rank": 5,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 6,
+          "score": 31,
+          "sensitive": true
+        },
+        {
+          "keyword": "한국영화",
+          "rank": 7,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 8,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 9,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "어벤져스",
+          "rank": 10,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "금강선",
+          "rank": 11,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 12,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 13,
+          "score": 23,
+          "sensitive": true
+        },
+        {
+          "keyword": "MCU",
+          "rank": 14,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "로스트아크",
+          "rank": 15,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "마블",
+          "rank": 16,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "로아온",
+          "rank": 17,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 18,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "소전2",
+          "rank": 19,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 20,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "슈퍼챌린저",
+          "rank": 21,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "트럼프",
+          "rank": 22,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "정청래",
+          "rank": 23,
+          "score": 10,
+          "sensitive": true
+        },
+        {
+          "keyword": "원신",
+          "rank": 24,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 25,
+          "score": 9,
+          "sensitive": true
         }
       ]
     }
