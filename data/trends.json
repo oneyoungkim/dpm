@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:31:49.871Z",
+  "generatedAt": "2026-12-20T01:32:15.117Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,8 +19,8 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 61,
-      "ok": true
+      "posts": 0,
+      "ok": false
     },
     {
       "id": "bobaedream",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 22,
+      "posts": 24,
       "ok": true
     }
   ],
@@ -57,16 +57,15 @@
       "keyword": "조희대",
       "category": "시사",
       "score": 100,
-      "mentions": 6,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
-      "delta": 2,
-      "streak": 14,
+      "delta": 0,
+      "streak": 15,
       "spark": [
-        15,
         91,
         71,
         67,
@@ -77,6 +76,7 @@
         62,
         57,
         48,
+        100,
         100
       ],
       "sensitive": true,
@@ -86,17 +86,16 @@
       "rank": 2,
       "keyword": "AI",
       "category": "테크",
-      "score": 67,
+      "score": 64,
       "mentions": 3,
       "sources": [
+        "bobaedream",
         "clien",
-        "dcinside",
         "dogdrip"
       ],
-      "delta": 1,
-      "streak": 47,
+      "delta": 0,
+      "streak": 48,
       "spark": [
-        60,
         100,
         75,
         42,
@@ -107,7 +106,8 @@
         35,
         100,
         42,
-        67
+        67,
+        64
       ],
       "sensitive": false,
       "samples": [
@@ -117,77 +117,25 @@
           "source": "dogdrip"
         },
         {
-          "title": "멍청했던 ai 가 진짜 많이 발전했네요.",
-          "url": "https://www.clien.net/service/board/park/19311269",
+          "title": "ai가 위험하다고 얘기하는 석학들을 볼 때마다 느끼는 것은",
+          "url": "https://www.clien.net/service/board/park/19311310",
           "source": "clien"
-        },
-        {
-          "title": "화들짝. 디시인사이드 인공지능 도입. 역사속으로 사라지는 알바들 ㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491619",
-          "source": "dcinside"
         }
       ]
     },
     {
       "rank": 3,
-      "keyword": "로스트아크",
-      "category": "게임",
-      "score": 45,
-      "mentions": 15,
-      "sources": [
-        "inven",
-        "ruliweb"
-      ],
-      "delta": 5,
-      "streak": 19,
-      "spark": [
-        47,
-        76,
-        91,
-        79,
-        100,
-        100,
-        67,
-        92,
-        43,
-        28,
-        25,
-        45
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "(정리본) 2026-12-19 로스트아크 2026 WINTER SHOWCASE",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4389817",
-          "source": "inven"
-        },
-        {
-          "title": "로아)큐브 상자!!!",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796327",
-          "source": "ruliweb"
-        },
-        {
-          "title": "ㅇㅂ) 다주: 제가 마지막에 로아를 접었던건",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4389576",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "keyword": "이재명",
       "category": "시사",
-      "score": 43,
+      "score": 46,
       "mentions": 4,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
-      "delta": -3,
-      "streak": 5,
+      "delta": 1,
+      "streak": 6,
       "spark": [
-        58,
-        0,
         100,
         100,
         60,
@@ -197,115 +145,205 @@
         54,
         97,
         100,
-        43
+        43,
+        46
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 5,
-      "keyword": "지방이전",
-      "category": "시사",
-      "score": 36,
-      "mentions": 3,
+      "rank": 4,
+      "keyword": "유당불내증",
+      "category": "기타",
+      "score": 37,
+      "mentions": 2,
       "sources": [
-        "clien"
+        "bobaedream",
+        "dogdrip"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        34,
-        0,
-        0,
-        0,
-        0,
-        0,
-        36
+        37
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "한국은행 지방이전해도 얻는 이득이 없어요",
-          "url": "https://www.clien.net/service/board/park/19311262",
+          "title": "유당불내증을 극복해낸 친구",
+          "url": "https://www.dogdrip.net/740421856",
+          "source": "dogdrip"
+        },
+        {
+          "title": "유당불내증을 극복해 낸 친구",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056646",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "미국",
+      "category": "시사",
+      "score": 37,
+      "mentions": 5,
+      "sources": [
+        "clien",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 15,
+      "streak": 2,
+      "spark": [
+        7,
+        8,
+        0,
+        14,
+        0,
+        0,
+        0,
+        11,
+        37
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "요즘 미국 빅테크 개발자 현실ㄷㄷㄷ",
+          "url": "https://www.clien.net/service/board/park/19311287",
           "source": "clien"
         },
         {
-          "title": "??? : 한은 지방 이전 누칼협? 너 없어도 들어갈 사람 많아요",
-          "url": "https://www.clien.net/service/board/park/19311244",
+          "title": "미국 딜교 레전드",
+          "url": "https://www.dogdrip.net/740415157",
+          "source": "dogdrip"
+        },
+        {
+          "title": "반도체 241 조 미국에 투자하고, 협박은 협박대로 당하고,",
+          "url": "https://www.clien.net/service/board/park/19311286",
           "source": "clien"
         }
       ]
     },
     {
       "rank": 6,
-      "keyword": "리센느",
-      "category": "연예",
-      "score": 25,
-      "mentions": 2,
+      "keyword": "검머외",
+      "category": "시사",
+      "score": 35,
+      "mentions": 3,
       "sources": [
-        "clien",
-        "dcinside"
+        "bobaedream",
+        "dogdrip"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 8,
+      "streak": 2,
       "spark": [
-        25
+        14,
+        35
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "[리센느] 안원잘부 달력이 왔습니다.",
-          "url": "https://www.clien.net/service/board/park/19311261",
-          "source": "clien"
+          "title": "65세 이상 검머외들 한국 국적회복 신청 이유",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056647",
+          "source": "bobaedream"
         },
         {
-          "title": "리센느 원이가 자기 이름을 싫어하는.. 이유 ..jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491793",
-          "source": "dcinside"
+          "title": "나이들어 돌아오는 검머외 특",
+          "url": "https://www.dogdrip.net/740373630",
+          "source": "dogdrip"
+        },
+        {
+          "title": "코로나때 검머외들이 한국정부에 청원했던 것",
+          "url": "https://www.dogdrip.net/740448981",
+          "source": "dogdrip"
         }
       ]
     },
     {
       "rank": 7,
-      "keyword": "고려대",
+      "keyword": "탄핵",
       "category": "시사",
-      "score": 25,
+      "score": 33,
       "mentions": 2,
       "sources": [
-        "bobaedream",
-        "dcinside"
+        "clien"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        100,
+        54,
+        0,
+        0,
+        0,
+        53,
         0,
         0,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        25
+        33
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 8,
-      "keyword": "둠스데이",
+      "keyword": "한국영화",
       "category": "연예",
-      "score": 23,
-      "mentions": 3,
+      "score": 32,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        32
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "이동진이 <호프>를 올해 최고의 한국영화 2위로 뽑은 이유...jpg",
+          "url": "https://www.dogdrip.net/740426799",
+          "source": "dogdrip"
+        },
+        {
+          "title": "연말 둠스데이 마저 벌벌떨 신작 한국영화 3대장 근황.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491818",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "장관",
+      "category": "시사",
+      "score": 30,
+      "mentions": 2,
       "sources": [
         "bobaedream",
         "dcinside"
       ],
-      "delta": -4,
-      "streak": 11,
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        30
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 10,
+      "keyword": "둠스데이",
+      "category": "연예",
+      "score": 29,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": -1,
+      "streak": 12,
       "spark": [
         42,
         62,
@@ -317,112 +355,110 @@
         100,
         81,
         83,
-        23
+        23,
+        29
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "어벤저스 둠스데이 관람후기",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056631",
-          "source": "bobaedream"
-        },
-        {
-          "title": "둠스데이 짤 요약.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491641",
-          "source": "dcinside"
+          "title": "둠스데이 평가가 처박는데 가장큰이유",
+          "url": "https://www.dogdrip.net/740431690",
+          "source": "dogdrip"
         },
         {
           "title": "싱글벙글 어벤져스 둠스데이를 본 흑인들 반응",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491771",
           "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "명조",
-      "category": "게임",
-      "score": 21,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[명조] 신 연방을 찾아서, 안나 일러스트",
-          "url": "https://bbs.ruliweb.com/best/board/300001/read/2368810",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "keyword": "트릭컬",
-      "category": "게임",
-      "score": 21,
-      "mentions": 3,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        25,
-        15,
-        15,
-        0,
-        8,
-        17,
-        0,
-        15,
-        0,
-        0,
-        21
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "아니 뭐 누가 트릭컬 팬아트 그려달라고했나;;;",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77799054",
-          "source": "ruliweb"
         },
         {
-          "title": "트릭컬 팬아트 레전드는 이거지",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77799069",
-          "source": "ruliweb"
-        },
-        {
-          "title": "트릭컬] 에모이한 앨리아스 만화.manga",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77799251",
-          "source": "ruliweb"
+          "title": "연말 둠스데이 마저 벌벌떨 신작 한국영화 3대장 근황.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491818",
+          "source": "dcinside"
         }
       ]
     },
     {
       "rank": 11,
+      "keyword": "고려대",
+      "category": "시사",
+      "score": 26,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": -4,
+      "streak": 2,
+      "spark": [
+        25,
+        26
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 12,
+      "keyword": "로스트아크",
+      "category": "게임",
+      "score": 25,
+      "mentions": 17,
+      "sources": [
+        "inven"
+      ],
+      "delta": -5,
+      "streak": 20,
+      "spark": [
+        76,
+        91,
+        79,
+        100,
+        100,
+        67,
+        92,
+        43,
+        28,
+        25,
+        45,
+        25
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "(정리본) 2026-12-19 로스트아크 2026 WINTER SHOWCASE",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4389817",
+          "source": "inven"
+        },
+        {
+          "title": "진짜 로아 인벤은 벽느껴지네",
+          "url": "https://www.inven.co.kr/board/maple/5974/7573161",
+          "source": "inven"
+        },
+        {
+          "title": "ㅇㅂ) 다주: 제가 마지막에 로아를 접었던건",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4389576",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 13,
       "keyword": "로아온",
       "category": "게임",
-      "score": 19,
-      "mentions": 6,
+      "score": 20,
+      "mentions": 7,
       "sources": [
         "inven"
       ],
       "delta": 0,
-      "streak": 6,
+      "streak": 7,
       "spark": [
         21,
         30,
         17,
         18,
         22,
-        19
+        19,
+        20
       ],
       "sensitive": false,
       "samples": [
@@ -432,19 +468,19 @@
           "source": "inven"
         },
         {
-          "title": "오늘 로아온이 성공해야 하는 이유",
-          "url": "https://www.inven.co.kr/board/maple/5974/7570966",
+          "title": "[최종] 2026 로아온 윈터 쇼케이스 정리 — Q&A까지 다 넣은 2부 업데이트 총정리",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4393126",
           "source": "inven"
         },
         {
-          "title": "[최종] 2026 로아온 윈터 쇼케이스 정리 — Q&A까지 다 넣은 2부 업데이트 총정리",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4393126",
+          "title": "로아온 4구역 오른쪽 뒷쪽 앉은 사람 보씨오",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4392676",
           "source": "inven"
         }
       ]
     },
     {
-      "rank": 12,
+      "rank": 14,
       "keyword": "다주",
       "category": "게임",
       "score": 19,
@@ -452,14 +488,15 @@
       "sources": [
         "inven"
       ],
-      "delta": 1,
-      "streak": 8,
+      "delta": 0,
+      "streak": 9,
       "spark": [
         10,
         14,
         20,
         26,
         16,
+        19,
         19,
         19,
         19
@@ -484,8 +521,8 @@
       ]
     },
     {
-      "rank": 13,
-      "keyword": "챌섭",
+      "rank": 15,
+      "keyword": "정지",
       "category": "게임",
       "score": 18,
       "mentions": 4,
@@ -496,109 +533,26 @@
       "streak": 1,
       "spark": [
         22,
-        16,
-        16,
-        9,
         17,
         0,
-        0,
-        16,
-        19,
-        0,
         18
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "챌섭 시즌5 슈퍼챌린저 1등 달성",
-          "url": "https://www.inven.co.kr/board/maple/5974/7573252",
+          "title": "정지 답변 겁나 단호하네 ㅋㅋ",
+          "url": "https://www.inven.co.kr/board/maple/5974/7571524",
           "source": "inven"
         },
         {
-          "title": "챌섭 핫한 와중에 미안한데",
-          "url": "https://www.inven.co.kr/board/maple/5974/7573721",
+          "title": "“ 정지 정지. 움직이면 쏜다. ”",
+          "url": "https://www.inven.co.kr/board/maple/5974/7572120",
           "source": "inven"
         },
         {
-          "title": "★★★챌섭 아델,아란,호영 필독!!!!!!!!!★★★",
-          "url": "https://www.inven.co.kr/board/maple/5974/7570750",
+          "title": "역시 다계정들이 1년 정지 맞았네 ㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/maple/5974/7571005",
           "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "keyword": "블루아카이브",
-      "category": "게임",
-      "score": 18,
-      "mentions": 3,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": -5,
-      "streak": 4,
-      "spark": [
-        29,
-        11,
-        13,
-        10,
-        25,
-        32,
-        0,
-        22,
-        25,
-        26,
-        18
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블루아카) 새롭게 다시 태어나는 호시노",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77799114",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블아) 코하루",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77799050",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카) 높은신분들 드레스",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77799242",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "keyword": "검머외",
-      "category": "시사",
-      "score": 14,
-      "mentions": 3,
-      "sources": [
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        14
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "나이들어 돌아오는 검머외 특",
-          "url": "https://www.dogdrip.net/740373630",
-          "source": "dogdrip"
-        },
-        {
-          "title": "한국 입국 금지 당해서 분노한 검머외",
-          "url": "https://www.dogdrip.net/740447761",
-          "source": "dogdrip"
-        },
-        {
-          "title": "코로나때 검머외들이 한국정부에 청원했던 것",
-          "url": "https://www.dogdrip.net/740448981",
-          "source": "dogdrip"
         }
       ]
     },
@@ -606,15 +560,14 @@
       "rank": 16,
       "keyword": "트럼프",
       "category": "시사",
-      "score": 14,
+      "score": 15,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
-        13,
         19,
         42,
         71,
@@ -625,7 +578,8 @@
         0,
         0,
         0,
-        14
+        14,
+        15
       ],
       "sensitive": true,
       "samples": []
@@ -634,13 +588,13 @@
       "rank": 17,
       "keyword": "쇼케이스",
       "category": "게임",
-      "score": 13,
+      "score": 14,
       "mentions": 4,
       "sources": [
         "inven"
       ],
-      "delta": -2,
-      "streak": 2,
+      "delta": 2,
+      "streak": 3,
       "spark": [
         11,
         14,
@@ -648,7 +602,8 @@
         0,
         0,
         17,
-        13
+        13,
+        14
       ],
       "sensitive": false,
       "samples": [
@@ -671,95 +626,15 @@
     },
     {
       "rank": 18,
-      "keyword": "한동훈",
-      "category": "시사",
-      "score": 13,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": -4,
-      "streak": 5,
-      "spark": [
-        20,
-        14,
-        19,
-        17,
-        13
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 19,
-      "keyword": "메이플스토리",
-      "category": "게임",
-      "score": 13,
-      "mentions": 2,
-      "sources": [
-        "inven"
-      ],
-      "delta": -1,
-      "streak": 3,
-      "spark": [
-        11,
-        14,
-        0,
-        0,
-        33,
-        13,
-        13
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "로아 개떡상 했는데 메이플은 뭐 하는거임?",
-          "url": "https://www.inven.co.kr/board/maple/5974/7572705",
-          "source": "inven"
-        },
-        {
-          "title": "메이플 이벤트 보고오니까 겁나 비교되네 진짜",
-          "url": "https://www.inven.co.kr/board/black/3583/2029248",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 20,
-      "keyword": "미국",
+      "keyword": "정청래",
       "category": "시사",
       "score": 11,
       "mentions": 2,
       "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        7,
-        8,
-        0,
-        14,
-        0,
-        0,
-        0,
-        11
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 21,
-      "keyword": "정청래",
-      "category": "시사",
-      "score": 10,
-      "mentions": 2,
-      "sources": [
         "bobaedream"
       ],
-      "delta": -1,
-      "streak": 4,
+      "delta": 3,
+      "streak": 5,
       "spark": [
         13,
         0,
@@ -767,10 +642,67 @@
         11,
         12,
         11,
+        10,
+        11
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 19,
+      "keyword": "중국",
+      "category": "시사",
+      "score": 10,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        18,
+        6,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         10
       ],
       "sensitive": true,
       "samples": []
+    },
+    {
+      "rank": 20,
+      "keyword": "포켓몬",
+      "category": "게임",
+      "score": 9,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        9
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "포켓몬 닮은 '포도 줄기' 2600만원에 낙찰",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491801",
+          "source": "dcinside"
+        },
+        {
+          "title": "포켓몬 화석 박물관",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491783",
+          "source": "dcinside"
+        }
+      ]
     }
   ],
   "fmkoreaSearch": null
