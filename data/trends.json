@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:31:51.722Z",
+  "generatedAt": "2026-12-21T05:31:54.276Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,8 +19,8 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 63,
-      "ok": true
+      "posts": 0,
+      "ok": false
     },
     {
       "id": "bobaedream",
@@ -40,318 +40,60 @@
       "id": "dogdrip",
       "name": "개드립",
       "url": "https://www.dogdrip.net/dogdrip?sort_index=popular",
-      "posts": 40,
+      "posts": 39,
       "ok": true
     },
     {
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 12,
+      "posts": 21,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "category": "테크",
+      "keyword": "조희대",
+      "category": "시사",
       "score": 100,
-      "mentions": 6,
+      "mentions": 4,
       "sources": [
-        "dogdrip",
-        "ruliweb"
+        "bobaedream",
+        "clien"
       ],
-      "delta": 0,
-      "streak": 49,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        81,
-        12,
-        18,
-        82,
-        100,
-        100,
-        20,
-        25,
-        100,
-        62,
-        100,
+        71,
+        0,
+        58,
+        0,
+        60,
+        65,
+        28,
+        17,
+        87,
+        49,
+        0,
         100
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "ai로 애들 공부시킨다는 디시인.jpg",
-          "url": "https://www.dogdrip.net/740611731",
-          "source": "dogdrip"
-        },
-        {
-          "title": "AI 딸깍으로 정보글인척하는 쓰레기들 특징",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77811726",
-          "source": "ruliweb"
-        },
-        {
-          "title": "AI에게 바라는 것 하나",
-          "url": "https://www.dogdrip.net/740577836",
-          "source": "dogdrip"
-        }
-      ]
+      "sensitive": true,
+      "samples": []
     },
     {
       "rank": 2,
-      "keyword": "둠스데이",
-      "category": "연예",
-      "score": 81,
-      "mentions": 4,
-      "sources": [
-        "dogdrip",
-        "ruliweb"
-      ],
-      "delta": 0,
-      "streak": 9,
-      "spark": [
-        56,
-        23,
-        0,
-        99,
-        72,
-        23,
-        63,
-        81,
-        58,
-        100,
-        84,
-        81
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "어벤져스: 둠스데이 3시간 45분 버전 논의중 ㄷㄷ",
-          "url": "https://www.dogdrip.net/740597993",
-          "source": "dogdrip"
-        },
-        {
-          "title": "MCU) 멀티버스 사가부터 둠스데이까지 가장 큰 실패 원인들",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77811676",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU) 둠스데이 일본쪽 반응 요약",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77811814",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "장나라",
-      "category": "연예",
-      "score": 80,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": 1,
-      "streak": 3,
-      "spark": [
-        58,
-        54,
-        80
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "누적 기부액 200억이 넘은 장나라가 25년째 살고 있는 집..jpg",
-          "url": "https://www.dogdrip.net/740572012",
-          "source": "dogdrip"
-        },
-        {
-          "title": "장나라 주담대 23년만에 완납한 이유",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056799",
-          "source": "bobaedream"
-        },
-        {
-          "title": "누적 기부 200억인 장나라가 25년째 살고 있는 집",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056863",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "keyword": "청와대",
-      "category": "시사",
-      "score": 68,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        12,
-        16,
-        19,
-        13,
-        0,
-        0,
-        68
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 5,
-      "keyword": "부동산",
-      "category": "돈",
-      "score": 55,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        55
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "부동산 이제 하락한다 기도하는데",
-          "url": "https://www.clien.net/service/board/park/19311933",
-          "source": "clien"
-        },
-        {
-          "title": "지금와서는 부동산 어떻게 폭락시켜내도 문젭니다",
-          "url": "https://www.clien.net/service/board/park/19311953",
-          "source": "clien"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "이대호",
-      "category": "야구",
-      "score": 54,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        54
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "전직 야구 기자, \"이대호 안정환은 참 쓰레기처럼 살고 있다\"",
-          "url": "https://www.dogdrip.net/740586116",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "안원잘부",
-      "category": "연예",
-      "score": 50,
-      "mentions": 4,
-      "sources": [
-        "dogdrip"
-      ],
-      "delta": 0,
-      "streak": 4,
-      "spark": [
-        50,
-        41,
-        40,
-        50
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "안원잘부 한짤요약.jpg",
-          "url": "https://www.dogdrip.net/740588898",
-          "source": "dogdrip"
-        },
-        {
-          "title": "인스타) 안원잘부 긴급 회동",
-          "url": "https://www.dogdrip.net/740624810",
-          "source": "dogdrip"
-        },
-        {
-          "title": "이미 이렇게 될걸 예상했던 안원잘부 윤성원 PD",
-          "url": "https://www.dogdrip.net/740586214",
-          "source": "dogdrip"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "김민석",
-      "category": "시사",
-      "score": 38,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        28,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        38
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 9,
-      "keyword": "메이플스토리",
-      "category": "게임",
-      "score": 34,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        34
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "로아랑 메이플은 확실히 감성의 결이 다른 게",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492387",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "keyword": "이재명",
       "category": "시사",
-      "score": 33,
-      "mentions": 4,
+      "score": 98,
+      "mentions": 5,
       "sources": [
-        "bobaedream"
+        "bobaedream",
+        "clien"
       ],
-      "delta": -7,
-      "streak": 7,
+      "delta": 8,
+      "streak": 8,
       "spark": [
-        100,
         100,
         49,
         64,
@@ -362,96 +104,246 @@
         48,
         62,
         60,
-        33
+        33,
+        98
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 11,
-      "keyword": "MCU",
-      "category": "연예",
-      "score": 30,
+      "rank": 3,
+      "keyword": "탄핵",
+      "category": "시사",
+      "score": 93,
       "mentions": 3,
       "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        24,
-        0,
-        0,
-        0,
-        34,
-        31,
-        31,
-        31,
-        0,
-        18,
-        0,
-        30
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "MCU) 멀티버스 사가부터 둠스데이까지 가장 큰 실패 원인들",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77811676",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU) 둠스데이 일본쪽 반응 요약",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77811814",
-          "source": "ruliweb"
-        },
-        {
-          "title": "MCU) (스포) 감독 발언중에 이것만큼은 이해가 안되던게",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77811465",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "keyword": "페이커",
-      "category": "게임",
-      "score": 24,
-      "mentions": 2,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "냉장고를 부탁해 페이커편 무조건 있을 것 같은 주제",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77811643",
-          "source": "ruliweb"
-        },
-        {
-          "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
-          "url": "https://bbs.ruliweb.com/best/board/300446/read/3840014",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "keyword": "한동훈",
-      "category": "시사",
-      "score": 18,
-      "mentions": 2,
-      "sources": [
+        "clien",
         "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        24,
+        79,
+        0,
+        0,
+        64,
+        0,
+        26,
+        70,
+        0,
+        0,
+        93
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 4,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 65,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": -3,
+      "streak": 49,
+      "spark": [
+        12,
+        18,
+        82,
+        100,
+        100,
+        20,
+        25,
+        100,
+        62,
+        100,
+        100,
+        65
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 5,
+      "keyword": "판사",
+      "category": "시사",
+      "score": 53,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        53
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 6,
+      "keyword": "성심당",
+      "category": "연예",
+      "score": 50,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        50
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "성심당 다 거품이라는 대전사람",
+          "url": "https://www.dogdrip.net/740614732",
+          "source": "dogdrip"
+        },
+        {
+          "title": "대전 엔비디아 성심당학과 인기♡",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056895",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "조니소말리",
+      "category": "연예",
+      "score": 45,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        45
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "의외로 아직도 한국에 있는 조니소말리 근황.",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056911",
+          "source": "bobaedream"
+        },
+        {
+          "title": "조니 소말리 도와줬던 한국인 레전드",
+          "url": "https://www.dogdrip.net/740655277",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "이대호",
+      "category": "야구",
+      "score": 41,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": 2,
+      "streak": 2,
+      "spark": [
+        54,
+        41
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "전직 야구기자의 이대호 안정환 저격",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056918",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "안원잘부",
+      "category": "연예",
+      "score": 41,
+      "mentions": 3,
+      "sources": [
+        "dogdrip"
+      ],
+      "delta": 2,
+      "streak": 5,
+      "spark": [
+        50,
+        41,
+        40,
+        50,
+        41
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "인스타) 안원잘부 긴급 회동",
+          "url": "https://www.dogdrip.net/740624810",
+          "source": "dogdrip"
+        },
+        {
+          "title": "안원잘부 피디랑 대표가 오전동안 해명한 것들",
+          "url": "https://www.dogdrip.net/740652469",
+          "source": "dogdrip"
+        },
+        {
+          "title": "현시각 안원잘부 근황",
+          "url": "https://www.dogdrip.net/740603744",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "코스피",
+      "category": "돈",
+      "score": 36,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        36
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "코스피 6000정도로만 올라가도..",
+          "url": "https://www.clien.net/service/board/park/19312023",
+          "source": "clien"
+        },
+        {
+          "title": "코스피는 오전에 오락가락하더니 오후에는 잘 오르는군요",
+          "url": "https://www.clien.net/service/board/park/19312009",
+          "source": "clien"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "한동훈",
+      "category": "시사",
+      "score": 33,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": 2,
+      "streak": 2,
+      "spark": [
         24,
         45,
         39,
@@ -462,22 +354,63 @@
         0,
         36,
         0,
-        18
+        18,
+        33
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 14,
+      "rank": 12,
+      "keyword": "오픈AI",
+      "category": "테크",
+      "score": 19,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": 5,
+      "streak": 2,
+      "spark": [
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        19
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "전 오픈AI 직원 : \"이번 일은 정렬에서의 엄청난 승리\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492472",
+          "source": "dcinside"
+        },
+        {
+          "title": "오픈ai: 입 안떠벌리고 조용히 정렬 연구 성공에 다가감 / 앤트로픽:",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492434",
+          "source": "dcinside"
+        },
+        {
+          "title": "속보) 前 오픈AI 레드팀 직원 트윗 ON",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492526",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 13,
       "keyword": "UFC",
       "category": "격투기",
-      "score": 17,
+      "score": 18,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 3,
+      "streak": 2,
       "spark": [
         13,
         11,
@@ -486,7 +419,8 @@
         0,
         0,
         0,
-        17
+        17,
+        18
       ],
       "sensitive": false,
       "samples": [
@@ -503,69 +437,7 @@
       ]
     },
     {
-      "rank": 15,
-      "keyword": "정청래",
-      "category": "시사",
-      "score": 17,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": -1,
-      "streak": 2,
-      "spark": [
-        10,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17,
-        22,
-        10,
-        0,
-        21,
-        17
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 16,
-      "keyword": "오픈AI",
-      "category": "테크",
-      "score": 16,
-      "mentions": 2,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        11,
-        0,
-        0,
-        0,
-        0,
-        0,
-        16
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "전 오픈AI 직원 : \"이번 일은 정렬에서의 엄청난 승리\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492472",
-          "source": "dcinside"
-        },
-        {
-          "title": "오픈ai: 입 안떠벌리고 조용히 정렬 연구 성공에 다가감 / 앤트로픽:",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492434",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "keyword": "앤트로픽",
       "category": "테크",
       "score": 13,
@@ -573,8 +445,8 @@
       "sources": [
         "dcinside"
       ],
-      "delta": 0,
-      "streak": 2,
+      "delta": 4,
+      "streak": 3,
       "spark": [
         9,
         44,
@@ -586,6 +458,7 @@
         0,
         0,
         18,
+        13,
         13
       ],
       "sensitive": false,
@@ -601,6 +474,34 @@
           "source": "dcinside"
         }
       ]
+    },
+    {
+      "rank": 15,
+      "keyword": "미국",
+      "category": "시사",
+      "score": 6,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        25,
+        0,
+        0,
+        6
+      ],
+      "sensitive": true,
+      "samples": []
     }
   ],
   "fmkoreaSearch": null
