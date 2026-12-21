@@ -1,203 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-17T07:31:56.776Z",
-      "keywords": [
-        {
-          "keyword": "둠스데이",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 55,
-          "sensitive": false
-        },
-        {
-          "keyword": "대한항공",
-          "rank": 3,
-          "score": 50,
-          "sensitive": false
-        },
-        {
-          "keyword": "대통령",
-          "rank": 4,
-          "score": 39,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 5,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "정부",
-          "rank": 6,
-          "score": 28,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주당",
-          "rank": 7,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "근저당",
-          "rank": 8,
-          "score": 25,
-          "sensitive": false
-        },
-        {
-          "keyword": "천룡인",
-          "rank": 9,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "아스트라",
-          "rank": 10,
-          "score": 23,
-          "sensitive": true
-        },
-        {
-          "keyword": "홍대 클럽",
-          "rank": 11,
-          "score": 22,
-          "sensitive": true
-        },
-        {
-          "keyword": "암컷아저씨",
-          "rank": 12,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "탈라리코",
-          "rank": 13,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "반도체 기술",
-          "rank": 14,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "국힘",
-          "rank": 15,
-          "score": 21,
-          "sensitive": true
-        },
-        {
-          "keyword": "비행기",
-          "rank": 16,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "닥터둠",
-          "rank": 17,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "이상민",
-          "rank": 18,
-          "score": 17,
-          "sensitive": true
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 19,
-          "score": 16,
-          "sensitive": true
-        },
-        {
-          "keyword": "메카닉",
-          "rank": 20,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 21,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "세계최초",
-          "rank": 22,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "빽다방",
-          "rank": 23,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "블루아카이브",
-          "rank": 24,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 25,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "블랙보조",
-          "rank": 26,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "소전2",
-          "rank": 27,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "말딸",
-          "rank": 28,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 29,
-          "score": 9,
-          "sensitive": false
-        },
-        {
-          "keyword": "건담",
-          "rank": 30,
-          "score": 8,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본인",
-          "rank": 31,
-          "score": 7,
-          "sensitive": true
-        },
-        {
-          "keyword": "중국",
-          "rank": 32,
-          "score": 3,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-17T09:31:49.231Z",
       "keywords": [
         {
@@ -6961,6 +6764,113 @@
         {
           "keyword": "니케",
           "rank": 24,
+          "score": 13,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-21T03:31:51.722Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 2,
+          "score": 81,
+          "sensitive": false
+        },
+        {
+          "keyword": "장나라",
+          "rank": 3,
+          "score": 80,
+          "sensitive": false
+        },
+        {
+          "keyword": "청와대",
+          "rank": 4,
+          "score": 68,
+          "sensitive": true
+        },
+        {
+          "keyword": "부동산",
+          "rank": 5,
+          "score": 55,
+          "sensitive": false
+        },
+        {
+          "keyword": "이대호",
+          "rank": 6,
+          "score": 54,
+          "sensitive": false
+        },
+        {
+          "keyword": "안원잘부",
+          "rank": 7,
+          "score": 50,
+          "sensitive": false
+        },
+        {
+          "keyword": "김민석",
+          "rank": 8,
+          "score": 38,
+          "sensitive": true
+        },
+        {
+          "keyword": "메이플스토리",
+          "rank": 9,
+          "score": 34,
+          "sensitive": false
+        },
+        {
+          "keyword": "이재명",
+          "rank": 10,
+          "score": 33,
+          "sensitive": true
+        },
+        {
+          "keyword": "MCU",
+          "rank": 11,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "페이커",
+          "rank": 12,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 13,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "UFC",
+          "rank": 14,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 15,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 16,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "앤트로픽",
+          "rank": 17,
           "score": 13,
           "sensitive": false
         }
