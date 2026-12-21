@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:32:36.976Z",
+  "generatedAt": "2026-12-21T15:31:51.500Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -19,8 +19,8 @@
       "id": "ruliweb",
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/best/all",
-      "posts": 0,
-      "ok": false
+      "posts": 62,
+      "ok": true
     },
     {
       "id": "bobaedream",
@@ -33,8 +33,8 @@
       "id": "inven",
       "name": "인벤",
       "url": "https://hot.inven.co.kr/",
-      "posts": 100,
-      "ok": true
+      "posts": 0,
+      "ok": false
     },
     {
       "id": "dogdrip",
@@ -47,26 +47,99 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 20,
+      "posts": 26,
       "ok": true
     }
   ],
   "keywords": [
     {
       "rank": 1,
-      "keyword": "조희대",
-      "category": "시사",
+      "keyword": "중앙대",
+      "category": "연예",
       "score": 100,
-      "mentions": 3,
+      "mentions": 4,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
-      "delta": 0,
-      "streak": 6,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        65,
+        100
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "중앙대 현장 feat 가세연",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057077",
+          "source": "bobaedream"
+        },
+        {
+          "title": "중앙대 실시간",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492695",
+          "source": "dcinside"
+        },
+        {
+          "title": "중앙대 카리나남 이슈로 묻혀버린 한 사람",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492777",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "keyword": "한은",
+      "category": "돈",
+      "score": 86,
+      "mentions": 3,
+      "sources": [
+        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        100,
+        37,
+        0,
+        0,
+        0,
+        86
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "한은이 지방 못 간다고 드러눕는 이유",
+          "url": "https://www.dogdrip.net/740653879",
+          "source": "dogdrip"
+        },
+        {
+          "title": "한은이 지방가면 안되는 이유",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057075",
+          "source": "bobaedream"
+        },
+        {
+          "title": "속보) 한은 이익금도 압수해서 포퓰리즘에 동원 예정",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492618",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "keyword": "조희대",
+      "category": "시사",
+      "score": 55,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": -2,
+      "streak": 7,
+      "spark": [
         28,
         17,
         87,
@@ -77,106 +150,306 @@
         20,
         100,
         100,
-        100
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 2,
-      "keyword": "백종원",
-      "category": "연예",
-      "score": 55,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 2,
-      "streak": 5,
-      "spark": [
-        18,
-        12,
-        26,
-        26,
+        100,
         55
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "백종원한테 고소당한 보배드림 유저...jpg",
-          "url": "https://www.dogdrip.net/740699871",
-          "source": "dogdrip"
-        },
-        {
-          "title": "쏨땀도 모르냐고 꼽주는 백종원",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492578",
-          "source": "dcinside"
-        },
-        {
-          "title": "백종원♥' 애 셋 맘 소유진, 작정한 레드 드레스 착샷",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492596",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "keyword": "이재명",
-      "category": "시사",
-      "score": 53,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        61,
-        73,
-        48,
-        62,
-        60,
-        33,
-        98,
-        72,
-        0,
-        0,
-        0,
-        53
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 4,
-      "keyword": "흑인",
+      "keyword": "시국선언",
       "category": "시사",
-      "score": 51,
+      "score": 45,
       "mentions": 2,
       "sources": [
-        "dcinside",
-        "dogdrip"
+        "bobaedream",
+        "clien"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        51
+        45
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 5,
-      "keyword": "민주당",
+      "keyword": "탄핵",
       "category": "시사",
-      "score": 48,
+      "score": 41,
+      "mentions": 3,
+      "sources": [
+        "clien"
+      ],
+      "delta": 4,
+      "streak": 7,
+      "spark": [
+        26,
+        70,
+        0,
+        0,
+        93,
+        56,
+        13,
+        48,
+        47,
+        33,
+        41
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 6,
+      "keyword": "생선구이",
+      "category": "기타",
+      "score": 37,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        37
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "일본 17만원 생선 구이 논란",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77815349",
+          "source": "ruliweb"
+        },
+        {
+          "title": "17만원짜리 일본 생선구이 논란 ㄷㄷ",
+          "url": "https://www.dogdrip.net/740721764",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "피자스쿨",
+      "category": "연예",
+      "score": 35,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        35
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "피자스쿨에 집착한 영국밴드 결말",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818729",
+          "source": "ruliweb"
+        },
+        {
+          "title": "피자스쿨에 빠진 영국밴드에 대해 억울한 피자스쿨 본사",
+          "url": "https://www.dogdrip.net/740713480",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "선거",
+      "category": "시사",
+      "score": 34,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        34
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 9,
+      "keyword": "인스타",
+      "category": "테크",
+      "score": 32,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dogdrip"
+      ],
+      "delta": 5,
+      "streak": 2,
+      "spark": [
+        24,
+        32
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 10,
+      "keyword": "제네시스",
+      "category": "자동차",
+      "score": 30,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        30
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "신차 G80 구매 10개월 만에 실내(트렁크) 침수 발견... 배터리 등 12개 부품 교체, 제네시스는 답변이 없습니다.",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057031",
+          "source": "bobaedream"
+        },
+        {
+          "title": "렉서스 신형 전기차 제네시스 압살함",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492792",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "실버팰리스",
+      "category": "게임",
+      "score": 28,
+      "mentions": 6,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        26,
+        0,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        0,
+        28
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "실버팰리스) 모두들 1장 스포 안한 이유있구나",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818690",
+          "source": "ruliweb"
+        },
+        {
+          "title": "실버팰리스) 진짜 그래픽 때깔은 쥑인다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818679",
+          "source": "ruliweb"
+        },
+        {
+          "title": "실버팰리스)하피를 얼마나 싫어하는지 감도 안잡힘",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818669",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "둠스데이",
+      "category": "게임",
+      "score": 28,
+      "mentions": 2,
+      "sources": [
+        "dcinside",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        81,
+        58,
+        100,
+        84,
+        81,
+        0,
+        0,
+        0,
+        25,
+        0,
+        0,
+        28
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "둠스데이 보면 pc가 문제가 아니라는걸 알수있다.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818724",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "keyword": "최민희",
+      "category": "시사",
+      "score": 28,
+      "mentions": 5,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": -6,
+      "streak": 4,
+      "spark": [
+        53,
+        61,
+        43,
+        28
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 14,
+      "keyword": "유시민",
+      "category": "시사",
+      "score": 26,
       "mentions": 2,
       "sources": [
         "clien"
       ],
-      "delta": -2,
-      "streak": 3,
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        26
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 15,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 25,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": -10,
+      "streak": 4,
       "spark": [
         54,
         47,
@@ -188,88 +461,24 @@
         0,
         51,
         51,
-        48
+        48,
+        25
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 6,
-      "keyword": "AI",
-      "category": "테크",
-      "score": 45,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        20,
-        25,
-        100,
-        62,
-        100,
-        100,
-        65,
-        28,
-        100,
-        90,
-        0,
-        45
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "중국 AI굴기 망하고있는중",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492675",
-          "source": "dcinside"
-        },
-        {
-          "title": "ai는 역시 맹신이 아니야...",
-          "url": "https://www.inven.co.kr/board/diablo4/6025/270306",
-          "source": "inven"
-        },
-        {
-          "title": "ai에게 웹툰 만들어 보라고 시킴 66~68편",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492607",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "keyword": "최민희",
-      "category": "시사",
-      "score": 43,
-      "mentions": 6,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": -5,
-      "streak": 3,
-      "spark": [
-        53,
-        61,
-        43
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 8,
+      "rank": 16,
       "keyword": "정청래",
       "category": "시사",
-      "score": 38,
-      "mentions": 6,
+      "score": 24,
+      "mentions": 5,
       "sources": [
         "bobaedream"
       ],
-      "delta": 4,
-      "streak": 3,
+      "delta": -8,
+      "streak": 4,
       "spark": [
-        17,
         22,
         10,
         0,
@@ -280,238 +489,211 @@
         0,
         12,
         12,
-        38
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 9,
-      "keyword": "탄핵",
-      "category": "시사",
-      "score": 33,
-      "mentions": 2,
-      "sources": [
-        "clien"
-      ],
-      "delta": -5,
-      "streak": 6,
-      "spark": [
-        64,
-        0,
-        26,
-        70,
-        0,
-        0,
-        93,
-        56,
-        13,
-        48,
-        47,
-        33
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "싱글",
-      "category": "게임",
-      "score": 30,
-      "mentions": 3,
-      "sources": [
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        30
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "싱글때문에 없어질 파티플레이라면 없어져야지",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4398284",
-          "source": "inven"
-        },
-        {
-          "title": "싱글에서 제일 우려되는거",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4397303",
-          "source": "inven"
-        },
-        {
-          "title": "싱글이 강세가 되면 예상 되는거 하나는 있어",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4398409",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "신천지",
-      "category": "시사",
-      "score": 29,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": 3,
-      "streak": 3,
-      "spark": [
-        9,
-        9,
-        29
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
-      "keyword": "로스트아크",
-      "category": "게임",
-      "score": 29,
-      "mentions": 4,
-      "sources": [
-        "inven"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        100,
-        55,
-        16,
-        60,
-        44,
-        0,
-        0,
-        0,
-        0,
-        12,
-        0,
-        29
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "로아 트레이서 vs 메이플 메카닉 트레일러 댓글비교",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4399690",
-          "source": "inven"
-        },
-        {
-          "title": "오픈런 한 로아온 리뷰겸 후기 (사진많음 스압주의)",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4396882",
-          "source": "inven"
-        },
-        {
-          "title": "사진o) 로아온기념 길드 정모했음",
-          "url": "https://www.inven.co.kr/board/lostark/6271/4397003",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "keyword": "지오메트리",
-      "category": "게임",
-      "score": 28,
-      "mentions": 3,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        28
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "지오메트리의 문제점",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057060",
-          "source": "bobaedream"
-        },
-        {
-          "title": "지오메트리가 화난 이유 5가지",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057055",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "keyword": "인스타",
-      "category": "테크",
-      "score": 24,
-      "mentions": 3,
-      "sources": [
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
+        38,
         24
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "중대 카리나남 인스타 팔로우봐",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492719",
-          "source": "dcinside"
-        },
-        {
-          "title": "경수 인스타 프로포즈 댓글에만 ♡ 안누름ㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492681",
-          "source": "dcinside"
-        },
-        {
-          "title": "수지 인스타",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492711",
-          "source": "dcinside"
-        }
-      ]
+      "sensitive": true,
+      "samples": []
     },
     {
-      "rank": 15,
-      "keyword": "힐데",
+      "rank": 17,
+      "keyword": "블루아카이브",
       "category": "게임",
-      "score": 23,
+      "score": 20,
       "mentions": 3,
       "sources": [
-        "inven"
+        "ruliweb"
       ],
-      "delta": -1,
-      "streak": 4,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        10,
-        12,
-        12,
-        23
+        25,
+        15,
+        18,
+        30,
+        0,
+        0,
+        25,
+        17,
+        14,
+        0,
+        0,
+        20
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "힐데 170퍼의 진실을 깨닫고옴",
-          "url": "https://www.inven.co.kr/board/maple/5974/7581132",
-          "source": "inven"
+          "title": "블루아카) 코코로 얘 다이빙 이야기만 나오면 말이 겁나많아지네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818700",
+          "source": "ruliweb"
         },
         {
-          "title": "아니 힐데 프리아 이거 투명도 설정 가능한거였냐;;",
-          "url": "https://www.inven.co.kr/board/maple/5974/7580326",
-          "source": "inven"
+          "title": "블루아카)오늘은 제철갈치의 생일입니ㄷ..",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818616",
+          "source": "ruliweb"
+        },
+        {
+          "title": "블루아카) 메루 그림",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818510",
+          "source": "ruliweb"
         }
       ]
     },
     {
-      "rank": 16,
+      "rank": 18,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 19,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "GTA6 PC판이 나오기도 전에 PC 모드가 먼저나오다.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77815829",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "keyword": "미국",
+      "category": "시사",
+      "score": 17,
+      "mentions": 4,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        25,
+        0,
+        0,
+        6,
+        16,
+        8,
+        29,
+        14,
+        0,
+        17
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 20,
+      "keyword": "트릭컬",
+      "category": "게임",
+      "score": 15,
+      "mentions": 3,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        17,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "트릭컬)트릭컬 다이어트 중인데 너무 배고프다",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818696",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬)아 뇌내망상으로 루포 사도스 정사에 끼워맞춰봤었는데",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77815285",
+          "source": "ruliweb"
+        },
+        {
+          "title": "트릭컬) 네르... 그만하자.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77815389",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "keyword": "원신",
+      "category": "게임",
+      "score": 12,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        24,
+        0,
+        38,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "[원신] 우물우물 행추",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818564",
+          "source": "ruliweb"
+        },
+        {
+          "title": "원신) 나 푸리나 애호단이었네",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818507",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 22,
       "keyword": "오픈AI",
       "category": "테크",
-      "score": 15,
+      "score": 11,
       "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": -1,
-      "streak": 7,
+      "delta": -4,
+      "streak": 8,
       "spark": [
         16,
         19,
@@ -519,26 +701,27 @@
         10,
         9,
         9,
-        15
+        15,
+        11
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "오픈ai와 인간물리학자, 미공개 내부모델로 끈이론에 진전 이끌어",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492650",
+          "title": "OpenAI, '특정' 벤치에서 독보적으로 앞서고있음",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492652",
           "source": "dcinside"
         },
         {
-          "title": "OpenAI, '특정' 벤치에서 독보적으로 앞서고있음",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492652",
+          "title": "오픈ai와 인간물리학자, 미공개 내부모델로 끈이론에 진전 이끌어",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492650",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 17,
-      "keyword": "중국",
-      "category": "시사",
+      "rank": 23,
+      "keyword": "GPHG",
+      "category": "기타",
       "score": 8,
       "mentions": 2,
       "sources": [
@@ -547,22 +730,18 @@
       "delta": null,
       "streak": 1,
       "spark": [
-        13,
-        4,
-        0,
-        0,
         8
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "중국 AI굴기 망하고있는중",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492675",
+          "title": "2026 GPHG 시계 어워드 수상작",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492612",
           "source": "dcinside"
         },
         {
-          "title": "트통이 이렇게 공개적으로 중국을 지목하면",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492624",
+          "title": "2000년대 GPHG Aiguille d'Or 수상작들",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492783",
           "source": "dcinside"
         }
       ]

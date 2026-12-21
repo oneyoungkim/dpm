@@ -1,215 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-17T21:31:57.999Z",
-      "keywords": [
-        {
-          "keyword": "둠스데이",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 91,
-          "sensitive": false
-        },
-        {
-          "keyword": "작가",
-          "rank": 3,
-          "score": 77,
-          "sensitive": false
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 4,
-          "score": 71,
-          "sensitive": true
-        },
-        {
-          "keyword": "이재명",
-          "rank": 5,
-          "score": 55,
-          "sensitive": true
-        },
-        {
-          "keyword": "고려대",
-          "rank": 6,
-          "score": 51,
-          "sensitive": false
-        },
-        {
-          "keyword": "파친코",
-          "rank": 7,
-          "score": 43,
-          "sensitive": false
-        },
-        {
-          "keyword": "민주당",
-          "rank": 8,
-          "score": 40,
-          "sensitive": true
-        },
-        {
-          "keyword": "차주",
-          "rank": 9,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "학생총회",
-          "rank": 10,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "아시아나",
-          "rank": 11,
-          "score": 33,
-          "sensitive": false
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 12,
-          "score": 33,
-          "sensitive": true
-        },
-        {
-          "keyword": "민주주의",
-          "rank": 13,
-          "score": 30,
-          "sensitive": true
-        },
-        {
-          "keyword": "한의예과",
-          "rank": 14,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "제미나이",
-          "rank": 15,
-          "score": 29,
-          "sensitive": false
-        },
-        {
-          "keyword": "짚불 삼겹살",
-          "rank": 16,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 17,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "사법",
-          "rank": 18,
-          "score": 26,
-          "sensitive": true
-        },
-        {
-          "keyword": "한동훈",
-          "rank": 19,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "이순채",
-          "rank": 20,
-          "score": 24,
-          "sensitive": false
-        },
-        {
-          "keyword": "김민석",
-          "rank": 21,
-          "score": 24,
-          "sensitive": true
-        },
-        {
-          "keyword": "트릭컬",
-          "rank": 22,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "정청래",
-          "rank": 23,
-          "score": 19,
-          "sensitive": true
-        },
-        {
-          "keyword": "미국",
-          "rank": 24,
-          "score": 18,
-          "sensitive": true
-        },
-        {
-          "keyword": "실버팰리스",
-          "rank": 25,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "멜주",
-          "rank": 26,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 27,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "MCU",
-          "rank": 28,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "챌섭",
-          "rank": 29,
-          "score": 15,
-          "sensitive": false
-        },
-        {
-          "keyword": "페그오",
-          "rank": 30,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "KMS",
-          "rank": 31,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "김어준",
-          "rank": 32,
-          "score": 13,
-          "sensitive": true
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 33,
-          "score": 10,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 34,
-          "score": 6,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-17T23:31:39.445Z",
       "keywords": [
         {
@@ -6931,6 +6722,149 @@
         {
           "keyword": "중국",
           "rank": 17,
+          "score": 8,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-21T15:31:51.500Z",
+      "keywords": [
+        {
+          "keyword": "중앙대",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "한은",
+          "rank": 2,
+          "score": 86,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 3,
+          "score": 55,
+          "sensitive": true
+        },
+        {
+          "keyword": "시국선언",
+          "rank": 4,
+          "score": 45,
+          "sensitive": true
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 5,
+          "score": 41,
+          "sensitive": true
+        },
+        {
+          "keyword": "생선구이",
+          "rank": 6,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "피자스쿨",
+          "rank": 7,
+          "score": 35,
+          "sensitive": false
+        },
+        {
+          "keyword": "선거",
+          "rank": 8,
+          "score": 34,
+          "sensitive": true
+        },
+        {
+          "keyword": "인스타",
+          "rank": 9,
+          "score": 32,
+          "sensitive": true
+        },
+        {
+          "keyword": "제네시스",
+          "rank": 10,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "실버팰리스",
+          "rank": 11,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 12,
+          "score": 28,
+          "sensitive": false
+        },
+        {
+          "keyword": "최민희",
+          "rank": 13,
+          "score": 28,
+          "sensitive": true
+        },
+        {
+          "keyword": "유시민",
+          "rank": 14,
+          "score": 26,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 15,
+          "score": 25,
+          "sensitive": true
+        },
+        {
+          "keyword": "정청래",
+          "rank": 16,
+          "score": 24,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 17,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 18,
+          "score": 19,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 19,
+          "score": 17,
+          "sensitive": true
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 20,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "원신",
+          "rank": 21,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 22,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "GPHG",
+          "rank": 23,
           "score": 8,
           "sensitive": false
         }
