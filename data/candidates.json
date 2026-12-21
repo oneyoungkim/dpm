@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:00:19.090Z",
+  "generatedAt": "2026-12-21T00:01:44.765Z",
   "events": [
     {
       "id": "0c19b97ab822d6986baf",
@@ -649,6 +649,28 @@
       "reason": "Forza Horizon 6의 확장팩 Forza Horizon 6: Racers Paradise가 2027년 1월 21일 출시로 안내됐다."
     },
     {
+      "id": "8134600bdce02c3581b8",
+      "title": "ONE Friday Fights 184: Suakim vs Nontachai",
+      "titleKo": "ONE Friday Fights 184: Suakim vs Nontachai",
+      "category": "격투기",
+      "tags": [
+        "ONE Championship",
+        "ONE Friday Fights",
+        "무에타이",
+        "방콕",
+        "Lumpinee Stadium"
+      ],
+      "series": "ONE Championship",
+      "startsAt": "2027-01-22T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "ONE Championship",
+      "sourceUrl": "https://www.onefc.com/news/suakim-vs-nontachai-set-for-thrilling-bantamweight-muay-thai-clash-at-one-friday-fights-184",
+      "reason": "공식 기사에서 2027년 1월 22일 개최를 명시."
+    },
+    {
       "id": "8d35765a03179b0441e4",
       "title": "UFC Fight Night: Brady vs Bonfim (1월 23일)",
       "titleKo": "UFC Fight Night: Brady vs Bonfim",
@@ -820,6 +842,26 @@
       "reason": "UFC 공식(일본 UFC) 기사에 ‘Sunday 7 February 2027’ 개최 날짜가 명시되어 있음."
     },
     {
+      "id": "e8cda9a31a2a500564e7",
+      "title": "UFC Fight Night Sydney: Feb 7, 2027",
+      "titleKo": "UFC Fight Night Sydney 2027년 2월 7일",
+      "category": "격투기",
+      "tags": [
+        "UFC",
+        "Fight Night Sydney",
+        "Afterpay Arena"
+      ],
+      "series": "UFC",
+      "startsAt": "2027-02-07T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "UFC",
+      "sourceUrl": "https://www.ufc.com/news/octagon-returns-down-under-ufc-fight-night-sydney-sunday-february-7",
+      "reason": "공식 기사에서 2027년 2월 7일 개최를 명시."
+    },
+    {
       "id": "2c6aa7ce013dbe378cf3",
       "title": "UFC Fight Night: Pyfer vs Nickal on Feb 13, 2027",
       "titleKo": "UFC 피이트 나이트: 파이퍼 vs 닉칼(2/13)",
@@ -939,6 +981,27 @@
       "reason": "ONE 공식 기사에 ‘March 20’ 개최일이 명시됨."
     },
     {
+      "id": "b9f4801c46776a27442f",
+      "title": "UFC Fight Night London: Mar 20, 2027 (The O2)",
+      "titleKo": "UFC 런던(더 O2) 2027년 3월 20일",
+      "category": "격투기",
+      "tags": [
+        "UFC",
+        "Fight Night",
+        "London",
+        "The O2"
+      ],
+      "series": "UFC",
+      "startsAt": "2027-03-20T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "UFC",
+      "sourceUrl": "https://www.ufc.com/index.php/news/ufc-returns-london-electric-night-o2-march-20",
+      "reason": "공식 공지에 2027년 3월 20일 개최가 명시."
+    },
+    {
       "id": "fbe376c323c3a4e8d684",
       "title": "UFC Returns to London at The O2 on March 20",
       "titleKo": "UFC, 3월 20일 런던 O2로 귀환",
@@ -982,14 +1045,14 @@
     },
     {
       "id": "4960dd317722274ae260",
-      "title": "ONE 174: Qatar (3월 26일)",
-      "titleKo": "ONE 174: Qatar",
+      "title": "ONE 174: Qatar (Aspire Dome, Doha)",
+      "titleKo": "ONE 174: Qatar (도하)",
       "category": "격투기",
       "tags": [
-        "ONE Championship",
-        "MMA",
-        "무에타이",
-        "도하"
+        "ONE 174",
+        "Qatar",
+        "Doha",
+        "Aspire Dome"
       ],
       "series": "ONE Championship",
       "startsAt": "2027-03-26T12:00:00+09:00",
@@ -999,19 +1062,18 @@
       "confidence": "confirmed",
       "source": "ONE Championship",
       "sourceUrl": "https://www.onefc.com/events/one174",
-      "reason": "ONE Championship 공식 이벤트 페이지에 ‘Friday, March 26, 2027’로 날짜가 명시됨."
+      "reason": "공식 이벤트 페이지에 2027년 3월 26일(금) 개최 문구가 포함."
     },
     {
       "id": "eea96f79cff44fdbb8ae",
-      "title": "UFC 일본 복귀: 나고야 Fight Night (ROAD TO UFC 포함)",
-      "titleKo": "UFC 일본 복귀: 나고야 Fight Night(ROAD TO UFC 포함)",
+      "title": "UFC Fight Night (Nagoya): March 28, 2027",
+      "titleKo": "UFC Fight Night(나고야) 2027년 3월 28일",
       "category": "격투기",
       "tags": [
         "UFC",
-        "일본",
-        "나고야",
         "Fight Night",
-        "ROAD TO UFC"
+        "Nagoya",
+        "IG Arena"
       ],
       "series": "UFC",
       "startsAt": "2027-03-28T12:00:00+09:00",
@@ -1021,7 +1083,7 @@
       "confidence": "confirmed",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
-      "reason": "UFC가 2027년 3월 27-28일 나고야에서 ROAD TO UFC와 UFC FIGHT NIGHT를 개최한다고 공식 발표(일자 범위 내에서 메인 이벤트인 3/28 기준으로 고정)."
+      "reason": "공식 발표에서 2027년 3월 28일 UFC FIGHT NIGHT 개최를 명시."
     },
     {
       "id": "361b0696c299509c9854",
@@ -1098,16 +1160,12 @@
       "reason": "공식 WWE 페이지에 WrestleMania 43이 2027년 4월 10일(토) 시작 5pm ET로 명시되어 기간 조건에 해당."
     },
     {
-      "id": "cdccdb63366a52f92789",
+      "id": "ecb706f67584ff382d7d",
       "title": "Mega Man: Dual Override launches April 23 on PS5 &#038; PS4",
-      "titleKo": "Mega Man: Dual Override PS5·PS4 4월 23일 출시",
+      "titleKo": "Mega Man: Dual Override 4월 23일 PS5·PS4 출시",
       "category": "게임",
-      "tags": [
-        "Mega Man: Dual Override",
-        "PS5",
-        "PS4"
-      ],
-      "series": "Mega Man",
+      "tags": [],
+      "series": "Mega Man: Dual Override",
       "startsAt": "2027-04-23T12:00:00+09:00",
       "timeTbd": true,
       "eventMode": "release-window",
@@ -1115,7 +1173,7 @@
       "confidence": "confirmed",
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-      "reason": "해당 글에서 Mega Man: Dual Override가 4월 23일 PS5와 PS4에 출시된다고 밝힌다."
+      "reason": "Mega Man: Dual Override가 4월 23일 PS5 및 PS4로 출시된다고 명시되어 있습니다."
     },
     {
       "id": "201314ed88ea8248562a",
