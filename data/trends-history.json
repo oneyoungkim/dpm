@@ -1,119 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-18T01:32:21.248Z",
-      "keywords": [
-        {
-          "keyword": "민주당",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 2,
-          "score": 98,
-          "sensitive": false
-        },
-        {
-          "keyword": "탄핵",
-          "rank": 3,
-          "score": 77,
-          "sensitive": true
-        },
-        {
-          "keyword": "고대",
-          "rank": 4,
-          "score": 70,
-          "sensitive": true
-        },
-        {
-          "keyword": "연프",
-          "rank": 5,
-          "score": 68,
-          "sensitive": false
-        },
-        {
-          "keyword": "정청래",
-          "rank": 6,
-          "score": 63,
-          "sensitive": true
-        },
-        {
-          "keyword": "유승민",
-          "rank": 7,
-          "score": 60,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 8,
-          "score": 59,
-          "sensitive": true
-        },
-        {
-          "keyword": "루나",
-          "rank": 9,
-          "score": 56,
-          "sensitive": true
-        },
-        {
-          "keyword": "흑인",
-          "rank": 10,
-          "score": 50,
-          "sensitive": true
-        },
-        {
-          "keyword": "둠스데이",
-          "rank": 11,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 12,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "자석펫",
-          "rank": 13,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "한동훈",
-          "rank": 14,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "챌섭",
-          "rank": 15,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본인",
-          "rank": 16,
-          "score": 22,
-          "sensitive": false
-        },
-        {
-          "keyword": "제미나이",
-          "rank": 17,
-          "score": 21,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 18,
-          "score": 15,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-18T03:31:47.905Z",
       "keywords": [
         {
@@ -6891,6 +6778,155 @@
           "rank": 30,
           "score": 5,
           "sensitive": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-21T21:32:08.603Z",
+      "keywords": [
+        {
+          "keyword": "탄핵",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 2,
+          "score": 86,
+          "sensitive": true
+        },
+        {
+          "keyword": "중앙대",
+          "rank": 3,
+          "score": 85,
+          "sensitive": true
+        },
+        {
+          "keyword": "AI",
+          "rank": 4,
+          "score": 70,
+          "sensitive": false
+        },
+        {
+          "keyword": "민주당",
+          "rank": 5,
+          "score": 49,
+          "sensitive": true
+        },
+        {
+          "keyword": "한은",
+          "rank": 6,
+          "score": 36,
+          "sensitive": false
+        },
+        {
+          "keyword": "극우화",
+          "rank": 7,
+          "score": 34,
+          "sensitive": true
+        },
+        {
+          "keyword": "MCU",
+          "rank": 8,
+          "score": 32,
+          "sensitive": false
+        },
+        {
+          "keyword": "피자스쿨",
+          "rank": 9,
+          "score": 30,
+          "sensitive": false
+        },
+        {
+          "keyword": "대구",
+          "rank": 10,
+          "score": 29,
+          "sensitive": true
+        },
+        {
+          "keyword": "시국선언",
+          "rank": 11,
+          "score": 27,
+          "sensitive": true
+        },
+        {
+          "keyword": "경매장",
+          "rank": 12,
+          "score": 20,
+          "sensitive": false
+        },
+        {
+          "keyword": "연세대",
+          "rank": 13,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "지오메트리",
+          "rank": 14,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 15,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "둠스데이",
+          "rank": 16,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 17,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 18,
+          "score": 13,
+          "sensitive": false
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 19,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "정청래",
+          "rank": 20,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "ada",
+          "rank": 21,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "GPT-Ada",
+          "rank": 22,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "UFC",
+          "rank": 23,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 24,
+          "score": 7,
+          "sensitive": false
         }
       ]
     }

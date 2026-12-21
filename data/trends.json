@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:32:08.981Z",
+  "generatedAt": "2026-12-21T21:32:08.603Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 25,
+      "posts": 21,
       "ok": true
     }
   ],
@@ -57,18 +57,15 @@
       "keyword": "탄핵",
       "category": "시사",
       "score": 100,
-      "mentions": 5,
+      "mentions": 6,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
       "delta": 0,
-      "streak": 9,
+      "streak": 10,
       "spark": [
-        70,
-        0,
-        0,
         93,
         56,
         13,
@@ -76,6 +73,7 @@
         47,
         33,
         41,
+        100,
         100,
         100
       ],
@@ -86,16 +84,15 @@
       "rank": 2,
       "keyword": "조희대",
       "category": "시사",
-      "score": 90,
+      "score": 86,
       "mentions": 7,
       "sources": [
         "bobaedream",
         "clien"
       ],
       "delta": 0,
-      "streak": 9,
+      "streak": 10,
       "spark": [
-        87,
         49,
         0,
         100,
@@ -106,236 +103,49 @@
         100,
         55,
         100,
-        90
+        90,
+        86
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 3,
-      "keyword": "시국선언",
+      "keyword": "중앙대",
       "category": "시사",
-      "score": 62,
+      "score": 85,
       "mentions": 4,
       "sources": [
         "bobaedream",
-        "clien"
+        "clien",
+        "dcinside"
       ],
       "delta": 6,
-      "streak": 3,
+      "streak": 4,
       "spark": [
-        45,
-        28,
-        62
+        100,
+        51,
+        42,
+        85
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 4,
-      "keyword": "대학생들",
-      "category": "시사",
-      "score": 61,
-      "mentions": 5,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        61
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "대학생들 추운 날씨에 수천명씩 나오는거보면 참 불쌍하고 안타깝네요",
-          "url": "https://www.clien.net/service/board/park/19312448",
-          "source": "clien"
-        },
-        {
-          "title": "너낌이 쎄 한 대학생들",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057006",
-          "source": "bobaedream"
-        },
-        {
-          "title": "대학생들 시국선언문에 경악한 부분 5가지",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057108",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "keyword": "극우화",
-      "category": "시사",
-      "score": 59,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        59
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 6,
-      "keyword": "민주당",
-      "category": "시사",
-      "score": 53,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": -3,
-      "streak": 6,
-      "spark": [
-        62,
-        21,
-        0,
-        0,
-        48,
-        0,
-        51,
-        51,
-        48,
-        25,
-        65,
-        53
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 7,
-      "keyword": "연세대",
-      "category": "기타",
-      "score": 50,
-      "mentions": 4,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": 1,
-      "streak": 2,
-      "spark": [
-        47,
-        50
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "밑에 연세대 글 사진만 봐도",
-          "url": "https://www.clien.net/service/board/park/19312437",
-          "source": "clien"
-        },
-        {
-          "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850",
-          "source": "dcinside"
-        },
-        {
-          "title": "[속보] 연세대 2천명 돌파",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492804",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "keyword": "대법원장",
-      "category": "시사",
-      "score": 49,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": -2,
-      "streak": 2,
-      "spark": [
-        47,
-        49
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 9,
-      "keyword": "중앙대",
-      "category": "시사",
-      "score": 42,
-      "mentions": 3,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -4,
-      "streak": 3,
-      "spark": [
-        100,
-        51,
-        42
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 10,
-      "keyword": "계엄",
-      "category": "시사",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        37
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 11,
-      "keyword": "대구",
-      "category": "시사",
-      "score": 29,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dcinside"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        29
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
       "keyword": "AI",
       "category": "테크",
-      "score": 28,
-      "mentions": 3,
+      "score": 70,
+      "mentions": 4,
       "sources": [
         "bobaedream",
-        "inven"
+        "dcinside",
+        "inven",
+        "ruliweb"
       ],
-      "delta": -2,
-      "streak": 2,
+      "delta": 8,
+      "streak": 3,
       "spark": [
-        62,
         100,
         100,
         65,
@@ -346,163 +156,239 @@
         45,
         0,
         27,
-        28
+        28,
+        70
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "고대 120명 ai부정 시험ㄷㄷ",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057091",
+          "source": "bobaedream"
+        },
+        {
+          "title": "ai는 역시 맹신이 아니야...",
+          "url": "https://www.inven.co.kr/board/diablo4/6025/270306",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 49,
+      "mentions": 5,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": 1,
+      "streak": 7,
+      "spark": [
+        21,
+        0,
+        0,
+        48,
+        0,
+        51,
+        51,
+        48,
+        25,
+        65,
+        53,
+        49
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 13,
-      "keyword": "호텔",
-      "category": "자동차",
+      "rank": 6,
+      "keyword": "한은",
+      "category": "돈",
+      "score": 36,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        100,
+        37,
+        0,
+        0,
+        0,
+        86,
+        0,
+        0,
+        36
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "한은뿐 아니라 대학교도 지방이전 시작해야 합니다.",
+          "url": "https://www.clien.net/service/board/park/19312468",
+          "source": "clien"
+        },
+        {
+          "title": "한은이 지방가면 안되는 이유",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057075",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "극우화",
+      "category": "시사",
+      "score": 34,
+      "mentions": 2,
+      "sources": [
+        "bobaedream",
+        "clien"
+      ],
+      "delta": -2,
+      "streak": 2,
+      "spark": [
+        59,
+        34
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 8,
+      "keyword": "MCU",
+      "category": "연예",
+      "score": 32,
+      "mentions": 4,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        30,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "MCU가 잘못 선택한 캐스팅",
+          "url": "https://www.dogdrip.net/740719523",
+          "source": "dogdrip"
+        },
+        {
+          "title": "MCU) 실상을 알아서 웃음벨이던 장면 {스포}",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77816627",
+          "source": "ruliweb"
+        },
+        {
+          "title": "MCU) 그냥 웃김 ㅋㅋㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819248",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "피자스쿨",
+      "category": "연예",
+      "score": 30,
+      "mentions": 2,
+      "sources": [
+        "dogdrip",
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        35,
+        0,
+        0,
+        30
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "피자스쿨에 집착한 영국밴드 결말",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818729",
+          "source": "ruliweb"
+        },
+        {
+          "title": "피자스쿨에 빠진 영국밴드에 대해 억울한 피자스쿨 본사",
+          "url": "https://www.dogdrip.net/740713480",
+          "source": "dogdrip"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "대구",
+      "category": "시사",
+      "score": 29,
+      "mentions": 2,
+      "sources": [
+        "clien",
+        "dcinside"
+      ],
+      "delta": 1,
+      "streak": 2,
+      "spark": [
+        29,
+        29
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 11,
+      "keyword": "시국선언",
+      "category": "시사",
       "score": 27,
       "mentions": 2,
       "sources": [
         "bobaedream",
-        "ruliweb"
+        "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -8,
+      "streak": 4,
       "spark": [
+        45,
+        28,
+        62,
         27
       ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "인천 송도의 한 대형 호텔 수돗물에서 황토색 물",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057070",
-          "source": "bobaedream"
-        },
-        {
-          "title": "실버팰리스)호텔 할게없네",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818557",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "keyword": "어벤져스",
-      "category": "연예",
-      "score": 25,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        25
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "\"어벤져스: 캉 다이너스티\" 평론가 극찬...역대 흥행 1위 달성하나",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492765",
-          "source": "dcinside"
-        },
-        {
-          "title": "어벤져스:시크릿워즈 최신 정보",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77784500",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "keyword": "실버팰리스",
-      "category": "게임",
-      "score": 24,
-      "mentions": 11,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        26,
-        0,
-        0,
-        0,
-        22,
-        0,
-        0,
-        0,
-        0,
-        28,
-        0,
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "이게 실버팰리스여 골든그리스여",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819347",
-          "source": "ruliweb"
-        },
-        {
-          "title": "실버팰리스) 저 시민이 수상해",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819420",
-          "source": "ruliweb"
-        },
-        {
-          "title": "(실버 팰리스) 탐정 빵댕이",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819453",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "keyword": "용산 전자상가",
-      "category": "시사",
-      "score": 23,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        23
-      ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 17,
-      "keyword": "애슐리",
-      "category": "연예",
-      "score": 23,
-      "mentions": 2,
-      "sources": [
-        "dcinside",
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        23
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 18,
+      "rank": 12,
       "keyword": "경매장",
       "category": "게임",
-      "score": 22,
+      "score": 20,
       "mentions": 6,
       "sources": [
         "inven"
       ],
-      "delta": 0,
-      "streak": 2,
+      "delta": 1,
+      "streak": 3,
       "spark": [
         24,
-        22
+        22,
+        20
       ],
       "sensitive": false,
       "samples": [
@@ -524,38 +410,57 @@
       ]
     },
     {
-      "rank": 19,
-      "keyword": "시국선언문",
-      "category": "시사",
-      "score": 20,
+      "rank": 13,
+      "keyword": "연세대",
+      "category": "기타",
+      "score": 17,
       "mentions": 3,
       "sources": [
-        "bobaedream"
+        "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": -4,
+      "streak": 3,
       "spark": [
-        20
+        47,
+        50,
+        17
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850",
+          "source": "dcinside"
+        },
+        {
+          "title": "[속보] 연세대 2천명 돌파",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492804",
+          "source": "dcinside"
+        },
+        {
+          "title": "1시26분 기준 연세대 4000명정도 모임",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492876",
+          "source": "dcinside"
+        }
+      ]
     },
     {
-      "rank": 20,
+      "rank": 14,
       "keyword": "지오메트리",
-      "category": "게임",
-      "score": 20,
+      "category": "기타",
+      "score": 16,
       "mentions": 3,
       "sources": [
         "bobaedream"
       ],
-      "delta": -2,
-      "streak": 2,
+      "delta": 0,
+      "streak": 3,
       "spark": [
         28,
         0,
         25,
-        20
+        20,
+        16
       ],
       "sensitive": false,
       "samples": [
@@ -572,176 +477,159 @@
       ]
     },
     {
-      "rank": 21,
-      "keyword": "블루아카이브",
+      "rank": 15,
+      "keyword": "챌섭",
       "category": "게임",
-      "score": 18,
-      "mentions": 3,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        18,
-        30,
-        0,
-        0,
-        25,
-        17,
-        14,
-        0,
-        0,
-        20,
-        0,
-        18
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "블루아카)\"어이 거기 너. 꼴려져라.\"",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819448",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블아) 유즈는 숨는다.Manhwa",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77815519",
-          "source": "ruliweb"
-        },
-        {
-          "title": "블루아카)내가 이겼다 이 새새ㄲ..",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77808542",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 22,
-      "keyword": "니케",
-      "category": "게임",
-      "score": 17,
-      "mentions": 2,
-      "sources": [
-        "ruliweb"
-      ],
-      "delta": null,
-      "streak": 1,
-      "spark": [
-        13,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        17
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "니케 아니스 아님.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819410",
-          "source": "ruliweb"
-        },
-        {
-          "title": "[하비 사쿠라] 1/10 승리의 여신:니케 - 루피:럭셔리 래빗 개봉 영상",
-          "url": "https://bbs.ruliweb.com/best/board/300017/read/2447097",
-          "source": "ruliweb"
-        }
-      ]
-    },
-    {
-      "rank": 23,
-      "keyword": "정청래",
-      "category": "시사",
-      "score": 16,
-      "mentions": 3,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": -11,
-      "streak": 6,
-      "spark": [
-        21,
-        17,
-        0,
-        0,
-        0,
-        12,
-        12,
-        38,
-        24,
-        24,
-        16
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 24,
-      "keyword": "최민희",
-      "category": "시사",
-      "score": 16,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": -9,
-      "streak": 6,
-      "spark": [
-        53,
-        61,
-        43,
-        28,
-        21,
-        16
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 25,
-      "keyword": "카리나",
-      "category": "연예",
       "score": 14,
-      "mentions": 2,
+      "mentions": 4,
       "sources": [
-        "dcinside"
+        "inven"
       ],
-      "delta": -9,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        58,
+        20,
+        15,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
         14
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "중대 카리나남 인스타 팔로우봐",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492719",
+          "title": "챌섭에서 절대 사기칠거 같은 관상",
+          "url": "https://www.inven.co.kr/board/maple/5974/7580831",
+          "source": "inven"
+        },
+        {
+          "title": "챌섭에서 보상 먹튀당했습니다. (닉네임 : 그득하다)",
+          "url": "https://www.inven.co.kr/board/maple/5974/7581255",
+          "source": "inven"
+        },
+        {
+          "title": "이번 챌섭 ㅈㄴ 호감인 새기",
+          "url": "https://www.inven.co.kr/board/maple/5974/7584395",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "keyword": "둠스데이",
+      "category": "게임",
+      "score": 14,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        84,
+        81,
+        0,
+        0,
+        0,
+        25,
+        0,
+        0,
+        28,
+        15,
+        0,
+        14
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "둠스데이 한줄요약",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492826",
           "source": "dcinside"
         },
         {
-          "title": "중앙대 카리나남 이슈로 묻혀버린 한 사람",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492777",
+          "title": "ㅈ망한 둠스데이 관객수 추이 근황.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492838",
+          "source": "dcinside"
+        },
+        {
+          "title": "유튜버 단군의 둠스데이 후기,jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492812",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 26,
+      "rank": 17,
+      "keyword": "미국",
+      "category": "시사",
+      "score": 14,
+      "mentions": 3,
+      "sources": [
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 13,
+      "streak": 4,
+      "spark": [
+        6,
+        16,
+        8,
+        29,
+        14,
+        0,
+        17,
+        8,
+        5,
+        14
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 18,
+      "keyword": "GTA6",
+      "category": "게임",
+      "score": 13,
+      "mentions": 2,
+      "sources": [
+        "ruliweb"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        19,
+        0,
+        0,
+        13
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "GTA 모드 근황",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819548",
+          "source": "ruliweb"
+        },
+        {
+          "title": "영국 패키지 주간 차트, GTA VI가 5주 연속 1위",
+          "url": "https://bbs.ruliweb.com/best/board/300001/read/2368884",
+          "source": "ruliweb"
+        }
+      ]
+    },
+    {
+      "rank": 19,
       "keyword": "오픈AI",
       "category": "테크",
-      "score": 13,
+      "score": 12,
       "mentions": 4,
       "sources": [
         "dcinside"
       ],
-      "delta": -1,
-      "streak": 10,
+      "delta": 0,
+      "streak": 11,
       "spark": [
         16,
         19,
@@ -752,7 +640,8 @@
         15,
         11,
         13,
-        13
+        13,
+        12
       ],
       "sensitive": false,
       "samples": [
@@ -774,37 +663,65 @@
       ]
     },
     {
-      "rank": 27,
-      "keyword": "명조",
-      "category": "게임",
+      "rank": 20,
+      "keyword": "정청래",
+      "category": "시사",
       "score": 12,
       "mentions": 2,
       "sources": [
-        "ruliweb"
+        "bobaedream"
+      ],
+      "delta": 3,
+      "streak": 7,
+      "spark": [
+        21,
+        17,
+        0,
+        0,
+        0,
+        12,
+        12,
+        38,
+        24,
+        24,
+        16,
+        12
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 21,
+      "keyword": "ada",
+      "category": "테크",
+      "score": 10,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        20,
+        10,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        12
+        10
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "명조) 플로로가 아무리 샹련이라고 해봐야",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819175",
-          "source": "ruliweb"
+          "title": "ADA) 영상생성 능력 fable 5.2 큰차이로 이기고 1등",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492800",
+          "source": "dcinside"
+        },
+        {
+          "title": "ada는 언어모델을 학습이 아닌 코딩으로 제작 가능함",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492900",
+          "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 28,
+      "rank": 22,
       "keyword": "GPT-Ada",
       "category": "테크",
       "score": 8,
@@ -812,27 +729,28 @@
       "sources": [
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
+        8,
         8
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "오픈ai,gpt-ada보다 좋은 내부모델 이미 안전테스트 진행중",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492858",
+          "title": "GPT-Ada, 미해결 수학 문제 25개 풂",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492888",
           "source": "dcinside"
         },
         {
-          "title": "GPT-Ada, 미해결 수학 문제 25개 풂",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492888",
+          "title": "오픈ai,gpt-ada보다 좋은 내부모델 이미 안전테스트 진행중",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492858",
           "source": "dcinside"
         }
       ]
     },
     {
-      "rank": 29,
+      "rank": 23,
       "keyword": "UFC",
       "category": "격투기",
       "score": 8,
@@ -840,8 +758,8 @@
       "sources": [
         "dcinside"
       ],
-      "delta": null,
-      "streak": 1,
+      "delta": 0,
+      "streak": 2,
       "spark": [
         17,
         18,
@@ -852,6 +770,7 @@
         0,
         0,
         0,
+        8,
         8
       ],
       "sensitive": false,
@@ -869,32 +788,41 @@
       ]
     },
     {
-      "rank": 30,
-      "keyword": "미국",
+      "rank": 24,
+      "keyword": "일본",
       "category": "시사",
-      "score": 5,
+      "score": 7,
       "mentions": 2,
       "sources": [
-        "dcinside"
+        "dcinside",
+        "ruliweb"
       ],
-      "delta": -10,
-      "streak": 3,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        25,
+        15,
         0,
         0,
-        6,
-        16,
-        8,
-        29,
-        14,
         0,
-        17,
-        8,
-        5
+        0,
+        0,
+        0,
+        0,
+        7
       ],
-      "sensitive": true,
-      "samples": []
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "파이쿠상! 일본 피자 트럭 보세유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492830",
+          "source": "dcinside"
+        },
+        {
+          "title": "라오진)일본은 이제 마리아 합류이벤인가보군",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77810483",
+          "source": "ruliweb"
+        }
+      ]
     }
   ],
   "fmkoreaSearch": null
