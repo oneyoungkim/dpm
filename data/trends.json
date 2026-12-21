@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:32:04.724Z",
+  "generatedAt": "2026-12-21T13:32:36.976Z",
   "sources": [
     {
       "id": "fmkorea",
@@ -47,7 +47,7 @@
       "id": "clien",
       "name": "클리앙",
       "url": "https://www.clien.net/service/board/park",
-      "posts": 19,
+      "posts": 20,
       "ok": true
     }
   ],
@@ -57,16 +57,15 @@
       "keyword": "조희대",
       "category": "시사",
       "score": 100,
-      "mentions": 5,
+      "mentions": 3,
       "sources": [
         "bobaedream",
         "clien",
         "dcinside"
       ],
       "delta": 0,
-      "streak": 5,
+      "streak": 6,
       "spark": [
-        60,
         65,
         28,
         17,
@@ -77,6 +76,7 @@
         30,
         20,
         100,
+        100,
         100
       ],
       "sensitive": true,
@@ -84,35 +84,99 @@
     },
     {
       "rank": 2,
-      "keyword": "최민희",
-      "category": "시사",
-      "score": 61,
-      "mentions": 5,
+      "keyword": "백종원",
+      "category": "연예",
+      "score": 55,
+      "mentions": 3,
       "sources": [
-        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": 2,
+      "streak": 5,
+      "spark": [
+        18,
+        12,
+        26,
+        26,
+        55
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "백종원한테 고소당한 보배드림 유저...jpg",
+          "url": "https://www.dogdrip.net/740699871",
+          "source": "dogdrip"
+        },
+        {
+          "title": "쏨땀도 모르냐고 꼽주는 백종원",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492578",
+          "source": "dcinside"
+        },
+        {
+          "title": "백종원♥' 애 셋 맘 소유진, 작정한 레드 드레스 착샷",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492596",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "keyword": "이재명",
+      "category": "시사",
+      "score": 53,
+      "mentions": 2,
+      "sources": [
         "clien"
       ],
-      "delta": 1,
-      "streak": 2,
+      "delta": null,
+      "streak": 1,
       "spark": [
-        53,
-        61
+        61,
+        73,
+        48,
+        62,
+        60,
+        33,
+        98,
+        72,
+        0,
+        0,
+        0,
+        53
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 3,
-      "keyword": "민주당",
+      "rank": 4,
+      "keyword": "흑인",
       "category": "시사",
       "score": 51,
-      "mentions": 3,
+      "mentions": 2,
       "sources": [
-        "bobaedream",
+        "dcinside",
+        "dogdrip"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        51
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 5,
+      "keyword": "민주당",
+      "category": "시사",
+      "score": 48,
+      "mentions": 2,
+      "sources": [
         "clien"
       ],
-      "delta": 1,
-      "streak": 2,
+      "delta": -2,
+      "streak": 3,
       "spark": [
         54,
         47,
@@ -123,267 +187,87 @@
         48,
         0,
         51,
-        51
+        51,
+        48
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 4,
-      "keyword": "탄핵",
-      "category": "시사",
-      "score": 47,
+      "rank": 6,
+      "keyword": "AI",
+      "category": "테크",
+      "score": 45,
       "mentions": 3,
       "sources": [
-        "bobaedream",
-        "clien"
-      ],
-      "delta": 1,
-      "streak": 5,
-      "spark": [
-        64,
-        0,
-        26,
-        70,
-        0,
-        0,
-        93,
-        56,
-        13,
-        48,
-        47
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 5,
-      "keyword": "우회전",
-      "category": "자동차",
-      "score": 37,
-      "mentions": 2,
-      "sources": [
-        "clien",
-        "dogdrip"
+        "dcinside",
+        "inven"
       ],
       "delta": null,
       "streak": 1,
       "spark": [
-        37
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "[속보] 오늘부터 우회전 집중단속...빨간불엔 무조건 일시정지",
-          "url": "https://www.dogdrip.net/740638416",
-          "source": "dogdrip"
-        },
-        {
-          "title": "오늘부터 우회전 일시정지 집중단속이네요",
-          "url": "https://www.clien.net/service/board/park/19312210",
-          "source": "clien"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "keyword": "조니 소말리",
-      "category": "연예",
-      "score": 29,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dogdrip"
-      ],
-      "delta": 0,
-      "streak": 2,
-      "spark": [
+        20,
+        25,
+        100,
+        62,
+        100,
+        100,
+        65,
         28,
-        29
+        100,
+        90,
+        0,
+        45
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "조니 소말리 도와줬던 한국인 레전드",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056943",
-          "source": "bobaedream"
+          "title": "중국 AI굴기 망하고있는중",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492675",
+          "source": "dcinside"
         },
         {
-          "title": "조니 소말리 도와줬던 한국인 레전드",
-          "url": "https://www.dogdrip.net/740655277",
-          "source": "dogdrip"
+          "title": "ai는 역시 맹신이 아니야...",
+          "url": "https://www.inven.co.kr/board/diablo4/6025/270306",
+          "source": "inven"
+        },
+        {
+          "title": "ai에게 웹툰 만들어 보라고 시킴 66~68편",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492607",
+          "source": "dcinside"
         }
       ]
     },
     {
       "rank": 7,
-      "keyword": "김민석",
+      "keyword": "최민희",
       "category": "시사",
-      "score": 27,
-      "mentions": 2,
+      "score": 43,
+      "mentions": 6,
       "sources": [
-        "clien"
+        "bobaedream"
       ],
-      "delta": 2,
-      "streak": 2,
+      "delta": -5,
+      "streak": 3,
       "spark": [
-        38,
-        0,
-        0,
-        0,
-        26,
-        27
+        53,
+        61,
+        43
       ],
       "sensitive": true,
       "samples": []
     },
     {
       "rank": 8,
-      "keyword": "백종원",
-      "category": "연예",
-      "score": 26,
-      "mentions": 3,
-      "sources": [
-        "dcinside",
-        "dogdrip"
-      ],
-      "delta": 0,
-      "streak": 4,
-      "spark": [
-        18,
-        12,
-        26,
-        26
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "쏨땀도 모르냐고 꼽주는 백종원",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492578",
-          "source": "dcinside"
-        },
-        {
-          "title": "백종원한테 고소당한 보배드림 유저...jpg",
-          "url": "https://www.dogdrip.net/740699871",
-          "source": "dogdrip"
-        },
-        {
-          "title": "백종원♥' 애 셋 맘 소유진, 작정한 레드 드레스 착샷",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492596",
-          "source": "dcinside"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "keyword": "허경환",
-      "category": "연예",
-      "score": 24,
-      "mentions": 2,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": 2,
-      "streak": 4,
-      "spark": [
-        32,
-        21,
-        23,
-        24
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "허경환 띠동갑 연하와 결혼 ㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492566",
-          "source": "dcinside"
-        },
-        {
-          "title": "허경환, 깜짝 결혼·임신 발표...",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1056951",
-          "source": "bobaedream"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "keyword": "메포",
-      "category": "게임",
-      "score": 16,
-      "mentions": 4,
-      "sources": [
-        "inven"
-      ],
-      "delta": 3,
-      "streak": 4,
-      "spark": [
-        23,
-        15,
-        0,
-        25,
-        0,
-        0,
-        25,
-        15,
-        16,
-        16
-      ],
-      "sensitive": false,
-      "samples": [
-        {
-          "title": "한계수련 메포로 쳐낸게 에바임",
-          "url": "https://www.inven.co.kr/board/maple/5974/7579172",
-          "source": "inven"
-        },
-        {
-          "title": "메포 박살난덴 이유가 있나",
-          "url": "https://www.inven.co.kr/board/maple/5974/7578730",
-          "source": "inven"
-        },
-        {
-          "title": "한계수련이 메포 다 빨아가서 ㅈ됐네",
-          "url": "https://www.inven.co.kr/board/maple/5974/7578652",
-          "source": "inven"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "keyword": "미국",
-      "category": "시사",
-      "score": 14,
-      "mentions": 4,
-      "sources": [
-        "bobaedream",
-        "dcinside"
-      ],
-      "delta": -4,
-      "streak": 5,
-      "spark": [
-        25,
-        0,
-        0,
-        6,
-        16,
-        8,
-        29,
-        14
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 12,
       "keyword": "정청래",
       "category": "시사",
-      "score": 12,
-      "mentions": 3,
+      "score": 38,
+      "mentions": 6,
       "sources": [
         "bobaedream"
       ],
-      "delta": 9,
-      "streak": 2,
+      "delta": 4,
+      "streak": 3,
       "spark": [
         17,
         22,
@@ -395,26 +279,213 @@
         0,
         0,
         12,
-        12
+        12,
+        38
       ],
       "sensitive": true,
       "samples": []
     },
     {
-      "rank": 13,
-      "keyword": "힐데",
+      "rank": 9,
+      "keyword": "탄핵",
+      "category": "시사",
+      "score": 33,
+      "mentions": 2,
+      "sources": [
+        "clien"
+      ],
+      "delta": -5,
+      "streak": 6,
+      "spark": [
+        64,
+        0,
+        26,
+        70,
+        0,
+        0,
+        93,
+        56,
+        13,
+        48,
+        47,
+        33
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 10,
+      "keyword": "싱글",
       "category": "게임",
-      "score": 12,
+      "score": 30,
       "mentions": 3,
       "sources": [
         "inven"
       ],
-      "delta": 7,
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        30
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "싱글때문에 없어질 파티플레이라면 없어져야지",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4398284",
+          "source": "inven"
+        },
+        {
+          "title": "싱글에서 제일 우려되는거",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4397303",
+          "source": "inven"
+        },
+        {
+          "title": "싱글이 강세가 되면 예상 되는거 하나는 있어",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4398409",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "신천지",
+      "category": "시사",
+      "score": 29,
+      "mentions": 2,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": 3,
       "streak": 3,
+      "spark": [
+        9,
+        9,
+        29
+      ],
+      "sensitive": true,
+      "samples": []
+    },
+    {
+      "rank": 12,
+      "keyword": "로스트아크",
+      "category": "게임",
+      "score": 29,
+      "mentions": 4,
+      "sources": [
+        "inven"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        100,
+        55,
+        16,
+        60,
+        44,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        29
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "로아 트레이서 vs 메이플 메카닉 트레일러 댓글비교",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4399690",
+          "source": "inven"
+        },
+        {
+          "title": "오픈런 한 로아온 리뷰겸 후기 (사진많음 스압주의)",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4396882",
+          "source": "inven"
+        },
+        {
+          "title": "사진o) 로아온기념 길드 정모했음",
+          "url": "https://www.inven.co.kr/board/lostark/6271/4397003",
+          "source": "inven"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "keyword": "지오메트리",
+      "category": "게임",
+      "score": 28,
+      "mentions": 3,
+      "sources": [
+        "bobaedream"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        28
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "지오메트리의 문제점",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057060",
+          "source": "bobaedream"
+        },
+        {
+          "title": "지오메트리가 화난 이유 5가지",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057055",
+          "source": "bobaedream"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "인스타",
+      "category": "테크",
+      "score": 24,
+      "mentions": 3,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        24
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "중대 카리나남 인스타 팔로우봐",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492719",
+          "source": "dcinside"
+        },
+        {
+          "title": "경수 인스타 프로포즈 댓글에만 ♡ 안누름ㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492681",
+          "source": "dcinside"
+        },
+        {
+          "title": "수지 인스타",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492711",
+          "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "힐데",
+      "category": "게임",
+      "score": 23,
+      "mentions": 3,
+      "sources": [
+        "inven"
+      ],
+      "delta": -1,
+      "streak": 4,
       "spark": [
         10,
         12,
-        12
+        12,
+        23
       ],
       "sensitive": false,
       "samples": [
@@ -431,63 +502,67 @@
       ]
     },
     {
-      "rank": 14,
-      "keyword": "신천지",
-      "category": "시사",
-      "score": 9,
-      "mentions": 2,
-      "sources": [
-        "bobaedream"
-      ],
-      "delta": 11,
-      "streak": 2,
-      "spark": [
-        9,
-        9
-      ],
-      "sensitive": true,
-      "samples": []
-    },
-    {
-      "rank": 15,
+      "rank": 16,
       "keyword": "오픈AI",
       "category": "테크",
-      "score": 9,
-      "mentions": 3,
+      "score": 15,
+      "mentions": 2,
       "sources": [
         "dcinside"
       ],
-      "delta": 8,
-      "streak": 6,
+      "delta": -1,
+      "streak": 7,
       "spark": [
-        11,
-        0,
-        0,
-        0,
-        0,
-        0,
         16,
         19,
         60,
         10,
         9,
-        9
+        9,
+        15
       ],
       "sensitive": false,
       "samples": [
         {
-          "title": "속보) 前 오픈AI 레드팀 직원 트윗 ON",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492526",
+          "title": "오픈ai와 인간물리학자, 미공개 내부모델로 끈이론에 진전 이끌어",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492650",
           "source": "dcinside"
         },
         {
           "title": "OpenAI, '특정' 벤치에서 독보적으로 앞서고있음",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492652",
           "source": "dcinside"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "중국",
+      "category": "시사",
+      "score": 8,
+      "mentions": 2,
+      "sources": [
+        "dcinside"
+      ],
+      "delta": null,
+      "streak": 1,
+      "spark": [
+        13,
+        4,
+        0,
+        0,
+        8
+      ],
+      "sensitive": false,
+      "samples": [
+        {
+          "title": "중국 AI굴기 망하고있는중",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492675",
+          "source": "dcinside"
         },
         {
-          "title": "오픈ai와 인간물리학자, 미공개 내부모델로 끈이론에 진전 이끌어",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492650",
+          "title": "트통이 이렇게 공개적으로 중국을 지목하면",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492624",
           "source": "dcinside"
         }
       ]
