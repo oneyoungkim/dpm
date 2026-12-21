@@ -1,149 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-17T13:31:56.602Z",
-      "keywords": [
-        {
-          "keyword": "AI",
-          "rank": 1,
-          "score": 100,
-          "sensitive": false
-        },
-        {
-          "keyword": "둠스데이",
-          "rank": 2,
-          "score": 52,
-          "sensitive": false
-        },
-        {
-          "keyword": "아시아나",
-          "rank": 3,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "아파트",
-          "rank": 4,
-          "score": 39,
-          "sensitive": false
-        },
-        {
-          "keyword": "리센느",
-          "rank": 5,
-          "score": 35,
-          "sensitive": false
-        },
-        {
-          "keyword": "대한항공",
-          "rank": 6,
-          "score": 28,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 7,
-          "score": 27,
-          "sensitive": true
-        },
-        {
-          "keyword": "작가",
-          "rank": 8,
-          "score": 27,
-          "sensitive": false
-        },
-        {
-          "keyword": "직원들",
-          "rank": 9,
-          "score": 26,
-          "sensitive": false
-        },
-        {
-          "keyword": "음주운전",
-          "rank": 10,
-          "score": 25,
-          "sensitive": true
-        },
-        {
-          "keyword": "GTA6",
-          "rank": 11,
-          "score": 19,
-          "sensitive": false
-        },
-        {
-          "keyword": "마블",
-          "rank": 12,
-          "score": 18,
-          "sensitive": false
-        },
-        {
-          "keyword": "실버팰리스",
-          "rank": 13,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "미국",
-          "rank": 14,
-          "score": 17,
-          "sensitive": false
-        },
-        {
-          "keyword": "멜주",
-          "rank": 15,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "MCU",
-          "rank": 16,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "메카닉",
-          "rank": 17,
-          "score": 14,
-          "sensitive": false
-        },
-        {
-          "keyword": "블랙보조",
-          "rank": 18,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 19,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "소전2",
-          "rank": 20,
-          "score": 13,
-          "sensitive": false
-        },
-        {
-          "keyword": "일본",
-          "rank": 21,
-          "score": 12,
-          "sensitive": false
-        },
-        {
-          "keyword": "KMS",
-          "rank": 22,
-          "score": 11,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 23,
-          "score": 9,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-17T15:32:18.516Z",
       "keywords": [
         {
@@ -6896,6 +6753,191 @@
           "keyword": "앤트로픽",
           "rank": 30,
           "score": 12,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-21T09:32:09.193Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 2,
+          "score": 45,
+          "sensitive": true
+        },
+        {
+          "keyword": "한국은행",
+          "rank": 3,
+          "score": 41,
+          "sensitive": false
+        },
+        {
+          "keyword": "여객기참사",
+          "rank": 4,
+          "score": 41,
+          "sensitive": true
+        },
+        {
+          "keyword": "한은",
+          "rank": 5,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "조니소말리",
+          "rank": 6,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "원이",
+          "rank": 7,
+          "score": 27,
+          "sensitive": false
+        },
+        {
+          "keyword": "리트냥",
+          "rank": 8,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "김민",
+          "rank": 9,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "이대호",
+          "rank": 10,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "플레이스테이션",
+          "rank": 11,
+          "score": 22,
+          "sensitive": false
+        },
+        {
+          "keyword": "기밀유출",
+          "rank": 12,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "허경환",
+          "rank": 13,
+          "score": 21,
+          "sensitive": false
+        },
+        {
+          "keyword": "조희대",
+          "rank": 14,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "이언주",
+          "rank": 15,
+          "score": 20,
+          "sensitive": true
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 16,
+          "score": 17,
+          "sensitive": false
+        },
+        {
+          "keyword": "메포",
+          "rank": 17,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "버튜버",
+          "rank": 18,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 19,
+          "score": 15,
+          "sensitive": false
+        },
+        {
+          "keyword": "로아온",
+          "rank": 20,
+          "score": 14,
+          "sensitive": false
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 21,
+          "score": 13,
+          "sensitive": true
+        },
+        {
+          "keyword": "포켓몬",
+          "rank": 22,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "검사",
+          "rank": 23,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "백종원",
+          "rank": 24,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "사우나",
+          "rank": 25,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "힐데",
+          "rank": 26,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "애니",
+          "rank": 27,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 28,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 29,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "중국",
+          "rank": 30,
+          "score": 4,
           "sensitive": false
         }
       ]
