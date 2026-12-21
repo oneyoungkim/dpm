@@ -1,107 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-17T17:31:50.596Z",
-      "keywords": [
-        {
-          "keyword": "탄핵",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "둠스데이",
-          "rank": 2,
-          "score": 70,
-          "sensitive": false
-        },
-        {
-          "keyword": "김어준",
-          "rank": 3,
-          "score": 65,
-          "sensitive": true
-        },
-        {
-          "keyword": "고려대",
-          "rank": 4,
-          "score": 59,
-          "sensitive": true
-        },
-        {
-          "keyword": "AI",
-          "rank": 5,
-          "score": 58,
-          "sensitive": false
-        },
-        {
-          "keyword": "파친코",
-          "rank": 6,
-          "score": 55,
-          "sensitive": false
-        },
-        {
-          "keyword": "대한항공",
-          "rank": 7,
-          "score": 46,
-          "sensitive": false
-        },
-        {
-          "keyword": "아시아나",
-          "rank": 8,
-          "score": 45,
-          "sensitive": false
-        },
-        {
-          "keyword": "흑인",
-          "rank": 9,
-          "score": 38,
-          "sensitive": true
-        },
-        {
-          "keyword": "한의예과",
-          "rank": 10,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "무안",
-          "rank": 11,
-          "score": 34,
-          "sensitive": false
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 12,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "정청래",
-          "rank": 13,
-          "score": 26,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 14,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 15,
-          "score": 20,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 16,
-          "score": 17,
-          "sensitive": true
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-17T19:31:47.355Z",
       "keywords": [
         {
@@ -7015,6 +6914,101 @@
         {
           "keyword": "서울",
           "rank": 26,
+          "score": 9,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-21T11:32:04.724Z",
+      "keywords": [
+        {
+          "keyword": "조희대",
+          "rank": 1,
+          "score": 100,
+          "sensitive": true
+        },
+        {
+          "keyword": "최민희",
+          "rank": 2,
+          "score": 61,
+          "sensitive": true
+        },
+        {
+          "keyword": "민주당",
+          "rank": 3,
+          "score": 51,
+          "sensitive": true
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 4,
+          "score": 47,
+          "sensitive": true
+        },
+        {
+          "keyword": "우회전",
+          "rank": 5,
+          "score": 37,
+          "sensitive": false
+        },
+        {
+          "keyword": "조니 소말리",
+          "rank": 6,
+          "score": 29,
+          "sensitive": false
+        },
+        {
+          "keyword": "김민석",
+          "rank": 7,
+          "score": 27,
+          "sensitive": true
+        },
+        {
+          "keyword": "백종원",
+          "rank": 8,
+          "score": 26,
+          "sensitive": false
+        },
+        {
+          "keyword": "허경환",
+          "rank": 9,
+          "score": 24,
+          "sensitive": false
+        },
+        {
+          "keyword": "메포",
+          "rank": 10,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "미국",
+          "rank": 11,
+          "score": 14,
+          "sensitive": true
+        },
+        {
+          "keyword": "정청래",
+          "rank": 12,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "힐데",
+          "rank": 13,
+          "score": 12,
+          "sensitive": false
+        },
+        {
+          "keyword": "신천지",
+          "rank": 14,
+          "score": 9,
+          "sensitive": true
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 15,
           "score": 9,
           "sensitive": false
         }
