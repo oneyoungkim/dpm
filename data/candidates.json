@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:01:44.765Z",
+  "generatedAt": "2026-12-22T07:52:20.318Z",
   "events": [
     {
       "id": "0c19b97ab822d6986baf",
@@ -368,6 +368,26 @@
       "reason": "공식 블로그에서 Cast n Chill이 12월 21일 PS5로 출시된다고 밝혔다."
     },
     {
+      "id": "d06537b60189b8036a30",
+      "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+      "titleKo": "CES 2027 앞두고 사운드바 신제품 공개",
+      "category": "테크",
+      "tags": [
+        "Soundbar",
+        "HW-Q1000J",
+        "CES 2027"
+      ],
+      "series": "CES 2027",
+      "startsAt": "2026-12-22T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "confirmed",
+      "source": "Samsung Global Newsroom",
+      "sourceUrl": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
+      "reason": "CES 2027을 앞두고 HW-Q1000J를 중심으로 한 사운드바 신제품 라인업을 공개했습니다."
+    },
+    {
       "id": "ec15e8cbcf5fc02f3310",
       "title": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
       "titleKo": "Where Winds Meet ‘Jiangnan’ 12월 25일 대형 확장팩 출시",
@@ -506,6 +526,27 @@
       "reason": "PS5 출시가 ‘내년’으로만 언급돼 구체 날짜가 제시되지 않았다."
     },
     {
+      "id": "adc96cf26177d038aad3",
+      "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+      "titleKo": "GeForce NOW에 HDR10+ GAMING 도입(2027 상반기)",
+      "category": "게임",
+      "tags": [
+        "HDR10+ GAMING",
+        "NVIDIA GeForce NOW",
+        "Samsung",
+        "협업"
+      ],
+      "series": "NVIDIA GeForce NOW",
+      "startsAt": "2027-01-01T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "Samsung Global Newsroom",
+      "sourceUrl": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+      "reason": "HDR10+ GAMING 및 HDR10+ ADAPTIVE가 2027년 상반기에 NVIDIA GeForce NOW에 도입될 예정입니다."
+    },
+    {
       "id": "7149a949a2ad9050bdd0",
       "title": "Vindictus: Defying Fate comes to PS5 next year",
       "category": "게임",
@@ -523,6 +564,25 @@
       "source": "PlayStation Blog",
       "sourceUrl": "https://blog.playstation.com/2026/11/12/vindictus-defying-fate-comes-to-ps5-next-year/",
       "reason": "Vindictus: Defying Fate가 내년에 PS5로 온다고 발표했다."
+    },
+    {
+      "id": "65afdb6d1e7bf520f500",
+      "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
+      "titleKo": "CES 2027에서 Bespoke AI 차기작 공개",
+      "category": "테크",
+      "tags": [
+        "CES 2027",
+        "Bespoke AI"
+      ],
+      "series": "CES 2027",
+      "startsAt": "2027-01-04T20:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "scheduled",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "Samsung Global Newsroom",
+      "sourceUrl": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
+      "reason": "CES 2027 The First Look 2027에서 Bespoke AI의 다음 장을 공개할 예정입니다."
     },
     {
       "id": "d1f9a56deb7802db2a94",
@@ -543,6 +603,26 @@
       "source": "Samsung Global Newsroom",
       "sourceUrl": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
       "reason": "삼성은 CES 2027 전시공간에서 북미 시장용 새 키친 라인업을 공개한다고 밝혔다."
+    },
+    {
+      "id": "d436e4693b8308434e5d",
+      "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
+      "titleKo": "The First Look 2027 전시(1/5~1/7)",
+      "category": "테크",
+      "tags": [
+        "Wynn Las Vegas",
+        "Exhibition Zone",
+        "The First Look 2027"
+      ],
+      "series": "The First Look 2027",
+      "startsAt": "2027-01-05T12:00:00+09:00",
+      "timeTbd": true,
+      "eventMode": "release-window",
+      "datePrecision": "date",
+      "confidence": "expected",
+      "source": "Samsung Global Newsroom",
+      "sourceUrl": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+      "reason": "Wynn Las Vegas에서 The First Look 2027 전시 존이 1/5부터 1/7까지 운영될 예정입니다."
     },
     {
       "id": "97d72e492c74f7359de6",
