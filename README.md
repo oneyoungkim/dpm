@@ -79,7 +79,7 @@ npm run trends:dry                # 파일을 쓰지 않고 순위만 본다
 npm run trends -- --explain       # 키워드마다 어떤 제목이 걸렸는지
 ```
 
-집계는 `.github/workflows/trends.yml`이 하루 한 번(아침 6시 30분) 돌린다. 깃허브 서버의 접속을 막는 곳(2026-11-26 기준 에펨코리아, 개드립)은 한국에 있는 컴퓨터가 그 두 곳의 목록만 읽어 릴리스 `local-feed`의 첨부 파일로 올리고, 집계가 그 파일로 빈 곳을 메운다. 3시간 넘게 지난 파일은 쓰지 않는다.
+집계는 `.github/workflows/trends.yml`이 일주일에 한 번(월요일 아침 6시 30분) 돌린다. 깃허브 서버의 접속을 막는 곳(2026-11-26 기준 에펨코리아, 개드립)은 한국에 있는 컴퓨터가 그 두 곳의 목록만 읽어 릴리스 `local-feed`의 첨부 파일로 올리고, 집계가 그 파일로 빈 곳을 메운다. 3시간 넘게 지난 파일은 쓰지 않는다.
 
 ```bash
 zsh scripts/trends/local-feed.sh --dry   # 두 곳을 읽어 보기만 한다
@@ -203,7 +203,7 @@ MAIN EVENT 자리에 올라가므로 일정 사이트로서 신뢰를 잃는다.
 
 ## 자동 수집
 
-`.github/workflows/crawl.yml` 이 매일 1번(KST 06시) 아래 순서로 실행한다.
+`.github/workflows/crawl.yml` 이 매주 월요일 1번(KST 06시) 아래 순서로 실행한다.
 
 1. 공식 RSS와 AI 웹 검색에서 이벤트 후보 발견 및 `data/candidates.json` 갱신
 2. 스포츠 크롤과 후보를 합쳐 `data/events.json` 갱신

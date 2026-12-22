@@ -5,14 +5,14 @@ name: 일정 수집
 # 대신 여기서 주기적으로 긁어 커밋 → 배포가 자동으로 갱신되는 구조.
 on:
   schedule:
-    # 매일 KST 06:00 (전날 UTC 21:00)
-    - cron: "0 21 * * *"
+    # 매주 월요일 KST 06:00 (일요일 UTC 21:00). 다음 수집까지 30일 일정이 비지 않게 42일치를 모은다
+    - cron: "0 21 * * 0"
   workflow_dispatch:
     inputs:
       days:
         description: "앞으로 며칠치를 수집할지"
         required: false
-        default: "35"
+        default: "42"
 
 concurrency:
   group: crawl
@@ -42,7 +42,7 @@ jobs:
         run: npm run discover
 
       - name: 크롤 실행
-        run: npm run crawl -- --days ${{ inputs.days || '35' }}
+        run: npm run crawl -- --days ${{ inputs.days || '42' }}
 
       - name: 변경분 커밋
         run: |
