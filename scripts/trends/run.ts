@@ -43,7 +43,7 @@ const TRENDS_PATH = join(DATA_DIR, "trends.json");
 const HISTORY_PATH = join(DATA_DIR, "trends-history.json");
 const MAX_KEYWORDS = 50;
 const MIN_KEYWORDS = 10;
-/** 이보다 오래된 검색어 순위는 반영하지 않는다(보조 수집본과 같은 기준: 2시간 주기에서 한 번 건너뛴 것까지) */
+/** 이보다 오래된 검색어 순위는 반영하지 않는다(보조 수집본과 같은 기준) */
 const SEARCH_MAX_AGE_MIN = FEED_MAX_AGE_MIN;
 /** 검색어 순위를 읽는 소스 */
 const SEARCH_SOURCE = "fmkorea";

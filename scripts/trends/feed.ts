@@ -16,7 +16,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { z } from "zod";
 import type { RawPost, SourceResult } from "./types";
 
-/** 이보다 오래된 수집본은 쓰지 않는다(집계가 2시간마다라 한 번 건너뛴 것까지는 받아 준다) */
+/** 이보다 오래된 수집본은 쓰지 않는다(올린 직후 집계를 깨우므로 3시간이면 넉넉하다) */
 export const FEED_MAX_AGE_MIN = 180;
 
 const postSchema = z.object({

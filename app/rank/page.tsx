@@ -36,7 +36,7 @@ export default function RankPage() {
         </p>
         <p className="page-stamp">
           <span className="live-dot" aria-hidden />
-          {formatTallyTime(trends.generatedAt)} 집계 · 2시간마다 갱신
+          {formatTallyTime(trends.generatedAt)} 집계 · 하루 한 번 갱신
         </p>
       </header>
 
