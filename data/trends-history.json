@@ -1,161 +1,6 @@
 {
   "runs": [
     {
-      "generatedAt": "2026-12-18T05:32:25.199Z",
-      "keywords": [
-        {
-          "keyword": "민주당",
-          "rank": 1,
-          "score": 100,
-          "sensitive": true
-        },
-        {
-          "keyword": "파친코",
-          "rank": 2,
-          "score": 99,
-          "sensitive": false
-        },
-        {
-          "keyword": "박지성",
-          "rank": 3,
-          "score": 99,
-          "sensitive": false
-        },
-        {
-          "keyword": "AI",
-          "rank": 4,
-          "score": 97,
-          "sensitive": false
-        },
-        {
-          "keyword": "이재명",
-          "rank": 5,
-          "score": 95,
-          "sensitive": true
-        },
-        {
-          "keyword": "한동훈",
-          "rank": 6,
-          "score": 93,
-          "sensitive": true
-        },
-        {
-          "keyword": "박대기 기자",
-          "rank": 7,
-          "score": 87,
-          "sensitive": false
-        },
-        {
-          "keyword": "흑인",
-          "rank": 8,
-          "score": 86,
-          "sensitive": true
-        },
-        {
-          "keyword": "한준호",
-          "rank": 9,
-          "score": 83,
-          "sensitive": true
-        },
-        {
-          "keyword": "조희대",
-          "rank": 10,
-          "score": 73,
-          "sensitive": true
-        },
-        {
-          "keyword": "시진핑",
-          "rank": 11,
-          "score": 67,
-          "sensitive": true
-        },
-        {
-          "keyword": "정청래",
-          "rank": 12,
-          "score": 53,
-          "sensitive": true
-        },
-        {
-          "keyword": "챌섭",
-          "rank": 13,
-          "score": 48,
-          "sensitive": false
-        },
-        {
-          "keyword": "페이커",
-          "rank": 14,
-          "score": 44,
-          "sensitive": false
-        },
-        {
-          "keyword": "자석펫",
-          "rank": 15,
-          "score": 43,
-          "sensitive": false
-        },
-        {
-          "keyword": "로스트아크",
-          "rank": 16,
-          "score": 42,
-          "sensitive": false
-        },
-        {
-          "keyword": "경매장",
-          "rank": 17,
-          "score": 38,
-          "sensitive": false
-        },
-        {
-          "keyword": "중국",
-          "rank": 18,
-          "score": 37,
-          "sensitive": false
-        },
-        {
-          "keyword": "둠스데이",
-          "rank": 19,
-          "score": 37,
-          "sensitive": false
-        },
-        {
-          "keyword": "메이플스토리",
-          "rank": 20,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "조각",
-          "rank": 21,
-          "score": 36,
-          "sensitive": false
-        },
-        {
-          "keyword": "국힘",
-          "rank": 22,
-          "score": 35,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본인",
-          "rank": 23,
-          "score": 31,
-          "sensitive": false
-        },
-        {
-          "keyword": "트럼프",
-          "rank": 24,
-          "score": 29,
-          "sensitive": true
-        },
-        {
-          "keyword": "일본",
-          "rank": 25,
-          "score": 19,
-          "sensitive": false
-        }
-      ]
-    },
-    {
       "generatedAt": "2026-12-18T07:32:25.367Z",
       "keywords": [
         {
@@ -6919,6 +6764,185 @@
         {
           "keyword": "UFC",
           "rank": 28,
+          "score": 4,
+          "sensitive": false
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-22T01:31:59.891Z",
+      "keywords": [
+        {
+          "keyword": "AI",
+          "rank": 1,
+          "score": 100,
+          "sensitive": false
+        },
+        {
+          "keyword": "탄핵",
+          "rank": 2,
+          "score": 45,
+          "sensitive": true
+        },
+        {
+          "keyword": "조희대",
+          "rank": 3,
+          "score": 42,
+          "sensitive": true
+        },
+        {
+          "keyword": "대법원장",
+          "rank": 4,
+          "score": 41,
+          "sensitive": true
+        },
+        {
+          "keyword": "연세대",
+          "rank": 5,
+          "score": 40,
+          "sensitive": false
+        },
+        {
+          "keyword": "MCU",
+          "rank": 6,
+          "score": 25,
+          "sensitive": false
+        },
+        {
+          "keyword": "시국선언",
+          "rank": 7,
+          "score": 22,
+          "sensitive": true
+        },
+        {
+          "keyword": "헌재",
+          "rank": 8,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "이재명",
+          "rank": 9,
+          "score": 18,
+          "sensitive": true
+        },
+        {
+          "keyword": "매경 기자",
+          "rank": 10,
+          "score": 16,
+          "sensitive": false
+        },
+        {
+          "keyword": "대학생들",
+          "rank": 11,
+          "score": 13,
+          "sensitive": true
+        },
+        {
+          "keyword": "블랙리스트",
+          "rank": 12,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "시국선언문",
+          "rank": 13,
+          "score": 12,
+          "sensitive": true
+        },
+        {
+          "keyword": "경매장",
+          "rank": 14,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "에일리",
+          "rank": 15,
+          "score": 11,
+          "sensitive": false
+        },
+        {
+          "keyword": "블루아카이브",
+          "rank": 16,
+          "score": 10,
+          "sensitive": false
+        },
+        {
+          "keyword": "오인제재",
+          "rank": 17,
+          "score": 9,
+          "sensitive": false
+        },
+        {
+          "keyword": "계엄",
+          "rank": 18,
+          "score": 9,
+          "sensitive": true
+        },
+        {
+          "keyword": "챌섭",
+          "rank": 19,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "GTA6",
+          "rank": 20,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "관세",
+          "rank": 21,
+          "score": 8,
+          "sensitive": false
+        },
+        {
+          "keyword": "일본",
+          "rank": 22,
+          "score": 7,
+          "sensitive": false
+        },
+        {
+          "keyword": "클로드",
+          "rank": 23,
+          "score": 6,
+          "sensitive": false
+        },
+        {
+          "keyword": "트릭컬",
+          "rank": 24,
+          "score": 5,
+          "sensitive": false
+        },
+        {
+          "keyword": "oAI",
+          "rank": 25,
+          "score": 5,
+          "sensitive": false
+        },
+        {
+          "keyword": "한동훈",
+          "rank": 26,
+          "score": 5,
+          "sensitive": true
+        },
+        {
+          "keyword": "앤트로픽",
+          "rank": 27,
+          "score": 5,
+          "sensitive": false
+        },
+        {
+          "keyword": "GPT-Ada",
+          "rank": 28,
+          "score": 5,
+          "sensitive": false
+        },
+        {
+          "keyword": "오픈AI",
+          "rank": 29,
           "score": 4,
           "sensitive": false
         }
