@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { findArticle, loadArticles, relatedArticles } from "@/lib/articles";
+import { findArticle, loadArticles, openCategories, relatedArticles } from "@/lib/articles";
 import { ARTICLE_CATEGORY_SLUG, ARTICLE_COLOR } from "@/lib/category-style";
 import { BRAND, absoluteUrl } from "@/lib/brand";
 import { loadTrends, mainChart } from "@/lib/trends";
 import { loadEvents } from "@/lib/events";
+import { loadKeywordLog, logDate, recordsForArticle } from "@/lib/keyword-log";
 import { formatDateKo } from "@/lib/kst";
 import { RSS_ALTERNATE } from "@/lib/seo";
 import { articleCrumbs, articleJsonLd, breadcrumbJsonLd } from "@/lib/structured-data";
@@ -74,6 +75,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           .sort((a, b) => a.startsAt.localeCompare(b.startsAt))
       : [];
   const keywords = rankKeywords(article.keywords);
+  // 글이 적은 분류는 접어 두므로 매거진 전체로 보낸다
+  const categoryHref = openCategories().includes(article.category)
+    ? `/magazine/c/${ARTICLE_CATEGORY_SLUG[article.category]}`
+    : "/magazine";
+  const log = loadKeywordLog();
+  const records = recordsForArticle(article, log);
 
   return (
     <main id="main" className="article-page">
@@ -82,7 +89,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <article className="article">
         <header className="article-head">
           <p className="mag-kicker" style={{ color }}>
-            <Link href={`/magazine/c/${ARTICLE_CATEGORY_SLUG[article.category]}`}>{article.category}</Link>
+            <Link href={categoryHref}>{article.category}</Link>
             {article.kicker ? <span>{article.kicker}</span> : null}
           </p>
           <h1>{article.title}</h1>
@@ -107,6 +114,25 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           ) : null}
         </div>
 
+        {records.length > 0 && (
+          <section className="article-sources" aria-labelledby="log-title">
+            <h2 id="log-title">각지지가 센 기록</h2>
+            <ul>
+              {records.map((record) => (
+                <li key={record.keyword}>
+                  <strong>{record.keyword}</strong> {log.runs}번 집계 가운데 {record.runs}번 순위에 들었습니다. 최고{" "}
+                  {record.best}위{record.firsts > 0 ? `(${record.firsts}번)` : ""}, 마지막으로 든 날은 {logDate(record.lastAt)}입니다.
+                </li>
+              ))}
+            </ul>
+            <p>
+              {logDate(log.since)}부터 {logDate(log.until)}까지 남자 커뮤니티 인기 글 제목을 직접 센 숫자입니다. 관심이
+              얼마나 이어졌는지 보는 기록이고, 글에 적은 사실의 근거는 아래에 따로 있습니다. 세는 방법은{" "}
+              <Link href="/rank">순위 페이지</Link>에 있습니다.
+            </p>
+          </section>
+        )}
+
         <section className="article-sources" aria-labelledby="sources-title">
           <h2 id="sources-title">근거</h2>
           <ol>
@@ -120,8 +146,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             ))}
           </ol>
           <p>
-            이 글은 AI가 위 자료를 읽고 썼으며, 자동 검사를 통과한 뒤 실렸습니다. 틀린 곳은{" "}
-            <Link href="/about">소개 페이지</Link>의 방법으로 알려 주시면 고칩니다.
+            {article.checkedAt
+              ? `편집부가 ${logDate(`${article.checkedAt}T00:00:00+09:00`)}에 본문과 근거를 직접 확인했습니다. `
+              : ""}
+            틀린 곳은 <Link href="/about">소개 페이지</Link>의 방법으로 알려 주시면 확인하고 고칩니다.
           </p>
         </section>
 

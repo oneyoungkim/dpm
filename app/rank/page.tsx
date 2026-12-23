@@ -3,6 +3,7 @@ import { activeTrendCategories, loadTrends } from "@/lib/trends";
 import { RankChart } from "@/components/RankChart";
 import { formatTallyTime } from "@/components/RankBoard";
 import { RankDelta } from "@/components/RankDelta";
+import { RankReading } from "@/components/RankReading";
 import { AdSlot } from "@/components/AdSlot";
 import { pageMetadata } from "@/lib/seo";
 
@@ -62,6 +63,8 @@ export default function RankPage() {
       ) : (
         <RankChart keywords={trends.keywords} sources={trends.sources} categories={categories} />
       )}
+
+      <RankReading file={trends} />
 
       <AdSlot placement="rank-mid" />
 

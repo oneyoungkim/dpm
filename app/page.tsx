@@ -84,7 +84,7 @@ export default function Home() {
             <header className="block-head">
               <div>
                 <p className="eyebrow">읽을 각 / 매거진</p>
-                <h2 id="home-mag-title">하루 두 편</h2>
+                <h2 id="home-mag-title">최근 글</h2>
               </div>
               <Link href="/magazine" className="block-more">
                 매거진 전체 <span aria-hidden>→</span>

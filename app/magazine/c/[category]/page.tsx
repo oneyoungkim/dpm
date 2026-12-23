@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ARTICLE_CATEGORIES, articlesByCategory, type ArticleCategory } from "@/lib/articles";
+import { ARTICLE_CATEGORIES, articlesByCategory, openCategories, type ArticleCategory } from "@/lib/articles";
 import { ARTICLE_CATEGORY_SLUG, articleCategoryFromSlug } from "@/lib/category-style";
 import { ArticleCard } from "@/components/ArticleCard";
 import { CategoryNav } from "@/components/CategoryNav";
@@ -31,8 +31,8 @@ export async function generateMetadata({
     description: categoryDescription(category),
     path: categoryPath(category),
   });
-  // 글이 아직 없는 분류는 빈 페이지라 검색에 올리지 않는다(사이트맵에서도 뺀다).
-  if (articlesByCategory(category).length === 0) meta.robots = { index: false, follow: true };
+  // 글이 없거나 한 편뿐인 분류는 볼 것이 적어 검색에 올리지 않는다(메뉴·사이트맵에서도 뺀다).
+  if (!openCategories().includes(category)) meta.robots = { index: false, follow: true };
   return meta;
 }
 

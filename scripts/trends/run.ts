@@ -1,7 +1,7 @@
 /**
  * 커뮤니티 키워드 순위 집계.
  *
- *   npm run trends        → data/trends.json, data/trends-history.json 갱신
+ *   npm run trends        → data/trends.json, data/trends-history.json, data/keyword-log.json 갱신
  *   npm run trends:dry    → 저장 없이 결과만 출력
  *
  * 개발용 옵션(사이트를 다시 두드리지 않고 사전만 고쳐 볼 때):
@@ -31,6 +31,7 @@ import { join } from "node:path";
 import type { FmSearchEntry, FmSearchRanking, TrendKeyword, TrendsFile, TrendSource } from "../../lib/trends";
 import { applyFeed, FEED_MAX_AGE_MIN, writeFeed } from "./feed";
 import { fetchListPage } from "./fetch";
+import { addRun, loadKeywordLog } from "../../lib/keyword-log";
 import { appendRun, loadHistory, trendOf } from "./history";
 import { preparePosts, scoreKeywords, searchWordFlags, tagHeuristic } from "./keywords";
 import { tagWithModel } from "./llm";
@@ -41,6 +42,7 @@ import type { RawPost, SearchRanking, SourceResult } from "./types";
 const DATA_DIR = join(process.cwd(), "data");
 const TRENDS_PATH = join(DATA_DIR, "trends.json");
 const HISTORY_PATH = join(DATA_DIR, "trends-history.json");
+const LOG_PATH = join(DATA_DIR, "keyword-log.json");
 const MAX_KEYWORDS = 50;
 const MIN_KEYWORDS = 10;
 /** 이보다 오래된 검색어 순위는 반영하지 않는다(보조 수집본과 같은 기준) */
@@ -297,6 +299,8 @@ async function main() {
     keywords: keywords.map((k) => ({ keyword: k.keyword, rank: k.rank, score: k.score, sensitive: k.sensitive })),
   });
   writeFileSync(HISTORY_PATH, `${JSON.stringify(nextHistory, null, 2)}\n`);
+  // 첫 집계부터의 누적 기록(/rank 의 "숫자로 읽기", 글 끝의 "각지지가 센 기록")
+  writeFileSync(LOG_PATH, `${JSON.stringify(addRun(loadKeywordLog(), nextHistory.runs[nextHistory.runs.length - 1]))}\n`);
   console.log(`\n  ✓ 저장: data/trends.json (${keywords.length}개), 기록 ${nextHistory.runs.length}회`);
 }
 

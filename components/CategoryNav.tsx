@@ -1,11 +1,10 @@
 import Link from "next/link";
-import { ARTICLE_CATEGORIES, loadArticles, type ArticleCategory } from "@/lib/articles";
+import { openCategories, type ArticleCategory } from "@/lib/articles";
 import { ARTICLE_CATEGORY_SLUG, ARTICLE_COLOR } from "@/lib/category-style";
 
-/** 글이 실제로 있는 분류만 보여 준다. 분류가 하나뿐이면 메뉴를 그리지 않는다. */
+/** 글이 두 편 이상 모인 분류만 보여 준다. 분류가 하나뿐이면 메뉴를 그리지 않는다. */
 export function CategoryNav({ current }: { current?: ArticleCategory }) {
-  const present = new Set(loadArticles().map((article) => article.category));
-  const categories = ARTICLE_CATEGORIES.filter((category) => present.has(category));
+  const categories = openCategories();
   if (categories.length < 2) return null;
   return (
     <nav className="mag-cats no-scrollbar" aria-label="매거진 분류">

@@ -82,6 +82,8 @@ export const articleFrontmatterSchema = z.object({
   keywords: z.array(z.string()).default([]),
   /** 이 글이 다룬 일정의 id(있으면) */
   eventIds: z.array(z.string()).default([]),
+  /** 사람이 본문과 근거를 직접 확인한 날(YYYY-MM-DD). 실제로 확인한 글에만 적는다. 있으면 글 끝에 보인다. */
+  checkedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   /** true면 배포 사이트에 싣지 않는다. */
   draft: z.boolean().default(false),
 });
@@ -161,6 +163,16 @@ export function loadAllArticles(): Article[] {
 
 export function findArticle(slug: string, now: Date = new Date()): Article | undefined {
   return loadArticles(now).find((article) => article.slug === slug);
+}
+
+/** 이 수보다 글이 적은 분류는 메뉴·사이트맵에 싣지 않고, 분류 페이지는 noindex로 둔다. */
+export const MIN_CATEGORY_ARTICLES = 2;
+
+/** 메뉴에 보일 만큼 글이 모인 분류. 글이 늘면 저절로 다시 나온다. */
+export function openCategories(articles: Article[] = loadArticles()): ArticleCategory[] {
+  return ARTICLE_CATEGORIES.filter(
+    (category) => articles.filter((article) => article.category === category).length >= MIN_CATEGORY_ARTICLES,
+  );
 }
 
 export function articlesByCategory(category: ArticleCategory, now: Date = new Date()): Article[] {

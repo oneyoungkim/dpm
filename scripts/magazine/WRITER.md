@@ -121,6 +121,8 @@ npm run magazine:polish -- prompt content/articles/<파일>.md <작업폴더>
 
 ## 6. 발행과 기록
 
+- 사람이 본문과 근거를 직접 열어 확인한 글에만 머리말에 `checkedAt: "YYYY-MM-DD"`를 적는다. 그러면 글 끝에 확인한 날이 보인다. 확인하지 않은 글에는 절대 적지 않는다.
+
 ```bash
 git add content/articles/<파일>.md docs/magazine-log.md
 git commit -m "매거진: <제목>"

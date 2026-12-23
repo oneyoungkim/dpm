@@ -1,7 +1,7 @@
 {
   "name": "각지지 gak.gg — 지금 뜰 각, 챙겨 볼 각",
   "short_name": "각지지",
-  "description": "남자 커뮤니티 키워드 순위, 30일 일정, 하루 두 편 매거진.",
+  "description": "남자 커뮤니티 키워드 순위, 30일 일정, 근거를 밝힌 매거진.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#050607",

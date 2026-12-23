@@ -694,6 +694,71 @@ body {
   opacity: 0.5;
 }
 
+.rank-board-note {
+  margin: 14px 0 0;
+  line-height: 1.6;
+}
+
+.rank-board-note strong {
+  color: var(--text);
+}
+
+/* /rank 의 "숫자로 읽기" */
+.rank-reading > ul {
+  max-width: 720px;
+  margin: 0;
+  padding-left: 1.2em;
+  list-style: disc;
+  color: #c9cdd0;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.rank-reading strong {
+  color: var(--text);
+}
+
+.rank-reading h3 {
+  margin: 30px 0 12px;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.rank-reading h3 small {
+  margin-left: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.rank-reading .rank-regulars {
+  max-width: none;
+  padding-left: 1.8em;
+  font-size: 14px;
+}
+
+.rank-regulars li {
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.rank-regulars span {
+  margin-left: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.rank-regulars a {
+  display: block;
+  color: #c2c6c8;
+  font-size: 13px;
+  text-decoration: underline;
+  text-decoration-color: #4d5459;
+  text-underline-offset: 3px;
+}
+
 /* /rank 위 에펨코리아 검색어 순위: .method-sources 칩을 그대로 쓰고 간격·변화 색만 */
 .search-rank {
   margin: 0 0 26px;
@@ -1266,6 +1331,15 @@ body {
   font-size: 12px;
   font-weight: 900;
   letter-spacing: 0.08em;
+}
+
+.article-sources ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: #b9bec2;
+  font-size: 14px;
+  line-height: 1.6;
 }
 
 .article-sources ol {

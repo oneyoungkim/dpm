@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import type { TrendKeyword, TrendsFile } from "@/lib/trends";
 import { TREND_COLOR } from "@/lib/category-style";
+import { loadKeywordLog, logDate, readRanking } from "@/lib/keyword-log";
 import { RankDelta } from "./RankDelta";
 
 export function formatTallyTime(iso: string): string {
@@ -20,6 +21,8 @@ export function formatTallyTime(iso: string): string {
 /** 첫 화면용 순위판. 눌러서 펼치는 것 없이 한눈에 읽는 용도다. */
 export function RankBoard({ file, keywords }: { file: TrendsFile; keywords: TrendKeyword[] }) {
   const okSources = file.sources.filter((source) => source.ok);
+  const log = loadKeywordLog();
+  const regular = readRanking(file, log)?.regulars[0];
   return (
     <section className="rank-board" aria-labelledby="rank-board-title">
       <header className="rank-board-head">
@@ -57,6 +60,12 @@ export function RankBoard({ file, keywords }: { file: TrendsFile; keywords: Tren
             </li>
           ))}
         </ol>
+      )}
+
+      {regular && (
+        <p className="rank-note rank-board-note">
+          {logDate(log.since)}부터 {log.runs}번 센 동안 가장 자주 오른 말은 <strong>{regular.keyword}</strong>, {regular.runs}번입니다.
+        </p>
       )}
 
       <Link href="/rank" className="rank-board-more">

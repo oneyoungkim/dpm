@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { ARTICLE_CATEGORIES, loadArticles, type Article } from "@/lib/articles";
+import { loadArticles, openCategories, type Article } from "@/lib/articles";
 import { absoluteUrl } from "@/lib/brand";
 import { articlePath, categoryPath } from "@/lib/structured-data";
 import { loadTrends } from "@/lib/trends";
@@ -22,23 +22,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const eventsAt = loadEvents().generatedAt;
 
   return [
-    { url: absoluteUrl("/"), lastModified: trendsAt, changeFrequency: "hourly", priority: 1 },
-    { url: absoluteUrl("/rank"), lastModified: trendsAt, changeFrequency: "hourly", priority: 0.9 },
-    { url: absoluteUrl("/schedule"), lastModified: eventsAt, changeFrequency: "daily", priority: 0.8 },
+    { url: absoluteUrl("/"), lastModified: trendsAt, changeFrequency: "daily", priority: 1 },
+    { url: absoluteUrl("/rank"), lastModified: trendsAt, changeFrequency: "weekly", priority: 0.9 },
+    { url: absoluteUrl("/schedule"), lastModified: eventsAt, changeFrequency: "weekly", priority: 0.8 },
     { url: absoluteUrl("/magazine"), lastModified: latest(articles), changeFrequency: "daily", priority: 0.9 },
-    // 글이 있는 분류만 싣는다. 빈 분류 페이지는 noindex다.
-    ...ARTICLE_CATEGORIES.flatMap((category) => {
-      const inCategory = articles.filter((article) => article.category === category);
-      if (inCategory.length === 0) return [];
-      return [
-        {
-          url: absoluteUrl(categoryPath(category)),
-          lastModified: latest(inCategory),
-          changeFrequency: "daily" as const,
-          priority: 0.5,
-        },
-      ];
-    }),
+    // 글이 두 편 이상 모인 분류만 싣는다. 나머지 분류 페이지는 noindex다.
+    ...openCategories(articles).map((category) => ({
+      url: absoluteUrl(categoryPath(category)),
+      lastModified: latest(articles.filter((article) => article.category === category)),
+      changeFrequency: "daily" as const,
+      priority: 0.5,
+    })),
     ...articles.map((article) => ({
       url: absoluteUrl(articlePath(article)),
       lastModified: modifiedAt(article),

@@ -11,7 +11,7 @@ export const BRAND = {
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://gak.gg").replace(/\/$/, ""),
   tagline: "지금 뜰 각, 챙겨 볼 각",
   description:
-    "커뮤니티 인기 키워드 순위, 30일 경기·출시 일정과 중계 채널, 하루 두 편 매거진.",
+    "커뮤니티 인기 키워드 순위, 30일 경기·출시 일정과 중계 채널, 근거를 밝힌 매거진.",
   /** G 아이콘(검정 바탕). 파비콘·앱 아이콘·구조화 데이터 로고가 모두 여기서 나온다. */
   logo: {
     /** 정사각 512px. Organization.logo 와 publisher.logo 에 쓴다. */
@@ -24,11 +24,11 @@ export const BRAND = {
     "https://www.youtube.com/@%EA%B0%81%EC%A7%80%EC%A7%80",
     "https://www.threads.com/@dpmbrothers",
   ],
-  /** 공개 문의 메일. 비어 있으면 소개 페이지가 문의 줄을 숨긴다. */
-  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
+  /** 공개 문의 메일(소개 페이지). 따로 없으면 개인정보 처리방침에 이미 공개한 주소를 같이 쓴다. */
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || process.env.NEXT_PUBLIC_PRIVACY_EMAIL || "",
   /**
    * 개인정보 처리방침의 문의 메일(앱 스토어 지원 연락처와 같은 주소).
-   * 이 주소는 처리방침에만 싣는다. 값은 버셀 환경 변수로만 넣고 저장소에는 적지 않는다.
+   * 값은 버셀 환경 변수로만 넣고 저장소에는 적지 않는다.
    */
   privacyEmail: process.env.NEXT_PUBLIC_PRIVACY_EMAIL || process.env.NEXT_PUBLIC_CONTACT_EMAIL || "",
   /** 애드센스 게시자 ID("ca-pub-…"). 비어 있으면 광고 코드를 아예 싣지 않는다. */

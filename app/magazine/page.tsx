@@ -9,7 +9,7 @@ import { breadcrumbJsonLd, collectionJsonLd } from "@/lib/structured-data";
 
 export const revalidate = 600;
 
-const DESCRIPTION = "격투기, 축구, 차, 장비, 돈. 숫자와 출처가 있는 글을 하루 두 편 올립니다.";
+const DESCRIPTION = "축구, 게임, 테크, 돈, 컬처. 숫자와 출처가 있는 글을 싣습니다.";
 
 export const metadata: Metadata = pageMetadata({ title: "매거진", description: DESCRIPTION, path: "/magazine" });
 
@@ -31,7 +31,7 @@ export default function MagazinePage() {
       <header className="page-head">
         <p className="eyebrow">읽을 각 / 매거진</p>
         <h1>매거진</h1>
-        <p className="page-deck">숫자와 출처가 있는 글을 아침과 저녁에 한 편씩 올립니다.</p>
+        <p className="page-deck">숫자와 출처가 있는 글을 싣습니다. 글마다 근거로 쓴 자료를 끝에 적습니다.</p>
       </header>
 
       <CategoryNav />

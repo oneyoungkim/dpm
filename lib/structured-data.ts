@@ -1,4 +1,4 @@
-import type { Article, ArticleImage } from "./articles";
+import { openCategories, type Article, type ArticleImage } from "./articles";
 import type { InterestCategory, SportEvent } from "./types";
 import { BRAND, absoluteUrl } from "./brand";
 import { ARTICLE_CATEGORY_SLUG } from "./category-style";
@@ -100,7 +100,9 @@ export function articleCrumbs(article: Article): Crumb[] {
   return [
     { name: "홈", path: "/" },
     { name: "매거진", path: "/magazine" },
-    { name: article.category, path: categoryPath(article.category) },
+    ...(openCategories().includes(article.category)
+      ? [{ name: article.category, path: categoryPath(article.category) }]
+      : []),
     { name: article.title, path: articlePath(article) },
   ];
 }

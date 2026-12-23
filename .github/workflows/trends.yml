@@ -75,7 +75,7 @@ jobs:
         run: |
           git config user.name "dpmbros-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/trends.json data/trends-history.json
+          git add data/trends.json data/trends-history.json data/keyword-log.json
           if git diff --staged --quiet; then
             echo "바뀐 것 없음"
             exit 0
